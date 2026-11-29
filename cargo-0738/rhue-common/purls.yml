@@ -2,3 +2,6 @@
 - pkg:cargo/rhue-common@2.0.0
 - pkg:cargo/rhue-common@2.1.0
 - pkg:cargo/rhue-common@2.2.0
+- pkg:cargo/rhue-common@3.0.0
+- pkg:cargo/rhue-common@3.1.0
+- pkg:cargo/rhue-common@3.2.0
