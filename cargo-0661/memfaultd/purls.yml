@@ -20,3 +20,7 @@
 - pkg:cargo/memfaultd@1.26.1
 - pkg:cargo/memfaultd@1.27.0
 - pkg:cargo/memfaultd@1.28.0
+- pkg:cargo/memfaultd@1.29.0
+- pkg:cargo/memfaultd@1.30.0
+- pkg:cargo/memfaultd@1.30.1
+- pkg:cargo/memfaultd@1.31.0

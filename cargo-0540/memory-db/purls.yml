@@ -28,5 +28,6 @@
 - pkg:cargo/memory-db@0.32.0
 - pkg:cargo/memory-db@0.33.0
 - pkg:cargo/memory-db@0.34.0
+- pkg:cargo/memory-db@0.35.0
 - pkg:cargo/memory-db@0.9.0
 - pkg:cargo/memory-db@0.9.1
