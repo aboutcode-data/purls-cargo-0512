@@ -140,3 +140,5 @@
 - pkg:cargo/euv-docs@0.45.0
 - pkg:cargo/euv-docs@0.46.0
 - pkg:cargo/euv-docs@0.46.1
+- pkg:cargo/euv-docs@0.47.0
+- pkg:cargo/euv-docs@0.47.1
