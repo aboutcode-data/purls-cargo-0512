@@ -27,3 +27,5 @@
 - pkg:cargo/ldap-types@0.7.4
 - pkg:cargo/ldap-types@0.7.5
 - pkg:cargo/ldap-types@0.8.0
+- pkg:cargo/ldap-types@0.8.1
+- pkg:cargo/ldap-types@0.8.2
