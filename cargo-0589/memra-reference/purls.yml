@@ -38,3 +38,7 @@
 - pkg:cargo/memra-reference@0.136.0
 - pkg:cargo/memra-reference@0.137.0
 - pkg:cargo/memra-reference@0.138.0
+- pkg:cargo/memra-reference@0.139.0
+- pkg:cargo/memra-reference@0.140.0
+- pkg:cargo/memra-reference@0.141.0
+- pkg:cargo/memra-reference@0.141.1
