@@ -68,6 +68,8 @@
 - pkg:cargo/bin-encode-decode@1.2.6
 - pkg:cargo/bin-encode-decode@10.1.11
 - pkg:cargo/bin-encode-decode@10.1.7
+- pkg:cargo/bin-encode-decode@10.10.0
+- pkg:cargo/bin-encode-decode@10.11.0
 - pkg:cargo/bin-encode-decode@10.2.0
 - pkg:cargo/bin-encode-decode@10.2.11
 - pkg:cargo/bin-encode-decode@10.2.2
