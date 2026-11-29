@@ -1,4 +1,7 @@
+- pkg:cargo/omega-cognitive-kernel@0.10.0
 - pkg:cargo/omega-cognitive-kernel@0.5.6
 - pkg:cargo/omega-cognitive-kernel@0.5.7
 - pkg:cargo/omega-cognitive-kernel@0.6.1
 - pkg:cargo/omega-cognitive-kernel@0.7.1
+- pkg:cargo/omega-cognitive-kernel@0.8.0
+- pkg:cargo/omega-cognitive-kernel@0.9.0
