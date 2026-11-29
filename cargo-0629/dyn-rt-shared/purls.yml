@@ -1,1 +1,2 @@
 - pkg:cargo/dyn-rt-shared@1.0.0
+- pkg:cargo/dyn-rt-shared@1.1.0
