@@ -71,6 +71,7 @@
 - pkg:cargo/pib-service@0.50.3
 - pkg:cargo/pib-service@0.50.4
 - pkg:cargo/pib-service@0.51.0
+- pkg:cargo/pib-service@0.52.0
 - pkg:cargo/pib-service@0.6.0
 - pkg:cargo/pib-service@0.6.1
 - pkg:cargo/pib-service@0.8.0

@@ -58,3 +58,4 @@
 - pkg:cargo/pib-service-facade@0.50.0
 - pkg:cargo/pib-service-facade@0.50.1
 - pkg:cargo/pib-service-facade@0.51.0
+- pkg:cargo/pib-service-facade@0.52.0
