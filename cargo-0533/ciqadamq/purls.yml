@@ -15,3 +15,4 @@
 - pkg:cargo/ciqadamq@0.7.2
 - pkg:cargo/ciqadamq@0.7.3
 - pkg:cargo/ciqadamq@1.0.0
+- pkg:cargo/ciqadamq@1.0.1
