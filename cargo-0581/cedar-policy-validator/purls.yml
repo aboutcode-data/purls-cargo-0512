@@ -41,6 +41,7 @@
 - pkg:cargo/cedar-policy-validator@3.4.0
 - pkg:cargo/cedar-policy-validator@3.4.1
 - pkg:cargo/cedar-policy-validator@3.4.2
+- pkg:cargo/cedar-policy-validator@3.4.3
 - pkg:cargo/cedar-policy-validator@4.0.0
 - pkg:cargo/cedar-policy-validator@4.0.1
 - pkg:cargo/cedar-policy-validator@4.1.0
