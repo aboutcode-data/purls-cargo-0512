@@ -23,6 +23,7 @@
 - pkg:cargo/hyprshell-core-lib@4.1.0
 - pkg:cargo/hyprshell-core-lib@4.1.1
 - pkg:cargo/hyprshell-core-lib@4.10.0
+- pkg:cargo/hyprshell-core-lib@4.10.10
 - pkg:cargo/hyprshell-core-lib@4.10.2
 - pkg:cargo/hyprshell-core-lib@4.10.3
 - pkg:cargo/hyprshell-core-lib@4.10.4
@@ -30,8 +31,10 @@
 - pkg:cargo/hyprshell-core-lib@4.10.6
 - pkg:cargo/hyprshell-core-lib@4.10.7
 - pkg:cargo/hyprshell-core-lib@4.10.8
+- pkg:cargo/hyprshell-core-lib@4.10.9
 - pkg:cargo/hyprshell-core-lib@4.11.0-alpha
 - pkg:cargo/hyprshell-core-lib@4.11.0-alpha.1
+- pkg:cargo/hyprshell-core-lib@4.11.0-alpha.2
 - pkg:cargo/hyprshell-core-lib@4.2.0
 - pkg:cargo/hyprshell-core-lib@4.2.1
 - pkg:cargo/hyprshell-core-lib@4.2.12
