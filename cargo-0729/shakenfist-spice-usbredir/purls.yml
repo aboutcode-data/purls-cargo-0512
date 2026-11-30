@@ -3,3 +3,5 @@
 - pkg:cargo/shakenfist-spice-usbredir@0.1.5
 - pkg:cargo/shakenfist-spice-usbredir@0.1.6
 - pkg:cargo/shakenfist-spice-usbredir@0.1.7
+- pkg:cargo/shakenfist-spice-usbredir@0.2.0
+- pkg:cargo/shakenfist-spice-usbredir@0.3.0
