@@ -38,6 +38,8 @@
 - pkg:cargo/general-lotka-volterra-rs@0.2.8
 - pkg:cargo/general-lotka-volterra-rs@0.20.0
 - pkg:cargo/general-lotka-volterra-rs@0.20.1
+- pkg:cargo/general-lotka-volterra-rs@0.21.0
+- pkg:cargo/general-lotka-volterra-rs@0.22.0
 - pkg:cargo/general-lotka-volterra-rs@0.3.0
 - pkg:cargo/general-lotka-volterra-rs@0.3.3
 - pkg:cargo/general-lotka-volterra-rs@0.3.4
