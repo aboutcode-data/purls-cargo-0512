@@ -59,3 +59,4 @@
 - pkg:cargo/hydracache-actuator-axum@0.71.0
 - pkg:cargo/hydracache-actuator-axum@0.72.0
 - pkg:cargo/hydracache-actuator-axum@0.73.0
+- pkg:cargo/hydracache-actuator-axum@0.74.1
