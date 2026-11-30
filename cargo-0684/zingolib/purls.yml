@@ -1,1 +1,3 @@
 - pkg:cargo/zingolib@0.0.1
+- pkg:cargo/zingolib@7.0.0
+- pkg:cargo/zingolib@8.0.0
