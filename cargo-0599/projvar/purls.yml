@@ -8,3 +8,6 @@
 - pkg:cargo/projvar@0.19.7
 - pkg:cargo/projvar@0.19.8
 - pkg:cargo/projvar@0.19.9
+- pkg:cargo/projvar@0.20.0
+- pkg:cargo/projvar@0.20.1
+- pkg:cargo/projvar@0.20.2
