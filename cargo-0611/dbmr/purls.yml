@@ -1,1 +1,3 @@
 - pkg:cargo/dbmr@0.0.1
+- pkg:cargo/dbmr@0.0.2
+- pkg:cargo/dbmr@0.0.3
