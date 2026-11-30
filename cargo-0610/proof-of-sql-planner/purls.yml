@@ -199,6 +199,17 @@
 - pkg:cargo/proof-of-sql-planner@0.128.2
 - pkg:cargo/proof-of-sql-planner@0.129.0
 - pkg:cargo/proof-of-sql-planner@0.129.1
+- pkg:cargo/proof-of-sql-planner@0.129.2
+- pkg:cargo/proof-of-sql-planner@0.129.3
+- pkg:cargo/proof-of-sql-planner@0.129.4
+- pkg:cargo/proof-of-sql-planner@0.129.5
+- pkg:cargo/proof-of-sql-planner@0.129.6
+- pkg:cargo/proof-of-sql-planner@0.130.0
+- pkg:cargo/proof-of-sql-planner@0.130.1
+- pkg:cargo/proof-of-sql-planner@0.130.2
+- pkg:cargo/proof-of-sql-planner@0.131.0
+- pkg:cargo/proof-of-sql-planner@0.131.1
+- pkg:cargo/proof-of-sql-planner@0.131.2
 - pkg:cargo/proof-of-sql-planner@0.95.10
 - pkg:cargo/proof-of-sql-planner@0.95.11
 - pkg:cargo/proof-of-sql-planner@0.95.2
