@@ -1,4 +1,5 @@
 - pkg:cargo/qqbot-rust-sdk@0.0.1
+- pkg:cargo/qqbot-rust-sdk@0.0.10
 - pkg:cargo/qqbot-rust-sdk@0.0.2
 - pkg:cargo/qqbot-rust-sdk@0.0.3
 - pkg:cargo/qqbot-rust-sdk@0.0.4
