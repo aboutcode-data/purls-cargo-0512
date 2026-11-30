@@ -6,3 +6,9 @@
 - pkg:cargo/shard-crypto@2.2.0
 - pkg:cargo/shard-crypto@2.2.1
 - pkg:cargo/shard-crypto@2.3.0
+- pkg:cargo/shard-crypto@2.4.0
+- pkg:cargo/shard-crypto@2.4.1
+- pkg:cargo/shard-crypto@2.5.0
+- pkg:cargo/shard-crypto@2.5.1
+- pkg:cargo/shard-crypto@2.5.2
+- pkg:cargo/shard-crypto@2.6.0
