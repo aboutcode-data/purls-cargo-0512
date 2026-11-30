@@ -1,3 +1,13 @@
+- pkg:cargo/protosol@10.0.0
+- pkg:cargo/protosol@10.1.0
+- pkg:cargo/protosol@11.0.0
+- pkg:cargo/protosol@12.0.0
+- pkg:cargo/protosol@13.0.0
+- pkg:cargo/protosol@14.0.0
+- pkg:cargo/protosol@15.0.0
+- pkg:cargo/protosol@16.0.0
+- pkg:cargo/protosol@17.0.0
+- pkg:cargo/protosol@18.0.0
 - pkg:cargo/protosol@2.0.0
 - pkg:cargo/protosol@5.2.0
 - pkg:cargo/protosol@5.3.0
@@ -21,3 +31,5 @@
 - pkg:cargo/protosol@8.4.0
 - pkg:cargo/protosol@9.0.0
 - pkg:cargo/protosol@9.0.1
+- pkg:cargo/protosol@9.1.0
+- pkg:cargo/protosol@9.1.1

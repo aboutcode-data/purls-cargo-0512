@@ -1,4 +1,5 @@
 - pkg:cargo/proto_shim@0.1.0
+- pkg:cargo/proto_shim@0.10.0
 - pkg:cargo/proto_shim@0.2.0
 - pkg:cargo/proto_shim@0.2.1
 - pkg:cargo/proto_shim@0.2.2
@@ -30,3 +31,7 @@
 - pkg:cargo/proto_shim@0.8.0
 - pkg:cargo/proto_shim@0.8.1
 - pkg:cargo/proto_shim@0.8.2
+- pkg:cargo/proto_shim@0.8.3
+- pkg:cargo/proto_shim@0.8.4
+- pkg:cargo/proto_shim@0.8.5
+- pkg:cargo/proto_shim@0.9.0
