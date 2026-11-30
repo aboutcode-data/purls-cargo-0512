@@ -41,3 +41,4 @@
 - pkg:cargo/cpu-sig-tracker@0.28.1
 - pkg:cargo/cpu-sig-tracker@0.28.2
 - pkg:cargo/cpu-sig-tracker@0.29.0
+- pkg:cargo/cpu-sig-tracker@0.29.1
