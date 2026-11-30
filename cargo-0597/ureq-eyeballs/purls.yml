@@ -1,1 +1,2 @@
 - pkg:cargo/ureq-eyeballs@0.0.0
+- pkg:cargo/ureq-eyeballs@0.22.0
