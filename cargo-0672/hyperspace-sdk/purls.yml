@@ -15,3 +15,8 @@
 - pkg:cargo/hyperspace-sdk@3.1.6
 - pkg:cargo/hyperspace-sdk@3.1.7
 - pkg:cargo/hyperspace-sdk@4.0.0
+- pkg:cargo/hyperspace-sdk@4.1.0
+- pkg:cargo/hyperspace-sdk@4.2.0
+- pkg:cargo/hyperspace-sdk@4.2.3
+- pkg:cargo/hyperspace-sdk@4.2.4
+- pkg:cargo/hyperspace-sdk@4.2.5
