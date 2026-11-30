@@ -7,3 +7,7 @@
 - pkg:cargo/ttsync-fs@2.2.0
 - pkg:cargo/ttsync-fs@2.3.0
 - pkg:cargo/ttsync-fs@2.3.1
+- pkg:cargo/ttsync-fs@2.4.0
+- pkg:cargo/ttsync-fs@2.5.0
+- pkg:cargo/ttsync-fs@2.5.1
+- pkg:cargo/ttsync-fs@2.6.0
