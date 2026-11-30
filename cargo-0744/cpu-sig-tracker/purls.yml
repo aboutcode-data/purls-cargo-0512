@@ -29,3 +29,15 @@
 - pkg:cargo/cpu-sig-tracker@0.23.1
 - pkg:cargo/cpu-sig-tracker@0.24.0
 - pkg:cargo/cpu-sig-tracker@0.24.1
+- pkg:cargo/cpu-sig-tracker@0.25.0
+- pkg:cargo/cpu-sig-tracker@0.25.1
+- pkg:cargo/cpu-sig-tracker@0.25.2
+- pkg:cargo/cpu-sig-tracker@0.25.3
+- pkg:cargo/cpu-sig-tracker@0.25.4
+- pkg:cargo/cpu-sig-tracker@0.26.0
+- pkg:cargo/cpu-sig-tracker@0.27.0
+- pkg:cargo/cpu-sig-tracker@0.27.1
+- pkg:cargo/cpu-sig-tracker@0.28.0
+- pkg:cargo/cpu-sig-tracker@0.28.1
+- pkg:cargo/cpu-sig-tracker@0.28.2
+- pkg:cargo/cpu-sig-tracker@0.29.0
