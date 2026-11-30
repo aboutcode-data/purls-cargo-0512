@@ -49,3 +49,6 @@
 - pkg:cargo/shopify-client@1.5.7
 - pkg:cargo/shopify-client@1.5.8
 - pkg:cargo/shopify-client@1.5.9
+- pkg:cargo/shopify-client@1.6.0
+- pkg:cargo/shopify-client@1.6.1
+- pkg:cargo/shopify-client@1.7.0
