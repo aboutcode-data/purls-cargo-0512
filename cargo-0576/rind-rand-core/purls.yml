@@ -1,1 +1,2 @@
 - pkg:cargo/rind-rand-core@0.10.0
+- pkg:cargo/rind-rand-core@0.10.1
