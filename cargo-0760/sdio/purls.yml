@@ -12,3 +12,4 @@
 - pkg:cargo/sdio@0.5.1
 - pkg:cargo/sdio@0.5.2
 - pkg:cargo/sdio@0.5.3
+- pkg:cargo/sdio@0.5.4
