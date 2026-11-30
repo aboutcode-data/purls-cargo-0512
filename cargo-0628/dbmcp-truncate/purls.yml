@@ -1,3 +1,4 @@
 - pkg:cargo/dbmcp-truncate@0.0.0
 - pkg:cargo/dbmcp-truncate@0.20.0
 - pkg:cargo/dbmcp-truncate@0.21.0
+- pkg:cargo/dbmcp-truncate@0.22.0
