@@ -11,3 +11,4 @@
 - pkg:cargo/otel-arrow-dfe-contrib-nodes@0.65.0
 - pkg:cargo/otel-arrow-dfe-contrib-nodes@0.66.0
 - pkg:cargo/otel-arrow-dfe-contrib-nodes@0.67.0
+- pkg:cargo/otel-arrow-dfe-contrib-nodes@0.68.0
