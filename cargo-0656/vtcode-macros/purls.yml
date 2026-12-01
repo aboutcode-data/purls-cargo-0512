@@ -241,3 +241,4 @@
 - pkg:cargo/vtcode-macros@0.185.3
 - pkg:cargo/vtcode-macros@0.185.4
 - pkg:cargo/vtcode-macros@0.185.5
+- pkg:cargo/vtcode-macros@0.186.0
