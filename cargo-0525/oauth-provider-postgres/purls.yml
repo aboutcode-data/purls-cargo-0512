@@ -1,0 +1,2 @@
+- pkg:cargo/oauth-provider-postgres@0.1.0
+- pkg:cargo/oauth-provider-postgres@0.1.1
