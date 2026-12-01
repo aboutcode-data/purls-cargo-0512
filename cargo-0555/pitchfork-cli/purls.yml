@@ -60,6 +60,7 @@
 - pkg:cargo/pitchfork-cli@2.34.0
 - pkg:cargo/pitchfork-cli@2.35.0
 - pkg:cargo/pitchfork-cli@2.36.0
+- pkg:cargo/pitchfork-cli@2.37.0
 - pkg:cargo/pitchfork-cli@2.4.0
 - pkg:cargo/pitchfork-cli@2.5.0
 - pkg:cargo/pitchfork-cli@2.6.0
