@@ -4,3 +4,4 @@
 - pkg:cargo/sv-yosys@0.5.1
 - pkg:cargo/sv-yosys@0.6.0
 - pkg:cargo/sv-yosys@0.6.2
+- pkg:cargo/sv-yosys@0.7.0
