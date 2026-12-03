@@ -77,6 +77,12 @@
 - pkg:cargo/ifc-lite-geometry@3.2.0
 - pkg:cargo/ifc-lite-geometry@30.0.0
 - pkg:cargo/ifc-lite-geometry@30.1.0
+- pkg:cargo/ifc-lite-geometry@31.0.0
+- pkg:cargo/ifc-lite-geometry@31.0.1
+- pkg:cargo/ifc-lite-geometry@31.1.0
+- pkg:cargo/ifc-lite-geometry@31.1.1
+- pkg:cargo/ifc-lite-geometry@31.2.0
+- pkg:cargo/ifc-lite-geometry@31.3.0
 - pkg:cargo/ifc-lite-geometry@4.0.0
 - pkg:cargo/ifc-lite-geometry@4.1.0
 - pkg:cargo/ifc-lite-geometry@4.1.1
