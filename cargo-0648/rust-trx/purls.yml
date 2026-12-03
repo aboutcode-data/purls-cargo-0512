@@ -1,1 +1,2 @@
 - pkg:cargo/rust-trx@0.1.0
+- pkg:cargo/rust-trx@1.0.0

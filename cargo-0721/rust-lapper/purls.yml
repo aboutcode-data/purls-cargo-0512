@@ -25,3 +25,7 @@
 - pkg:cargo/rust-lapper@1.0.1
 - pkg:cargo/rust-lapper@1.1.0
 - pkg:cargo/rust-lapper@1.2.0
+- pkg:cargo/rust-lapper@1.3.0
+- pkg:cargo/rust-lapper@2.0.0
+- pkg:cargo/rust-lapper@2.0.0-beta.1
+- pkg:cargo/rust-lapper@2.0.1
