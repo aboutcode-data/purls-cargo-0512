@@ -1,3 +1,4 @@
 - pkg:cargo/apollo-opentelemetry-stdout@0.2.2
 - pkg:cargo/apollo-opentelemetry-stdout@0.2.3
 - pkg:cargo/apollo-opentelemetry-stdout@0.3.0
+- pkg:cargo/apollo-opentelemetry-stdout@0.4.0
