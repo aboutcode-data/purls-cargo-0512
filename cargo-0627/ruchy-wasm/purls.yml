@@ -68,3 +68,4 @@
 - pkg:cargo/ruchy-wasm@4.0.1
 - pkg:cargo/ruchy-wasm@4.2.0
 - pkg:cargo/ruchy-wasm@4.2.1
+- pkg:cargo/ruchy-wasm@5.0.0-beta.2

@@ -6,3 +6,6 @@
 - pkg:cargo/running-process-core@3.0.17
 - pkg:cargo/running-process-core@3.1.0
 - pkg:cargo/running-process-core@3.2.0
+- pkg:cargo/running-process-core@3.3.0
+- pkg:cargo/running-process-core@3.4.0
+- pkg:cargo/running-process-core@3.4.1
