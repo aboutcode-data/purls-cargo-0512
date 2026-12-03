@@ -13,6 +13,8 @@
 - pkg:cargo/rust_pay_wf@0.11.4
 - pkg:cargo/rust_pay_wf@0.11.5
 - pkg:cargo/rust_pay_wf@0.11.6
+- pkg:cargo/rust_pay_wf@0.11.7
+- pkg:cargo/rust_pay_wf@0.11.8
 - pkg:cargo/rust_pay_wf@0.4.5
 - pkg:cargo/rust_pay_wf@0.4.6
 - pkg:cargo/rust_pay_wf@0.4.7
