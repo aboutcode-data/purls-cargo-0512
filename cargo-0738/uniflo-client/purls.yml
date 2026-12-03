@@ -1,6 +1,11 @@
 - pkg:cargo/uniflo-client@0.2.0
 - pkg:cargo/uniflo-client@0.2.1
 - pkg:cargo/uniflo-client@0.2.10
+- pkg:cargo/uniflo-client@0.2.11
+- pkg:cargo/uniflo-client@0.2.12
+- pkg:cargo/uniflo-client@0.2.13
+- pkg:cargo/uniflo-client@0.2.14
+- pkg:cargo/uniflo-client@0.2.15
 - pkg:cargo/uniflo-client@0.2.2
 - pkg:cargo/uniflo-client@0.2.3
 - pkg:cargo/uniflo-client@0.2.4
