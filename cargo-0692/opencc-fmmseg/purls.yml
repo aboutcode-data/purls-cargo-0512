@@ -7,6 +7,11 @@
 - pkg:cargo/opencc-fmmseg@0.11.3
 - pkg:cargo/opencc-fmmseg@0.11.4
 - pkg:cargo/opencc-fmmseg@0.11.5
+- pkg:cargo/opencc-fmmseg@0.12.0
+- pkg:cargo/opencc-fmmseg@0.12.1
+- pkg:cargo/opencc-fmmseg@0.13.0
+- pkg:cargo/opencc-fmmseg@0.13.1
+- pkg:cargo/opencc-fmmseg@0.13.2
 - pkg:cargo/opencc-fmmseg@0.7.0
 - pkg:cargo/opencc-fmmseg@0.8.0
 - pkg:cargo/opencc-fmmseg@0.8.1
