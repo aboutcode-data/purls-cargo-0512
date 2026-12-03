@@ -52,3 +52,4 @@
 - pkg:cargo/ferrodock-cli@1.45.0
 - pkg:cargo/ferrodock-cli@1.46.0
 - pkg:cargo/ferrodock-cli@1.46.1
+- pkg:cargo/ferrodock-cli@1.46.2
