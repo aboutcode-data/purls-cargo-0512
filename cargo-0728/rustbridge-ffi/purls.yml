@@ -11,3 +11,4 @@
 - pkg:cargo/rustbridge-ffi@0.9.1
 - pkg:cargo/rustbridge-ffi@1.0.0
 - pkg:cargo/rustbridge-ffi@1.0.1
+- pkg:cargo/rustbridge-ffi@2.0.0
