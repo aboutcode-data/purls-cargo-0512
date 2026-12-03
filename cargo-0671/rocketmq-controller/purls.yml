@@ -1,1 +1,4 @@
 - pkg:cargo/rocketmq-controller@0.7.0
+- pkg:cargo/rocketmq-controller@0.9.0
+- pkg:cargo/rocketmq-controller@1.0.0
+- pkg:cargo/rocketmq-controller@1.1.0

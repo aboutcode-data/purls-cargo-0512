@@ -47,3 +47,5 @@
 - pkg:cargo/rocket-include-tera@0.5.6
 - pkg:cargo/rocket-include-tera@0.5.7
 - pkg:cargo/rocket-include-tera@0.5.8
+- pkg:cargo/rocket-include-tera@0.6.0
+- pkg:cargo/rocket-include-tera@0.6.1

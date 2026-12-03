@@ -1,0 +1,3 @@
+- pkg:cargo/rocketmq-tieredstore@0.9.0
+- pkg:cargo/rocketmq-tieredstore@1.0.0
+- pkg:cargo/rocketmq-tieredstore@1.1.0

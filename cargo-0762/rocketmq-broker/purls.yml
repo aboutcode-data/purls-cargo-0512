@@ -4,3 +4,5 @@
 - pkg:cargo/rocketmq-broker@0.5.0
 - pkg:cargo/rocketmq-broker@0.6.0
 - pkg:cargo/rocketmq-broker@0.7.0
+- pkg:cargo/rocketmq-broker@1.0.0
+- pkg:cargo/rocketmq-broker@1.1.0
