@@ -25,6 +25,13 @@
 - pkg:cargo/artifactize@0.24.0
 - pkg:cargo/artifactize@0.25.0
 - pkg:cargo/artifactize@0.25.1
+- pkg:cargo/artifactize@0.25.2
+- pkg:cargo/artifactize@0.26.0
+- pkg:cargo/artifactize@0.27.0
+- pkg:cargo/artifactize@0.27.1
+- pkg:cargo/artifactize@0.27.2
+- pkg:cargo/artifactize@0.28.0
+- pkg:cargo/artifactize@0.29.0
 - pkg:cargo/artifactize@0.5.0
 - pkg:cargo/artifactize@0.5.1
 - pkg:cargo/artifactize@0.5.2

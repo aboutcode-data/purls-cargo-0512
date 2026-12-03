@@ -26,3 +26,4 @@
 - pkg:cargo/arti-rpc-client-core@0.46.0
 - pkg:cargo/arti-rpc-client-core@0.47.0
 - pkg:cargo/arti-rpc-client-core@0.48.0
+- pkg:cargo/arti-rpc-client-core@0.49.0
