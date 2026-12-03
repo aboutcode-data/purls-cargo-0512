@@ -44,5 +44,12 @@
 - pkg:cargo/atomic-cli@0.37.0
 - pkg:cargo/atomic-cli@0.38.0
 - pkg:cargo/atomic-cli@0.40.0
+- pkg:cargo/atomic-cli@0.41.0
+- pkg:cargo/atomic-cli@0.41.0-beta.2
+- pkg:cargo/atomic-cli@0.41.0-beta.3
+- pkg:cargo/atomic-cli@0.41.0-beta.4
+- pkg:cargo/atomic-cli@0.41.0-beta.5
+- pkg:cargo/atomic-cli@0.41.0-beta.7
+- pkg:cargo/atomic-cli@0.41.0-beta.8
 - pkg:cargo/atomic-cli@0.6.0
 - pkg:cargo/atomic-cli@0.8.0
