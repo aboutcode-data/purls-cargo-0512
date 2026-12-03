@@ -1,2 +1,3 @@
 - pkg:cargo/ferroui-static-view-locator-macros@0.4.0
 - pkg:cargo/ferroui-static-view-locator-macros@0.5.0
+- pkg:cargo/ferroui-static-view-locator-macros@0.6.0

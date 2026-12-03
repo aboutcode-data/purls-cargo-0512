@@ -9,3 +9,5 @@
 - pkg:cargo/ferrum-execution@0.18.5
 - pkg:cargo/ferrum-execution@0.19.0
 - pkg:cargo/ferrum-execution@0.19.1
+- pkg:cargo/ferrum-execution@0.20.0
+- pkg:cargo/ferrum-execution@0.20.1
