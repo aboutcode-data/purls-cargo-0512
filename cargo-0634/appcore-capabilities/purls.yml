@@ -2,4 +2,10 @@
 - pkg:cargo/appcore-capabilities@1.0.1-rc.8
 - pkg:cargo/appcore-capabilities@1.0.2-rc
 - pkg:cargo/appcore-capabilities@1.0.3-rc
+- pkg:cargo/appcore-capabilities@1.0.4-rc
+- pkg:cargo/appcore-capabilities@1.0.4-rc.1
+- pkg:cargo/appcore-capabilities@1.0.4-rc.2
+- pkg:cargo/appcore-capabilities@1.0.4-rc.3
+- pkg:cargo/appcore-capabilities@1.0.4-rc.4
+- pkg:cargo/appcore-capabilities@1.0.4-rc.5
 - pkg:cargo/appcore-capabilities@2.0.0-alpha.1
