@@ -6,6 +6,11 @@
 - pkg:cargo/opthash@0.10.2
 - pkg:cargo/opthash@0.10.3
 - pkg:cargo/opthash@0.10.4
+- pkg:cargo/opthash@0.11.0
+- pkg:cargo/opthash@0.11.1
+- pkg:cargo/opthash@0.12.0
+- pkg:cargo/opthash@0.12.1
+- pkg:cargo/opthash@0.13.0
 - pkg:cargo/opthash@0.2.0
 - pkg:cargo/opthash@0.2.1
 - pkg:cargo/opthash@0.3.0
