@@ -1,0 +1,7 @@
+- pkg:cargo/rust-mcp-axum@0.2.3
+- pkg:cargo/rust-mcp-axum@1.0.0
+- pkg:cargo/rust-mcp-axum@1.0.1
+- pkg:cargo/rust-mcp-axum@1.0.2
+- pkg:cargo/rust-mcp-axum@2.0.0
+- pkg:cargo/rust-mcp-axum@2.0.1
+- pkg:cargo/rust-mcp-axum@2.0.2
