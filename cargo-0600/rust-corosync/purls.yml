@@ -4,4 +4,6 @@
 - pkg:cargo/rust-corosync@0.2.2
 - pkg:cargo/rust-corosync@0.2.3
 - pkg:cargo/rust-corosync@0.2.4
+- pkg:cargo/rust-corosync@3.1.10
 - pkg:cargo/rust-corosync@3.1.8-2-2fcda
+- pkg:cargo/rust-corosync@3.2.0
