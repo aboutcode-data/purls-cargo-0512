@@ -7,3 +7,5 @@
 - pkg:cargo/openapp-sdk-core-c-bridge@0.1.58
 - pkg:cargo/openapp-sdk-core-c-bridge@0.1.60
 - pkg:cargo/openapp-sdk-core-c-bridge@0.1.61
+- pkg:cargo/openapp-sdk-core-c-bridge@1.0.1
+- pkg:cargo/openapp-sdk-core-c-bridge@2.0.0
