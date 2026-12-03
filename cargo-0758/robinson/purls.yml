@@ -40,3 +40,7 @@
 - pkg:cargo/robinson@0.5.9
 - pkg:cargo/robinson@0.6.0
 - pkg:cargo/robinson@0.6.1
+- pkg:cargo/robinson@0.7.0
+- pkg:cargo/robinson@0.7.1
+- pkg:cargo/robinson@0.7.2
+- pkg:cargo/robinson@0.7.3
