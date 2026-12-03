@@ -35,6 +35,7 @@
 - pkg:cargo/taskcluster@117.0.0
 - pkg:cargo/taskcluster@117.1.0
 - pkg:cargo/taskcluster@117.2.0
+- pkg:cargo/taskcluster@118.0.0
 - pkg:cargo/taskcluster@40.0.3
 - pkg:cargo/taskcluster@41.0.0
 - pkg:cargo/taskcluster@41.0.1
