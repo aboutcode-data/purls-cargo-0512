@@ -3,6 +3,11 @@
 - pkg:cargo/skillpack@0.10.1
 - pkg:cargo/skillpack@0.11.1
 - pkg:cargo/skillpack@0.11.2
+- pkg:cargo/skillpack@0.12.0
+- pkg:cargo/skillpack@0.12.1
+- pkg:cargo/skillpack@0.13.0
+- pkg:cargo/skillpack@0.13.1
+- pkg:cargo/skillpack@0.13.2
 - pkg:cargo/skillpack@0.2.0
 - pkg:cargo/skillpack@0.2.1
 - pkg:cargo/skillpack@0.2.2
