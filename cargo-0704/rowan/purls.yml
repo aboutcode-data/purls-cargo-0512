@@ -41,6 +41,7 @@
 - pkg:cargo/rowan@0.15.16
 - pkg:cargo/rowan@0.15.17
 - pkg:cargo/rowan@0.15.18
+- pkg:cargo/rowan@0.15.19
 - pkg:cargo/rowan@0.15.2
 - pkg:cargo/rowan@0.15.3
 - pkg:cargo/rowan@0.15.4
@@ -52,6 +53,9 @@
 - pkg:cargo/rowan@0.16.0
 - pkg:cargo/rowan@0.16.1
 - pkg:cargo/rowan@0.16.2
+- pkg:cargo/rowan@0.17.0
+- pkg:cargo/rowan@0.18.0-alpha.1
+- pkg:cargo/rowan@0.18.0-alpha.2
 - pkg:cargo/rowan@0.2.0
 - pkg:cargo/rowan@0.3.0
 - pkg:cargo/rowan@0.3.1
