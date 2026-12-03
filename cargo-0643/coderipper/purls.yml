@@ -20,6 +20,12 @@
 - pkg:cargo/coderipper@0.47.5
 - pkg:cargo/coderipper@0.48.0
 - pkg:cargo/coderipper@0.48.1
+- pkg:cargo/coderipper@0.48.10
+- pkg:cargo/coderipper@0.48.12
+- pkg:cargo/coderipper@0.48.14
+- pkg:cargo/coderipper@0.48.6
+- pkg:cargo/coderipper@0.48.7
+- pkg:cargo/coderipper@0.48.9
 - pkg:cargo/coderipper@0.6.11
 - pkg:cargo/coderipper@0.6.14
 - pkg:cargo/coderipper@0.6.17
