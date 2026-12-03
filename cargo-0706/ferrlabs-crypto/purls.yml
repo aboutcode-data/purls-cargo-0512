@@ -1,3 +1,5 @@
 - pkg:cargo/ferrlabs-crypto@2.5.1
 - pkg:cargo/ferrlabs-crypto@2.5.2
 - pkg:cargo/ferrlabs-crypto@3.0.0
+- pkg:cargo/ferrlabs-crypto@3.1.0
+- pkg:cargo/ferrlabs-crypto@3.1.1

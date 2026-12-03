@@ -1,1 +1,3 @@
 - pkg:cargo/ferriscope-smithay@0.7.1%2Ba9822e8
+- pkg:cargo/ferriscope-smithay@0.7.2%2Ba9822e8
+- pkg:cargo/ferriscope-smithay@0.7.3%2Bdc1d71f
