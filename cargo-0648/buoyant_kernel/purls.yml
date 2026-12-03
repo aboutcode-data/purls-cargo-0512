@@ -5,3 +5,10 @@
 - pkg:cargo/buoyant_kernel@0.21.103
 - pkg:cargo/buoyant_kernel@0.21.200
 - pkg:cargo/buoyant_kernel@0.22.0
+- pkg:cargo/buoyant_kernel@0.22.2
+- pkg:cargo/buoyant_kernel@0.25.0
+- pkg:cargo/buoyant_kernel@0.25.1
+- pkg:cargo/buoyant_kernel@0.28.0
+- pkg:cargo/buoyant_kernel@0.28.1
+- pkg:cargo/buoyant_kernel@0.30.1
+- pkg:cargo/buoyant_kernel@0.30.2
