@@ -1,1 +1,2 @@
 - pkg:cargo/bustools_core@0.14.1
+- pkg:cargo/bustools_core@0.16.2
