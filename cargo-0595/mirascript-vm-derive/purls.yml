@@ -1,4 +1,7 @@
 - pkg:cargo/mirascript-vm-derive@0.1.100
+- pkg:cargo/mirascript-vm-derive@0.1.102
+- pkg:cargo/mirascript-vm-derive@0.1.103
+- pkg:cargo/mirascript-vm-derive@0.1.105
 - pkg:cargo/mirascript-vm-derive@0.1.87
 - pkg:cargo/mirascript-vm-derive@0.1.88
 - pkg:cargo/mirascript-vm-derive@0.1.89
