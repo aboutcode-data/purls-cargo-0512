@@ -1,0 +1,4 @@
+- pkg:cargo/ferrlabs-db@2.6.1
+- pkg:cargo/ferrlabs-db@2.7.0
+- pkg:cargo/ferrlabs-db@2.7.1
+- pkg:cargo/ferrlabs-db@3.0.0
