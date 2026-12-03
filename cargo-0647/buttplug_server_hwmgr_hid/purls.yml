@@ -1,3 +1,6 @@
 - pkg:cargo/buttplug_server_hwmgr_hid@10.0.0
 - pkg:cargo/buttplug_server_hwmgr_hid@10.0.1
 - pkg:cargo/buttplug_server_hwmgr_hid@10.0.2
+- pkg:cargo/buttplug_server_hwmgr_hid@10.0.3
+- pkg:cargo/buttplug_server_hwmgr_hid@10.0.4
+- pkg:cargo/buttplug_server_hwmgr_hid@11.0.0
