@@ -1,0 +1,9 @@
+- pkg:cargo/misskey-terminal-client@0.1.0
+- pkg:cargo/misskey-terminal-client@0.1.1
+- pkg:cargo/misskey-terminal-client@0.16.0
+- pkg:cargo/misskey-terminal-client@0.17.0
+- pkg:cargo/misskey-terminal-client@0.17.1
+- pkg:cargo/misskey-terminal-client@0.18.0
+- pkg:cargo/misskey-terminal-client@0.20.0
+- pkg:cargo/misskey-terminal-client@0.20.1
+- pkg:cargo/misskey-terminal-client@0.21.0
