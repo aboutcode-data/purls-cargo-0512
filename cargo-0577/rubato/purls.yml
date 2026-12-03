@@ -30,3 +30,8 @@
 - pkg:cargo/rubato@1.0.0-preview.1
 - pkg:cargo/rubato@1.0.1
 - pkg:cargo/rubato@2.0.0
+- pkg:cargo/rubato@3.0.0
+- pkg:cargo/rubato@4.0.0
+- pkg:cargo/rubato@5.0.0
+- pkg:cargo/rubato@5.0.1
+- pkg:cargo/rubato@5.1.0
