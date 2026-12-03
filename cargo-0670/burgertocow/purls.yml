@@ -2,3 +2,7 @@
 - pkg:cargo/burgertocow@0.2.0-rc.1
 - pkg:cargo/burgertocow@0.3.1
 - pkg:cargo/burgertocow@0.4.0
+- pkg:cargo/burgertocow@0.4.1-rc.1
+- pkg:cargo/burgertocow@0.4.1-rc.2
+- pkg:cargo/burgertocow@0.4.1-rc.3
+- pkg:cargo/burgertocow@0.4.2-release-rc
