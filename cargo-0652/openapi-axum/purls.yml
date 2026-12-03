@@ -1,0 +1,5 @@
+- pkg:cargo/openapi-axum@0.1.0
+- pkg:cargo/openapi-axum@0.1.1
+- pkg:cargo/openapi-axum@0.2.0
+- pkg:cargo/openapi-axum@0.3.0
+- pkg:cargo/openapi-axum@0.4.0
