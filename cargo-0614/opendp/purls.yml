@@ -289,6 +289,7 @@
 - pkg:cargo/opendp@0.15.1
 - pkg:cargo/opendp@0.15.1-beta.20260528.1
 - pkg:cargo/opendp@0.15.1-dev.20260714.1
+- pkg:cargo/opendp@0.15.1-dev.20261007.1
 - pkg:cargo/opendp@0.15.1-nightly.20260528.1
 - pkg:cargo/opendp@0.15.1-nightly.20260614.1
 - pkg:cargo/opendp@0.15.1-nightly.20260621.1
@@ -302,6 +303,19 @@
 - pkg:cargo/opendp@0.15.1-nightly.20260816.1
 - pkg:cargo/opendp@0.15.1-nightly.20260823.1
 - pkg:cargo/opendp@0.15.1-nightly.20260830.1
+- pkg:cargo/opendp@0.15.1-nightly.20260906.1
+- pkg:cargo/opendp@0.15.1-nightly.20260913.1
+- pkg:cargo/opendp@0.15.1-nightly.20260920.1
+- pkg:cargo/opendp@0.15.1-nightly.20260927.1
+- pkg:cargo/opendp@0.15.1-nightly.20261004.1
+- pkg:cargo/opendp@0.16.0
+- pkg:cargo/opendp@0.16.0-beta.20261006.2
+- pkg:cargo/opendp@0.16.0-nightly.20261005.1
+- pkg:cargo/opendp@0.16.0-nightly.20261025.1
+- pkg:cargo/opendp@0.16.0-nightly.20261101.1
+- pkg:cargo/opendp@0.16.0-nightly.20261117.99
+- pkg:cargo/opendp@0.16.0-nightly.20261122.1
+- pkg:cargo/opendp@0.16.0-nightly.20261129.1
 - pkg:cargo/opendp@0.2.0
 - pkg:cargo/opendp@0.2.0-rc.1
 - pkg:cargo/opendp@0.2.0-rc.2
