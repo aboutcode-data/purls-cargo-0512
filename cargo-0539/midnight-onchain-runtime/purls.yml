@@ -4,3 +4,5 @@
 - pkg:cargo/midnight-onchain-runtime@3.1.0
 - pkg:cargo/midnight-onchain-runtime@3.1.1
 - pkg:cargo/midnight-onchain-runtime@3.1.2
+- pkg:cargo/midnight-onchain-runtime@4.0.0
+- pkg:cargo/midnight-onchain-runtime@4.0.1
