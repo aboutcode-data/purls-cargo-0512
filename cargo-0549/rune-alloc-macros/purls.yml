@@ -5,3 +5,4 @@
 - pkg:cargo/rune-alloc-macros@0.13.4
 - pkg:cargo/rune-alloc-macros@0.14.0
 - pkg:cargo/rune-alloc-macros@0.14.1
+- pkg:cargo/rune-alloc-macros@0.14.2

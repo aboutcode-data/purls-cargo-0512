@@ -1,1 +1,4 @@
 - pkg:cargo/rune-sha1@0.1.0
+- pkg:cargo/rune-sha1@0.1.1
+- pkg:cargo/rune-sha1@0.2.0
+- pkg:cargo/rune-sha1@0.2.1
