@@ -1,1 +1,2 @@
 - pkg:cargo/rustler_stored_term@0.1.0
+- pkg:cargo/rustler_stored_term@0.2.0
