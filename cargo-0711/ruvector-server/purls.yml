@@ -2,3 +2,4 @@
 - pkg:cargo/ruvector-server@0.1.22
 - pkg:cargo/ruvector-server@0.1.29
 - pkg:cargo/ruvector-server@0.1.30
+- pkg:cargo/ruvector-server@2.3.0
