@@ -23,6 +23,12 @@
 - pkg:cargo/ifc-lite-clash@28.3.0
 - pkg:cargo/ifc-lite-clash@30.0.0
 - pkg:cargo/ifc-lite-clash@30.1.0
+- pkg:cargo/ifc-lite-clash@31.0.0
+- pkg:cargo/ifc-lite-clash@31.0.1
+- pkg:cargo/ifc-lite-clash@31.1.0
+- pkg:cargo/ifc-lite-clash@31.1.1
+- pkg:cargo/ifc-lite-clash@31.2.0
+- pkg:cargo/ifc-lite-clash@31.3.0
 - pkg:cargo/ifc-lite-clash@4.0.0
 - pkg:cargo/ifc-lite-clash@4.1.0
 - pkg:cargo/ifc-lite-clash@4.1.1
