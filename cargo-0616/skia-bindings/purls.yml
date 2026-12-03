@@ -2,6 +2,11 @@
 - pkg:cargo/skia-bindings@0.14.2
 - pkg:cargo/skia-bindings@0.14.4
 - pkg:cargo/skia-bindings@0.15.0
+- pkg:cargo/skia-bindings@0.153.2
+- pkg:cargo/skia-bindings@0.153.3
+- pkg:cargo/skia-bindings@0.156.0
+- pkg:cargo/skia-bindings@0.157.0
+- pkg:cargo/skia-bindings@0.158.0
 - pkg:cargo/skia-bindings@0.16.0
 - pkg:cargo/skia-bindings@0.17.0
 - pkg:cargo/skia-bindings@0.18.0
