@@ -35,6 +35,7 @@
 - pkg:cargo/rust-ipfs@0.14.0
 - pkg:cargo/rust-ipfs@0.14.1
 - pkg:cargo/rust-ipfs@0.15.0
+- pkg:cargo/rust-ipfs@0.16.0
 - pkg:cargo/rust-ipfs@0.3.0
 - pkg:cargo/rust-ipfs@0.3.0-alpha
 - pkg:cargo/rust-ipfs@0.3.0-alpha.1
