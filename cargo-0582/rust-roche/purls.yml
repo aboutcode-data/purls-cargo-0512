@@ -7,3 +7,9 @@
 - pkg:cargo/rust-roche@0.2.7
 - pkg:cargo/rust-roche@0.2.8
 - pkg:cargo/rust-roche@0.3.0
+- pkg:cargo/rust-roche@0.4.1
+- pkg:cargo/rust-roche@0.4.2
+- pkg:cargo/rust-roche@0.4.4
+- pkg:cargo/rust-roche@0.4.5
+- pkg:cargo/rust-roche@0.5.0
+- pkg:cargo/rust-roche@0.5.1
