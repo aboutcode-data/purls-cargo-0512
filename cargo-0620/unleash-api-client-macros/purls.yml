@@ -3,3 +3,4 @@
 - pkg:cargo/unleash-api-client-macros@0.16.0-beta.1
 - pkg:cargo/unleash-api-client-macros@0.17.0
 - pkg:cargo/unleash-api-client-macros@0.17.1
+- pkg:cargo/unleash-api-client-macros@0.18.0
