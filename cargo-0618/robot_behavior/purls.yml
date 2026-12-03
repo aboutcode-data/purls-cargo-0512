@@ -24,3 +24,9 @@
 - pkg:cargo/robot_behavior@0.5.1
 - pkg:cargo/robot_behavior@0.5.2
 - pkg:cargo/robot_behavior@0.5.3
+- pkg:cargo/robot_behavior@0.5.4
+- pkg:cargo/robot_behavior@0.6.0
+- pkg:cargo/robot_behavior@0.6.1
+- pkg:cargo/robot_behavior@0.7.0
+- pkg:cargo/robot_behavior@0.8.0
+- pkg:cargo/robot_behavior@0.8.1
