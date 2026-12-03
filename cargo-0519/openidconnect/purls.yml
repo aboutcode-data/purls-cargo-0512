@@ -48,3 +48,4 @@
 - pkg:cargo/openidconnect@4.0.0-alpha.2
 - pkg:cargo/openidconnect@4.0.0-rc.1
 - pkg:cargo/openidconnect@4.0.1
+- pkg:cargo/openidconnect@4.1.0
