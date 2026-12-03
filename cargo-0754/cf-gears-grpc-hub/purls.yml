@@ -27,3 +27,4 @@
 - pkg:cargo/cf-gears-grpc-hub@0.5.2
 - pkg:cargo/cf-gears-grpc-hub@0.5.3
 - pkg:cargo/cf-gears-grpc-hub@0.5.4
+- pkg:cargo/cf-gears-grpc-hub@0.5.5

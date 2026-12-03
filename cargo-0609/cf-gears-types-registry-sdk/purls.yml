@@ -18,3 +18,5 @@
 - pkg:cargo/cf-gears-types-registry-sdk@0.5.2
 - pkg:cargo/cf-gears-types-registry-sdk@0.5.3
 - pkg:cargo/cf-gears-types-registry-sdk@0.6.0
+- pkg:cargo/cf-gears-types-registry-sdk@0.6.1
+- pkg:cargo/cf-gears-types-registry-sdk@0.7.0
