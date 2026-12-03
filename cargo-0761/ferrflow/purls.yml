@@ -320,6 +320,7 @@
 - pkg:cargo/ferrflow@7.37.3
 - pkg:cargo/ferrflow@7.37.4
 - pkg:cargo/ferrflow@7.37.5
+- pkg:cargo/ferrflow@7.37.6
 - pkg:cargo/ferrflow@7.4.0
 - pkg:cargo/ferrflow@7.4.1
 - pkg:cargo/ferrflow@7.4.2
