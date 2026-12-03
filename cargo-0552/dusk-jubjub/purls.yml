@@ -17,6 +17,7 @@
 - pkg:cargo/dusk-jubjub@0.15.0
 - pkg:cargo/dusk-jubjub@0.15.1
 - pkg:cargo/dusk-jubjub@0.15.2
+- pkg:cargo/dusk-jubjub@0.16.0
 - pkg:cargo/dusk-jubjub@0.3.1
 - pkg:cargo/dusk-jubjub@0.3.10
 - pkg:cargo/dusk-jubjub@0.3.2
