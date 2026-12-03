@@ -4,3 +4,4 @@
 - pkg:cargo/atproto-dasl@0.14.3
 - pkg:cargo/atproto-dasl@0.14.4
 - pkg:cargo/atproto-dasl@0.14.5
+- pkg:cargo/atproto-dasl@0.15.0

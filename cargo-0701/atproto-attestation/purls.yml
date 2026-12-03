@@ -1,3 +1,4 @@
 - pkg:cargo/atproto-attestation@0.14.0
 - pkg:cargo/atproto-attestation@0.14.4
 - pkg:cargo/atproto-attestation@0.14.5
+- pkg:cargo/atproto-attestation@0.15.0
