@@ -99,6 +99,17 @@
 - pkg:cargo/cyt-indexer@2.15.2
 - pkg:cargo/cyt-indexer@2.15.3
 - pkg:cargo/cyt-indexer@2.15.4
+- pkg:cargo/cyt-indexer@2.16.0
+- pkg:cargo/cyt-indexer@2.16.1
+- pkg:cargo/cyt-indexer@2.16.2
+- pkg:cargo/cyt-indexer@2.16.3
+- pkg:cargo/cyt-indexer@2.17.0
+- pkg:cargo/cyt-indexer@2.17.1
+- pkg:cargo/cyt-indexer@2.17.2
+- pkg:cargo/cyt-indexer@2.17.3
+- pkg:cargo/cyt-indexer@2.17.4
+- pkg:cargo/cyt-indexer@2.17.5
+- pkg:cargo/cyt-indexer@2.17.6
 - pkg:cargo/cyt-indexer@2.2.0
 - pkg:cargo/cyt-indexer@2.3.0
 - pkg:cargo/cyt-indexer@2.3.1
