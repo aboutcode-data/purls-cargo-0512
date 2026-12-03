@@ -8,6 +8,12 @@
 - pkg:cargo/rustoku-lib@0.12.3
 - pkg:cargo/rustoku-lib@0.13.0
 - pkg:cargo/rustoku-lib@0.14.0
+- pkg:cargo/rustoku-lib@0.15.0
+- pkg:cargo/rustoku-lib@0.15.1
+- pkg:cargo/rustoku-lib@0.15.2
+- pkg:cargo/rustoku-lib@0.15.3
+- pkg:cargo/rustoku-lib@0.15.4
+- pkg:cargo/rustoku-lib@0.16.0
 - pkg:cargo/rustoku-lib@0.9.1
 - pkg:cargo/rustoku-lib@0.9.2
 - pkg:cargo/rustoku-lib@0.9.3
