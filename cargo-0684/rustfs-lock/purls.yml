@@ -1,1 +1,3 @@
 - pkg:cargo/rustfs-lock@0.0.3
+- pkg:cargo/rustfs-lock@1.0.0
+- pkg:cargo/rustfs-lock@1.0.1
