@@ -1,5 +1,7 @@
 - pkg:cargo/mif-rh-cli@0.10.0
 - pkg:cargo/mif-rh-cli@0.11.0
+- pkg:cargo/mif-rh-cli@0.12.0
+- pkg:cargo/mif-rh-cli@0.13.0
 - pkg:cargo/mif-rh-cli@0.2.0
 - pkg:cargo/mif-rh-cli@0.3.0
 - pkg:cargo/mif-rh-cli@0.3.1
