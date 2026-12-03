@@ -1,0 +1,10 @@
+- pkg:cargo/rustls-pure@0.13.0
+- pkg:cargo/rustls-pure@0.14.0
+- pkg:cargo/rustls-pure@0.14.1
+- pkg:cargo/rustls-pure@0.15.0
+- pkg:cargo/rustls-pure@0.15.1
+- pkg:cargo/rustls-pure@0.15.2
+- pkg:cargo/rustls-pure@0.15.3
+- pkg:cargo/rustls-pure@0.15.4
+- pkg:cargo/rustls-pure@0.15.5
+- pkg:cargo/rustls-pure@0.15.6
