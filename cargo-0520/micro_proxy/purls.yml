@@ -24,3 +24,4 @@
 - pkg:cargo/micro_proxy@0.7.0-alpha.5
 - pkg:cargo/micro_proxy@0.7.0-alpha.6
 - pkg:cargo/micro_proxy@0.7.0-alpha.7
+- pkg:cargo/micro_proxy@1.0.0
