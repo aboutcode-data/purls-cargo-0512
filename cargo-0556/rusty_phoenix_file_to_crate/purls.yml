@@ -1,1 +1,5 @@
 - pkg:cargo/rusty_phoenix_file_to_crate@1.2.0
+- pkg:cargo/rusty_phoenix_file_to_crate@1.2.1
+- pkg:cargo/rusty_phoenix_file_to_crate@1.2.2
+- pkg:cargo/rusty_phoenix_file_to_crate@2.0.0
+- pkg:cargo/rusty_phoenix_file_to_crate@2.1.0
