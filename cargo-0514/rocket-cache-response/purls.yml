@@ -13,3 +13,4 @@
 - pkg:cargo/rocket-cache-response@0.6.2
 - pkg:cargo/rocket-cache-response@0.6.3
 - pkg:cargo/rocket-cache-response@0.6.4
+- pkg:cargo/rocket-cache-response@0.7.0
