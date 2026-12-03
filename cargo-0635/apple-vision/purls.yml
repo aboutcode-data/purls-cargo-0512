@@ -10,6 +10,10 @@
 - pkg:cargo/apple-vision@0.16.5
 - pkg:cargo/apple-vision@0.16.6
 - pkg:cargo/apple-vision@0.16.7
+- pkg:cargo/apple-vision@0.17.0
+- pkg:cargo/apple-vision@0.17.1
+- pkg:cargo/apple-vision@0.17.2
+- pkg:cargo/apple-vision@0.18.0
 - pkg:cargo/apple-vision@0.3.0
 - pkg:cargo/apple-vision@0.4.0
 - pkg:cargo/apple-vision@0.5.0
