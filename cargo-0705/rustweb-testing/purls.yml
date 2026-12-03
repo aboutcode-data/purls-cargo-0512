@@ -1,0 +1,5 @@
+- pkg:cargo/rustweb-testing@0.2.0
+- pkg:cargo/rustweb-testing@1.0.0
+- pkg:cargo/rustweb-testing@1.0.0-rc.1
+- pkg:cargo/rustweb-testing@1.1.0
+- pkg:cargo/rustweb-testing@1.1.1
