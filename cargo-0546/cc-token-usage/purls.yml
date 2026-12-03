@@ -18,3 +18,5 @@
 - pkg:cargo/cc-token-usage@2.0.2
 - pkg:cargo/cc-token-usage@3.0.0
 - pkg:cargo/cc-token-usage@3.0.1
+- pkg:cargo/cc-token-usage@3.1.0
+- pkg:cargo/cc-token-usage@3.1.1
