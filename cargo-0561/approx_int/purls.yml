@@ -2,3 +2,4 @@
 - pkg:cargo/approx_int@1.0.1
 - pkg:cargo/approx_int@1.1.1
 - pkg:cargo/approx_int@1.2.1
+- pkg:cargo/approx_int@2.0.0
