@@ -2,6 +2,14 @@
 - pkg:cargo/apis-saltans-zdp@0.1.1
 - pkg:cargo/apis-saltans-zdp@0.1.2
 - pkg:cargo/apis-saltans-zdp@0.10.0
+- pkg:cargo/apis-saltans-zdp@0.10.1
+- pkg:cargo/apis-saltans-zdp@0.11.0
+- pkg:cargo/apis-saltans-zdp@0.12.0
+- pkg:cargo/apis-saltans-zdp@0.13.0
+- pkg:cargo/apis-saltans-zdp@0.13.1
+- pkg:cargo/apis-saltans-zdp@0.13.2
+- pkg:cargo/apis-saltans-zdp@0.14.0
+- pkg:cargo/apis-saltans-zdp@0.15.0
 - pkg:cargo/apis-saltans-zdp@0.2.0
 - pkg:cargo/apis-saltans-zdp@0.3.0
 - pkg:cargo/apis-saltans-zdp@0.4.0
