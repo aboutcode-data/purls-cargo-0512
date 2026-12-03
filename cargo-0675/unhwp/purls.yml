@@ -36,6 +36,8 @@
 - pkg:cargo/unhwp@0.23.0
 - pkg:cargo/unhwp@0.23.1
 - pkg:cargo/unhwp@0.24.0
+- pkg:cargo/unhwp@0.24.1
+- pkg:cargo/unhwp@0.24.2
 - pkg:cargo/unhwp@0.3.0
 - pkg:cargo/unhwp@0.3.1
 - pkg:cargo/unhwp@0.3.2
