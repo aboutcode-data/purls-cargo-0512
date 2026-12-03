@@ -49,3 +49,5 @@
 - pkg:cargo/runtimelib@1.6.0
 - pkg:cargo/runtimelib@2.0.0
 - pkg:cargo/runtimelib@3.0.0
+- pkg:cargo/runtimelib@4.0.0
+- pkg:cargo/runtimelib@5.0.0

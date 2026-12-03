@@ -1,0 +1,4 @@
+- pkg:cargo/runtime-svc-registry-adapter@0.11.0
+- pkg:cargo/runtime-svc-registry-adapter@0.11.1
+- pkg:cargo/runtime-svc-registry-adapter@0.11.2
+- pkg:cargo/runtime-svc-registry-adapter@0.12.0
