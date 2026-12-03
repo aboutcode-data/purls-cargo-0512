@@ -1,4 +1,6 @@
 - pkg:cargo/mise-interactive-config@2026.10.0
+- pkg:cargo/mise-interactive-config@2026.11.0
+- pkg:cargo/mise-interactive-config@2026.11.1
 - pkg:cargo/mise-interactive-config@2026.2.0
 - pkg:cargo/mise-interactive-config@2026.2.1
 - pkg:cargo/mise-interactive-config@2026.2.2
