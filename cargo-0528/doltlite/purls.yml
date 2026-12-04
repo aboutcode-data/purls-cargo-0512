@@ -25,6 +25,7 @@
 - pkg:cargo/doltlite@0.51.15
 - pkg:cargo/doltlite@0.51.16
 - pkg:cargo/doltlite@0.51.17
+- pkg:cargo/doltlite@0.51.18
 - pkg:cargo/doltlite@0.51.2
 - pkg:cargo/doltlite@0.51.3
 - pkg:cargo/doltlite@0.51.4
