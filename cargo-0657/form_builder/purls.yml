@@ -13,3 +13,5 @@
 - pkg:cargo/form_builder@1.2.0
 - pkg:cargo/form_builder@1.2.1
 - pkg:cargo/form_builder@1.2.2
+- pkg:cargo/form_builder@2.0.0
+- pkg:cargo/form_builder@2.0.1
