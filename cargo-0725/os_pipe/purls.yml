@@ -29,3 +29,4 @@
 - pkg:cargo/os_pipe@1.2.1
 - pkg:cargo/os_pipe@1.2.2
 - pkg:cargo/os_pipe@1.2.3
+- pkg:cargo/os_pipe@1.2.4
