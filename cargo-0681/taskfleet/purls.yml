@@ -26,6 +26,7 @@
 - pkg:cargo/taskfleet@0.23.2
 - pkg:cargo/taskfleet@0.23.3
 - pkg:cargo/taskfleet@0.23.4
+- pkg:cargo/taskfleet@0.24.0
 - pkg:cargo/taskfleet@0.6.1
 - pkg:cargo/taskfleet@0.7.0
 - pkg:cargo/taskfleet@0.7.1
