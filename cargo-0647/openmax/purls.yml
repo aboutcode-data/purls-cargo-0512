@@ -1,4 +1,7 @@
 - pkg:cargo/openmax@2026.11.6
 - pkg:cargo/openmax@2026.11.7
+- pkg:cargo/openmax@2026.12.10
+- pkg:cargo/openmax@2026.12.11
 - pkg:cargo/openmax@2026.12.7
 - pkg:cargo/openmax@2026.12.8
+- pkg:cargo/openmax@2026.12.9
