@@ -27,6 +27,7 @@
 - pkg:cargo/rom-weaver-containers@0.25.0
 - pkg:cargo/rom-weaver-containers@0.25.1
 - pkg:cargo/rom-weaver-containers@0.26.0
+- pkg:cargo/rom-weaver-containers@0.26.1
 - pkg:cargo/rom-weaver-containers@0.6.0
 - pkg:cargo/rom-weaver-containers@0.6.7
 - pkg:cargo/rom-weaver-containers@0.7.1
