@@ -1,0 +1,16 @@
+- pkg:cargo/fork-rustrtc@0.4.20-preview
+- pkg:cargo/fork-rustrtc@0.4.21-preview
+- pkg:cargo/fork-rustrtc@0.4.22
+- pkg:cargo/fork-rustrtc@0.4.23
+- pkg:cargo/fork-rustrtc@0.4.24
+- pkg:cargo/fork-rustrtc@0.6.4
+- pkg:cargo/fork-rustrtc@0.6.5
+- pkg:cargo/fork-rustrtc@0.6.5-rc.1
+- pkg:cargo/fork-rustrtc@0.6.5-rc.2
+- pkg:cargo/fork-rustrtc@0.6.5-rc.3
+- pkg:cargo/fork-rustrtc@0.6.5-rc.4
+- pkg:cargo/fork-rustrtc@0.6.5-rc.5
+- pkg:cargo/fork-rustrtc@0.6.5-rc.6
+- pkg:cargo/fork-rustrtc@0.6.5-rc.7
+- pkg:cargo/fork-rustrtc@0.6.5-rc.8
+- pkg:cargo/fork-rustrtc@0.6.5-rc.9
