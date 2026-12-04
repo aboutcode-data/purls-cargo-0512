@@ -21,6 +21,7 @@
 - pkg:cargo/rustcdc@0.23.0
 - pkg:cargo/rustcdc@0.23.1
 - pkg:cargo/rustcdc@0.23.2
+- pkg:cargo/rustcdc@0.24.0
 - pkg:cargo/rustcdc@0.3.0
 - pkg:cargo/rustcdc@0.4.0
 - pkg:cargo/rustcdc@0.5.0
