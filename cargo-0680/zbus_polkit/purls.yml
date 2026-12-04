@@ -14,3 +14,7 @@
 - pkg:cargo/zbus_polkit@3.0.1
 - pkg:cargo/zbus_polkit@4.0.0
 - pkg:cargo/zbus_polkit@5.0.0
+- pkg:cargo/zbus_polkit@5.1.0
+- pkg:cargo/zbus_polkit@6.0.0
+- pkg:cargo/zbus_polkit@7.0.0
+- pkg:cargo/zbus_polkit@7.1.0
