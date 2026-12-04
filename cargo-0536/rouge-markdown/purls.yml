@@ -1,6 +1,8 @@
 - pkg:cargo/rouge-markdown@0.1.0
 - pkg:cargo/rouge-markdown@0.1.1
 - pkg:cargo/rouge-markdown@0.1.2
+- pkg:cargo/rouge-markdown@0.10.0
+- pkg:cargo/rouge-markdown@0.11.0
 - pkg:cargo/rouge-markdown@0.2.0
 - pkg:cargo/rouge-markdown@0.3.0
 - pkg:cargo/rouge-markdown@0.4.0
