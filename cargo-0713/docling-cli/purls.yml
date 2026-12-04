@@ -310,3 +310,5 @@
 - pkg:cargo/docling-cli@2.9.0
 - pkg:cargo/docling-cli@2.9.1
 - pkg:cargo/docling-cli@2.9.2
+- pkg:cargo/docling-cli@2.92.0
+- pkg:cargo/docling-cli@2.94.2
