@@ -41,5 +41,6 @@
 - pkg:cargo/miden-package-registry@0.36.4
 - pkg:cargo/miden-package-registry@0.36.5
 - pkg:cargo/miden-package-registry@0.36.6
+- pkg:cargo/miden-package-registry@0.36.7
 - pkg:cargo/miden-package-registry@1.0.0-rc.0
 - pkg:cargo/miden-package-registry@1.0.0-rc.1
