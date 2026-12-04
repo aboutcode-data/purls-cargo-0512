@@ -7,3 +7,4 @@
 - pkg:cargo/skia-rs@0.2.7
 - pkg:cargo/skia-rs@0.3.0
 - pkg:cargo/skia-rs@0.4.0
+- pkg:cargo/skia-rs@0.5.1
