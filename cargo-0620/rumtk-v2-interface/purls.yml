@@ -15,6 +15,7 @@
 - pkg:cargo/rumtk-v2-interface@0.2.25
 - pkg:cargo/rumtk-v2-interface@0.2.26
 - pkg:cargo/rumtk-v2-interface@0.2.27
+- pkg:cargo/rumtk-v2-interface@0.2.29
 - pkg:cargo/rumtk-v2-interface@0.2.3
 - pkg:cargo/rumtk-v2-interface@0.2.5
 - pkg:cargo/rumtk-v2-interface@0.2.6
