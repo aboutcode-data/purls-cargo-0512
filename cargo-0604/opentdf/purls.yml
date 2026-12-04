@@ -8,3 +8,5 @@
 - pkg:cargo/opentdf@0.20.0
 - pkg:cargo/opentdf@0.21.0
 - pkg:cargo/opentdf@0.22.0
+- pkg:cargo/opentdf@0.23.0
+- pkg:cargo/opentdf@0.24.0
