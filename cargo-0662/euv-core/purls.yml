@@ -402,6 +402,8 @@
 - pkg:cargo/euv-core@0.5.8
 - pkg:cargo/euv-core@0.5.9
 - pkg:cargo/euv-core@0.50.0
+- pkg:cargo/euv-core@0.51.0
+- pkg:cargo/euv-core@0.52.0
 - pkg:cargo/euv-core@0.6.0
 - pkg:cargo/euv-core@0.6.1
 - pkg:cargo/euv-core@0.6.10
