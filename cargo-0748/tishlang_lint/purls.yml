@@ -79,3 +79,4 @@
 - pkg:cargo/tishlang_lint@4.2.4
 - pkg:cargo/tishlang_lint@4.2.5
 - pkg:cargo/tishlang_lint@4.2.7
+- pkg:cargo/tishlang_lint@4.3.0

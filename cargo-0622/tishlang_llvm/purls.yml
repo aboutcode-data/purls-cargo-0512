@@ -82,3 +82,4 @@
 - pkg:cargo/tishlang_llvm@4.2.4
 - pkg:cargo/tishlang_llvm@4.2.5
 - pkg:cargo/tishlang_llvm@4.2.7
+- pkg:cargo/tishlang_llvm@4.3.0
