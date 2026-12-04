@@ -91,6 +91,7 @@
 - pkg:cargo/arete-macros@0.62.0
 - pkg:cargo/arete-macros@0.62.1
 - pkg:cargo/arete-macros@0.63.0
+- pkg:cargo/arete-macros@0.64.0
 - pkg:cargo/arete-macros@0.7.0
 - pkg:cargo/arete-macros@0.7.1
 - pkg:cargo/arete-macros@0.7.2
