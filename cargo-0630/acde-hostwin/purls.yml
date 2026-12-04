@@ -1,4 +1,5 @@
 - pkg:cargo/acde-hostwin@1.0.0
+- pkg:cargo/acde-hostwin@1.2.3-ces.1
 - pkg:cargo/acde-hostwin@2.0.0
 - pkg:cargo/acde-hostwin@2.0.1
 - pkg:cargo/acde-hostwin@2.0.2
