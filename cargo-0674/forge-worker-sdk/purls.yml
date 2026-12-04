@@ -1,2 +1,8 @@
+- pkg:cargo/forge-worker-sdk@0.0.10
+- pkg:cargo/forge-worker-sdk@0.0.11
+- pkg:cargo/forge-worker-sdk@0.0.12
+- pkg:cargo/forge-worker-sdk@0.0.13
 - pkg:cargo/forge-worker-sdk@0.0.6
 - pkg:cargo/forge-worker-sdk@0.0.7
+- pkg:cargo/forge-worker-sdk@0.0.8
+- pkg:cargo/forge-worker-sdk@0.0.9
