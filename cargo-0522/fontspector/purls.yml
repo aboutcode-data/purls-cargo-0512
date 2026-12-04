@@ -16,3 +16,7 @@
 - pkg:cargo/fontspector@1.7.2
 - pkg:cargo/fontspector@1.7.3
 - pkg:cargo/fontspector@1.7.4
+- pkg:cargo/fontspector@1.8.0
+- pkg:cargo/fontspector@1.9.0
+- pkg:cargo/fontspector@1.9.1
+- pkg:cargo/fontspector@1.9.2
