@@ -24,3 +24,6 @@
 - pkg:cargo/bioassert@5.0.0
 - pkg:cargo/bioassert@5.0.1
 - pkg:cargo/bioassert@5.1.0
+- pkg:cargo/bioassert@6.0.0
+- pkg:cargo/bioassert@6.1.0
+- pkg:cargo/bioassert@7.0.0
