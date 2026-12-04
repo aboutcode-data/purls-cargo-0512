@@ -3,6 +3,9 @@
 - pkg:cargo/ed448-goldilocks@0.14.0-pre.10
 - pkg:cargo/ed448-goldilocks@0.14.0-pre.11
 - pkg:cargo/ed448-goldilocks@0.14.0-pre.12
+- pkg:cargo/ed448-goldilocks@0.14.0-pre.13
+- pkg:cargo/ed448-goldilocks@0.14.0-pre.14
+- pkg:cargo/ed448-goldilocks@0.14.0-pre.15
 - pkg:cargo/ed448-goldilocks@0.14.0-pre.2
 - pkg:cargo/ed448-goldilocks@0.14.0-pre.3
 - pkg:cargo/ed448-goldilocks@0.14.0-pre.4
