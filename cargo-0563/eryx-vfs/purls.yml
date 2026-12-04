@@ -10,6 +10,7 @@
 - pkg:cargo/eryx-vfs@0.14.3
 - pkg:cargo/eryx-vfs@0.14.4
 - pkg:cargo/eryx-vfs@0.14.5
+- pkg:cargo/eryx-vfs@0.14.6
 - pkg:cargo/eryx-vfs@0.4.0
 - pkg:cargo/eryx-vfs@0.4.1
 - pkg:cargo/eryx-vfs@0.4.10
