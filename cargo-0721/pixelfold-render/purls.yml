@@ -5,3 +5,4 @@
 - pkg:cargo/pixelfold-render@3.0.0
 - pkg:cargo/pixelfold-render@4.0.0
 - pkg:cargo/pixelfold-render@5.0.0
+- pkg:cargo/pixelfold-render@6.0.0

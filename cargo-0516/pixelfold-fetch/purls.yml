@@ -5,3 +5,4 @@
 - pkg:cargo/pixelfold-fetch@3.0.0
 - pkg:cargo/pixelfold-fetch@4.0.0
 - pkg:cargo/pixelfold-fetch@5.0.0
+- pkg:cargo/pixelfold-fetch@6.0.0
