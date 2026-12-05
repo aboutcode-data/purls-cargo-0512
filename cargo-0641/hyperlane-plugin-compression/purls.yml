@@ -1,2 +1,7 @@
 - pkg:cargo/hyperlane-plugin-compression@22.0.5
 - pkg:cargo/hyperlane-plugin-compression@22.0.6
+- pkg:cargo/hyperlane-plugin-compression@23.3.0
+- pkg:cargo/hyperlane-plugin-compression@23.3.1
+- pkg:cargo/hyperlane-plugin-compression@23.3.2
+- pkg:cargo/hyperlane-plugin-compression@23.4.0
+- pkg:cargo/hyperlane-plugin-compression@23.4.1
