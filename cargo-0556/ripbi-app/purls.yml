@@ -2,3 +2,6 @@
 - pkg:cargo/ripbi-app@0.12.1
 - pkg:cargo/ripbi-app@0.12.2
 - pkg:cargo/ripbi-app@0.13.0
+- pkg:cargo/ripbi-app@0.14.0
+- pkg:cargo/ripbi-app@0.14.1
+- pkg:cargo/ripbi-app@0.15.0

@@ -6,6 +6,9 @@
 - pkg:cargo/ripbi-xpress9@0.12.1
 - pkg:cargo/ripbi-xpress9@0.12.2
 - pkg:cargo/ripbi-xpress9@0.13.0
+- pkg:cargo/ripbi-xpress9@0.14.0
+- pkg:cargo/ripbi-xpress9@0.14.1
+- pkg:cargo/ripbi-xpress9@0.15.0
 - pkg:cargo/ripbi-xpress9@0.6.0
 - pkg:cargo/ripbi-xpress9@0.6.1
 - pkg:cargo/ripbi-xpress9@0.7.0
