@@ -206,6 +206,9 @@
 - pkg:cargo/affinidi-messaging-sdk@0.50.0
 - pkg:cargo/affinidi-messaging-sdk@0.51.0
 - pkg:cargo/affinidi-messaging-sdk@0.52.0
+- pkg:cargo/affinidi-messaging-sdk@0.53.0
+- pkg:cargo/affinidi-messaging-sdk@0.54.0
+- pkg:cargo/affinidi-messaging-sdk@0.54.1
 - pkg:cargo/affinidi-messaging-sdk@0.7.1
 - pkg:cargo/affinidi-messaging-sdk@0.7.2
 - pkg:cargo/affinidi-messaging-sdk@0.7.3
