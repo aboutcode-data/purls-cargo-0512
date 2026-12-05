@@ -10,6 +10,7 @@
 - pkg:cargo/cyberbrain-index@0.12.1
 - pkg:cargo/cyberbrain-index@0.12.2
 - pkg:cargo/cyberbrain-index@0.12.3
+- pkg:cargo/cyberbrain-index@0.13.0
 - pkg:cargo/cyberbrain-index@0.2.0
 - pkg:cargo/cyberbrain-index@0.2.1
 - pkg:cargo/cyberbrain-index@0.3.0
