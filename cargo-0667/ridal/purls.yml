@@ -1,6 +1,7 @@
 - pkg:cargo/ridal@0.10.0
 - pkg:cargo/ridal@0.11.0
 - pkg:cargo/ridal@0.12.0
+- pkg:cargo/ridal@0.13.0
 - pkg:cargo/ridal@0.4.5
 - pkg:cargo/ridal@0.4.6
 - pkg:cargo/ridal@0.4.6-1
