@@ -49,6 +49,7 @@
 - pkg:cargo/rigger@0.50.0
 - pkg:cargo/rigger@0.51.0
 - pkg:cargo/rigger@0.52.0
+- pkg:cargo/rigger@0.52.1
 - pkg:cargo/rigger@0.6.0
 - pkg:cargo/rigger@0.7.0
 - pkg:cargo/rigger@0.7.1
