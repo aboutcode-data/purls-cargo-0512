@@ -26,3 +26,4 @@
 - pkg:cargo/mq-task@0.2.4
 - pkg:cargo/mq-task@0.2.5
 - pkg:cargo/mq-task@0.2.6
+- pkg:cargo/mq-task@0.2.7
