@@ -126,3 +126,4 @@
 - pkg:cargo/snarkvm-fields@4.8.1
 - pkg:cargo/snarkvm-fields@4.9.0
 - pkg:cargo/snarkvm-fields@4.9.1
+- pkg:cargo/snarkvm-fields@5.0.0

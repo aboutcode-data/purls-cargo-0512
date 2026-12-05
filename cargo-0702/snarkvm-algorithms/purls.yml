@@ -131,3 +131,4 @@
 - pkg:cargo/snarkvm-algorithms@4.8.1
 - pkg:cargo/snarkvm-algorithms@4.9.0
 - pkg:cargo/snarkvm-algorithms@4.9.1
+- pkg:cargo/snarkvm-algorithms@5.0.0
