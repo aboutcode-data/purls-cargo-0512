@@ -24,6 +24,7 @@
 - pkg:cargo/relm@0.23.0
 - pkg:cargo/relm@0.24.0
 - pkg:cargo/relm@0.24.1
+- pkg:cargo/relm@0.25.0
 - pkg:cargo/relm@0.3.0
 - pkg:cargo/relm@0.3.1
 - pkg:cargo/relm@0.4.0
