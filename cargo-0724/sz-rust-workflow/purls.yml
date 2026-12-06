@@ -2,3 +2,4 @@
 - pkg:cargo/sz-rust-workflow@1.4.0
 - pkg:cargo/sz-rust-workflow@1.6.0
 - pkg:cargo/sz-rust-workflow@1.7.0
+- pkg:cargo/sz-rust-workflow@2.1.0
