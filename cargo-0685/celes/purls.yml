@@ -16,3 +16,9 @@
 - pkg:cargo/celes@2.8.0
 - pkg:cargo/celes@2.8.1
 - pkg:cargo/celes@2.8.2
+- pkg:cargo/celes@3.0.0
+- pkg:cargo/celes@3.0.0-pre0
+- pkg:cargo/celes@3.0.0-pre1
+- pkg:cargo/celes@3.0.0-pre2
+- pkg:cargo/celes@3.0.0-rc0
+- pkg:cargo/celes@3.0.1
