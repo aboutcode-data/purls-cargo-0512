@@ -1,1 +1,2 @@
 - pkg:cargo/sz-rust-security-headers@1.7.0
+- pkg:cargo/sz-rust-security-headers@2.1.0
