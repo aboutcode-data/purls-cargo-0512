@@ -1,1 +1,2 @@
 - pkg:cargo/zigbee2mqtt-rs-ezsp@0.2.0
+- pkg:cargo/zigbee2mqtt-rs-ezsp@0.2.1
