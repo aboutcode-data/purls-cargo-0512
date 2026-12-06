@@ -36,6 +36,8 @@
 - pkg:cargo/anodizer-stage-prepublish-guard@0.28.1
 - pkg:cargo/anodizer-stage-prepublish-guard@0.29.0
 - pkg:cargo/anodizer-stage-prepublish-guard@0.30.0
+- pkg:cargo/anodizer-stage-prepublish-guard@0.31.0
+- pkg:cargo/anodizer-stage-prepublish-guard@0.31.1
 - pkg:cargo/anodizer-stage-prepublish-guard@0.7.0
 - pkg:cargo/anodizer-stage-prepublish-guard@0.8.0
 - pkg:cargo/anodizer-stage-prepublish-guard@0.9.0
