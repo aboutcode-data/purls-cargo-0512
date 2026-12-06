@@ -67,3 +67,5 @@
 - pkg:cargo/aopt@1.4.2
 - pkg:cargo/aopt@1.4.3
 - pkg:cargo/aopt@1.4.4
+- pkg:cargo/aopt@1.4.5
+- pkg:cargo/aopt@1.4.6
