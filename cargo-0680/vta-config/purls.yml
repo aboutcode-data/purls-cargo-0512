@@ -73,6 +73,12 @@
 - pkg:cargo/vta-config@0.5.3
 - pkg:cargo/vta-config@0.50.0
 - pkg:cargo/vta-config@0.51.0
+- pkg:cargo/vta-config@0.52.0
+- pkg:cargo/vta-config@0.53.0
+- pkg:cargo/vta-config@0.54.0
+- pkg:cargo/vta-config@0.55.0
+- pkg:cargo/vta-config@0.56.0
+- pkg:cargo/vta-config@0.57.0
 - pkg:cargo/vta-config@0.6.0
 - pkg:cargo/vta-config@0.6.1
 - pkg:cargo/vta-config@0.6.2
