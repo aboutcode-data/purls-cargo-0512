@@ -10,6 +10,8 @@
 - pkg:cargo/tui-chart@0.6.0
 - pkg:cargo/tui-chart@0.6.1
 - pkg:cargo/tui-chart@0.6.10
+- pkg:cargo/tui-chart@0.6.11
+- pkg:cargo/tui-chart@0.6.12
 - pkg:cargo/tui-chart@0.6.3
 - pkg:cargo/tui-chart@0.6.4
 - pkg:cargo/tui-chart@0.6.5
@@ -17,3 +19,5 @@
 - pkg:cargo/tui-chart@0.6.7
 - pkg:cargo/tui-chart@0.6.8
 - pkg:cargo/tui-chart@0.6.9
+- pkg:cargo/tui-chart@0.7.0
+- pkg:cargo/tui-chart@0.7.1
