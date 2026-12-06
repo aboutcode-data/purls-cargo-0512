@@ -1,2 +1,4 @@
 - pkg:cargo/windows-rdl@0.0.0
 - pkg:cargo/windows-rdl@0.100.0
+- pkg:cargo/windows-rdl@0.101.0
+- pkg:cargo/windows-rdl@0.102.0
