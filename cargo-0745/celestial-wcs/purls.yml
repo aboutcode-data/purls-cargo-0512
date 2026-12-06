@@ -1,2 +1,4 @@
 - pkg:cargo/celestial-wcs@0.1.1-alpha.1
 - pkg:cargo/celestial-wcs@0.1.1-alpha.2
+- pkg:cargo/celestial-wcs@0.2.0
+- pkg:cargo/celestial-wcs@0.3.0
