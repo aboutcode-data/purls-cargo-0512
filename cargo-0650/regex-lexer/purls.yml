@@ -2,3 +2,4 @@
 - pkg:cargo/regex-lexer@0.1.1
 - pkg:cargo/regex-lexer@0.2.0
 - pkg:cargo/regex-lexer@0.2.1
+- pkg:cargo/regex-lexer@0.2.2
