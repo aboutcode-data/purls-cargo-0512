@@ -8,6 +8,15 @@
 - pkg:cargo/willbooster-tree-sitter-go@13.0.2
 - pkg:cargo/willbooster-tree-sitter-go@13.0.3
 - pkg:cargo/willbooster-tree-sitter-go@13.0.4
+- pkg:cargo/willbooster-tree-sitter-go@14.0.0
+- pkg:cargo/willbooster-tree-sitter-go@14.0.1
+- pkg:cargo/willbooster-tree-sitter-go@15.0.0
+- pkg:cargo/willbooster-tree-sitter-go@16.0.0
+- pkg:cargo/willbooster-tree-sitter-go@17.0.0
+- pkg:cargo/willbooster-tree-sitter-go@18.0.0
+- pkg:cargo/willbooster-tree-sitter-go@18.1.0
+- pkg:cargo/willbooster-tree-sitter-go@18.2.0
+- pkg:cargo/willbooster-tree-sitter-go@19.0.0
 - pkg:cargo/willbooster-tree-sitter-go@2.0.0
 - pkg:cargo/willbooster-tree-sitter-go@2.1.0
 - pkg:cargo/willbooster-tree-sitter-go@2.1.1
