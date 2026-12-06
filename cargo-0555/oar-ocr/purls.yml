@@ -6,6 +6,7 @@
 - pkg:cargo/oar-ocr@0.10.3
 - pkg:cargo/oar-ocr@0.11.0
 - pkg:cargo/oar-ocr@0.11.1
+- pkg:cargo/oar-ocr@0.11.2
 - pkg:cargo/oar-ocr@0.2.0
 - pkg:cargo/oar-ocr@0.2.1
 - pkg:cargo/oar-ocr@0.2.2
