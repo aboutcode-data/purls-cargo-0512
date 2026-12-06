@@ -1,0 +1,4 @@
+- pkg:cargo/rewrite-bridge-bevy@0.2.1
+- pkg:cargo/rewrite-bridge-bevy@0.2.2
+- pkg:cargo/rewrite-bridge-bevy@0.3.0
+- pkg:cargo/rewrite-bridge-bevy@0.4.0
