@@ -16,3 +16,5 @@
 - pkg:cargo/printobserver-panels@0.17.0
 - pkg:cargo/printobserver-panels@0.18.0
 - pkg:cargo/printobserver-panels@0.20.0
+- pkg:cargo/printobserver-panels@0.20.1
+- pkg:cargo/printobserver-panels@0.20.2
