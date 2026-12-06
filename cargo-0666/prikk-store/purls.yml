@@ -70,6 +70,10 @@
 - pkg:cargo/prikk-store@0.59.0
 - pkg:cargo/prikk-store@0.6.0
 - pkg:cargo/prikk-store@0.60.0
+- pkg:cargo/prikk-store@0.61.0
+- pkg:cargo/prikk-store@0.62.0
+- pkg:cargo/prikk-store@0.63.0
+- pkg:cargo/prikk-store@0.64.0
 - pkg:cargo/prikk-store@0.7.0
 - pkg:cargo/prikk-store@0.8.0
 - pkg:cargo/prikk-store@0.9.0
