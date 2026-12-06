@@ -16,3 +16,4 @@
 - pkg:cargo/turbovault-audit@4.0.0
 - pkg:cargo/turbovault-audit@4.0.1
 - pkg:cargo/turbovault-audit@4.1.0
+- pkg:cargo/turbovault-audit@4.2.0
