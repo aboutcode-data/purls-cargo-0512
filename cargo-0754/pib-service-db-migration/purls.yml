@@ -71,6 +71,7 @@
 - pkg:cargo/pib-service-db-migration@0.54.0
 - pkg:cargo/pib-service-db-migration@0.55.0
 - pkg:cargo/pib-service-db-migration@0.56.0
+- pkg:cargo/pib-service-db-migration@0.57.0
 - pkg:cargo/pib-service-db-migration@0.6.0
 - pkg:cargo/pib-service-db-migration@0.6.1
 - pkg:cargo/pib-service-db-migration@0.8.0
