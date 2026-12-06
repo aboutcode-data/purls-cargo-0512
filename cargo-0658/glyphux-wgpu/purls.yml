@@ -10,3 +10,4 @@
 - pkg:cargo/glyphux-wgpu@0.5.8
 - pkg:cargo/glyphux-wgpu@0.5.9
 - pkg:cargo/glyphux-wgpu@0.6.0
+- pkg:cargo/glyphux-wgpu@0.6.1
