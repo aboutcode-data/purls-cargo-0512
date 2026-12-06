@@ -37,6 +37,7 @@
 - pkg:cargo/winx@0.36.2
 - pkg:cargo/winx@0.36.3
 - pkg:cargo/winx@0.36.4
+- pkg:cargo/winx@0.36.5
 - pkg:cargo/winx@0.4.0
 - pkg:cargo/winx@0.5.0
 - pkg:cargo/winx@0.6.0
