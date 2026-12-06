@@ -18,3 +18,5 @@
 - pkg:cargo/redis-test@1.0.1
 - pkg:cargo/redis-test@1.0.2
 - pkg:cargo/redis-test@1.0.3
+- pkg:cargo/redis-test@1.0.4
+- pkg:cargo/redis-test@2.0.0-rc.1
