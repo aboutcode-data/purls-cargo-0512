@@ -316,6 +316,7 @@
 - pkg:cargo/opendp@0.16.0-nightly.20261117.99
 - pkg:cargo/opendp@0.16.0-nightly.20261122.1
 - pkg:cargo/opendp@0.16.0-nightly.20261129.1
+- pkg:cargo/opendp@0.16.0-nightly.20261206.1
 - pkg:cargo/opendp@0.2.0
 - pkg:cargo/opendp@0.2.0-rc.1
 - pkg:cargo/opendp@0.2.0-rc.2
