@@ -10,3 +10,4 @@
 - pkg:cargo/snubber@0.7.5
 - pkg:cargo/snubber@0.7.6
 - pkg:cargo/snubber@0.8.0
+- pkg:cargo/snubber@0.9.0
