@@ -34,6 +34,7 @@
 - pkg:cargo/ristretto_classloader@0.33.0
 - pkg:cargo/ristretto_classloader@0.34.0
 - pkg:cargo/ristretto_classloader@0.35.0
+- pkg:cargo/ristretto_classloader@0.36.0
 - pkg:cargo/ristretto_classloader@0.5.0
 - pkg:cargo/ristretto_classloader@0.6.0
 - pkg:cargo/ristretto_classloader@0.7.0
