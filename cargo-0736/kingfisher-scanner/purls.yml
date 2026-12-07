@@ -10,3 +10,4 @@
 - pkg:cargo/kingfisher-scanner@3.0.3
 - pkg:cargo/kingfisher-scanner@4.0.0
 - pkg:cargo/kingfisher-scanner@4.1.0
+- pkg:cargo/kingfisher-scanner@5.0.0
