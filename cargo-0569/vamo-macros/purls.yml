@@ -24,3 +24,4 @@
 - pkg:cargo/vamo-macros@0.1.2-beta.4
 - pkg:cargo/vamo-macros@0.1.2-beta.5
 - pkg:cargo/vamo-macros@0.1.2-beta.6
+- pkg:cargo/vamo-macros@0.1.3
