@@ -25,3 +25,4 @@
 - pkg:cargo/flot-cli@0.7.2
 - pkg:cargo/flot-cli@0.7.3
 - pkg:cargo/flot-cli@0.7.4
+- pkg:cargo/flot-cli@0.7.5
