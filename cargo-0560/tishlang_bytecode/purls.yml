@@ -84,3 +84,4 @@
 - pkg:cargo/tishlang_bytecode@4.2.5
 - pkg:cargo/tishlang_bytecode@4.2.7
 - pkg:cargo/tishlang_bytecode@4.3.0
+- pkg:cargo/tishlang_bytecode@4.3.1
