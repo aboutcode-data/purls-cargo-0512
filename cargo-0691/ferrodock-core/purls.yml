@@ -54,3 +54,6 @@
 - pkg:cargo/ferrodock-core@1.46.0
 - pkg:cargo/ferrodock-core@1.46.1
 - pkg:cargo/ferrodock-core@1.46.2
+- pkg:cargo/ferrodock-core@1.46.3
+- pkg:cargo/ferrodock-core@1.46.4
+- pkg:cargo/ferrodock-core@1.46.5
