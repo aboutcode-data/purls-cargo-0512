@@ -5,3 +5,4 @@
 - pkg:cargo/etchv@1.5.0
 - pkg:cargo/etchv@1.6.0
 - pkg:cargo/etchv@1.7.0
+- pkg:cargo/etchv@2.0.0
