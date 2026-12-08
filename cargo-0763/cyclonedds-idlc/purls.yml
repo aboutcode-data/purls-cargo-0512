@@ -11,3 +11,5 @@
 - pkg:cargo/cyclonedds-idlc@3.0.0-alpha.3
 - pkg:cargo/cyclonedds-idlc@3.0.2
 - pkg:cargo/cyclonedds-idlc@3.1.0
+- pkg:cargo/cyclonedds-idlc@3.1.1
+- pkg:cargo/cyclonedds-idlc@3.1.2
