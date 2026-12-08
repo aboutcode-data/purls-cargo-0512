@@ -1,2 +1,3 @@
 - pkg:cargo/tauri-plugin-module-federation@1.0.0
 - pkg:cargo/tauri-plugin-module-federation@1.1.0
+- pkg:cargo/tauri-plugin-module-federation@1.1.1
