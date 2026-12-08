@@ -3,6 +3,9 @@
 - pkg:cargo/dugong@0.10.0-alpha.1
 - pkg:cargo/dugong@0.10.0-alpha.2
 - pkg:cargo/dugong@0.11.0
+- pkg:cargo/dugong@0.12.0
+- pkg:cargo/dugong@0.12.1
+- pkg:cargo/dugong@0.12.2
 - pkg:cargo/dugong@0.2.0
 - pkg:cargo/dugong@0.3.0
 - pkg:cargo/dugong@0.4.0

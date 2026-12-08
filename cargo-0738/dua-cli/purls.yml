@@ -143,3 +143,4 @@
 - pkg:cargo/dua-cli@3.0.2
 - pkg:cargo/dua-cli@3.0.3
 - pkg:cargo/dua-cli@3.1.0
+- pkg:cargo/dua-cli@3.1.1
