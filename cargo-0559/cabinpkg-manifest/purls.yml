@@ -2,3 +2,4 @@
 - pkg:cargo/cabinpkg-manifest@0.15.0
 - pkg:cargo/cabinpkg-manifest@0.16.0
 - pkg:cargo/cabinpkg-manifest@0.17.0
+- pkg:cargo/cabinpkg-manifest@0.18.0
