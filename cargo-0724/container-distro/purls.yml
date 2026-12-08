@@ -6,3 +6,4 @@
 - pkg:cargo/container-distro@0.8.0
 - pkg:cargo/container-distro@0.9.0
 - pkg:cargo/container-distro@0.9.1
+- pkg:cargo/container-distro@1.0.0
