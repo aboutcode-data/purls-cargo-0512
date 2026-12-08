@@ -78,3 +78,4 @@
 - pkg:cargo/fennec-modbus@0.95.4
 - pkg:cargo/fennec-modbus@0.95.5
 - pkg:cargo/fennec-modbus@0.95.6
+- pkg:cargo/fennec-modbus@0.95.7
