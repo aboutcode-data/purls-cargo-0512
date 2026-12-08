@@ -74,3 +74,4 @@
 - pkg:cargo/acorde-render-svg@2.0.0
 - pkg:cargo/acorde-render-svg@2.0.1
 - pkg:cargo/acorde-render-svg@3.0.0
+- pkg:cargo/acorde-render-svg@3.1.0
