@@ -11,3 +11,4 @@
 - pkg:cargo/cose-rust@0.1.9
 - pkg:cargo/cose-rust@0.2.0
 - pkg:cargo/cose-rust@0.2.1
+- pkg:cargo/cose-rust@0.3.0
