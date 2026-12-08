@@ -27,3 +27,6 @@
 - pkg:cargo/foac@2.35.2
 - pkg:cargo/foac@2.35.3
 - pkg:cargo/foac@2.36.0
+- pkg:cargo/foac@2.36.1
+- pkg:cargo/foac@2.37.0
+- pkg:cargo/foac@2.37.1
