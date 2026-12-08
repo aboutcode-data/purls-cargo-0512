@@ -1,1 +1,2 @@
 - pkg:cargo/arc-graph-gpu@0.2.0
+- pkg:cargo/arc-graph-gpu@0.4.0
