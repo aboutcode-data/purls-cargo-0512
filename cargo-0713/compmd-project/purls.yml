@@ -4,3 +4,5 @@
 - pkg:cargo/compmd-project@0.14.0
 - pkg:cargo/compmd-project@0.15.0
 - pkg:cargo/compmd-project@0.16.0
+- pkg:cargo/compmd-project@0.16.1
+- pkg:cargo/compmd-project@0.17.0
