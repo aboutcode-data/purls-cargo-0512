@@ -4,3 +4,4 @@
 - pkg:cargo/quantsim_core@0.2.2
 - pkg:cargo/quantsim_core@0.4.2
 - pkg:cargo/quantsim_core@0.4.4
+- pkg:cargo/quantsim_core@0.4.5
