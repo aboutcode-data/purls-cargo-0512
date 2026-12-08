@@ -96,6 +96,8 @@
 - pkg:cargo/aprender@0.75.0
 - pkg:cargo/aprender@0.75.3
 - pkg:cargo/aprender@0.75.4
+- pkg:cargo/aprender@0.76.0
+- pkg:cargo/aprender@0.76.1
 - pkg:cargo/aprender@0.8.0
 - pkg:cargo/aprender@0.9.0
 - pkg:cargo/aprender@0.9.1
