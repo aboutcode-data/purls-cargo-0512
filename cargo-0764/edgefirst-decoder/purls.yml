@@ -55,6 +55,7 @@
 - pkg:cargo/edgefirst-decoder@0.39.0
 - pkg:cargo/edgefirst-decoder@0.40.0
 - pkg:cargo/edgefirst-decoder@0.41.0
+- pkg:cargo/edgefirst-decoder@0.42.0
 - pkg:cargo/edgefirst-decoder@0.5.0
 - pkg:cargo/edgefirst-decoder@0.6.0
 - pkg:cargo/edgefirst-decoder@0.6.1
