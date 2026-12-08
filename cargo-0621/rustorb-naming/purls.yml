@@ -8,3 +8,6 @@
 - pkg:cargo/rustorb-naming@0.7.0
 - pkg:cargo/rustorb-naming@0.7.1
 - pkg:cargo/rustorb-naming@0.8.0
+- pkg:cargo/rustorb-naming@0.8.1
+- pkg:cargo/rustorb-naming@0.8.2
+- pkg:cargo/rustorb-naming@0.9.0
