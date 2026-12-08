@@ -19,7 +19,9 @@
 - pkg:cargo/plannotator-tui-hosts@0.17.0
 - pkg:cargo/plannotator-tui-hosts@0.18.0
 - pkg:cargo/plannotator-tui-hosts@0.18.1
+- pkg:cargo/plannotator-tui-hosts@0.19.0
 - pkg:cargo/plannotator-tui-hosts@0.2.0
+- pkg:cargo/plannotator-tui-hosts@0.20.0
 - pkg:cargo/plannotator-tui-hosts@0.3.0
 - pkg:cargo/plannotator-tui-hosts@0.3.1
 - pkg:cargo/plannotator-tui-hosts@0.3.2
