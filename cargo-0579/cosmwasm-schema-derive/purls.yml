@@ -81,6 +81,7 @@
 - pkg:cargo/cosmwasm-schema-derive@2.2.10-rc.4
 - pkg:cargo/cosmwasm-schema-derive@2.2.11
 - pkg:cargo/cosmwasm-schema-derive@2.2.11-rc.0
+- pkg:cargo/cosmwasm-schema-derive@2.2.12
 - pkg:cargo/cosmwasm-schema-derive@2.2.2
 - pkg:cargo/cosmwasm-schema-derive@2.2.3
 - pkg:cargo/cosmwasm-schema-derive@2.2.4
@@ -102,6 +103,7 @@
 - pkg:cargo/cosmwasm-schema-derive@2.3.5-rc.4
 - pkg:cargo/cosmwasm-schema-derive@2.3.6
 - pkg:cargo/cosmwasm-schema-derive@2.3.6-rc.0
+- pkg:cargo/cosmwasm-schema-derive@2.3.7
 - pkg:cargo/cosmwasm-schema-derive@3.0.0
 - pkg:cargo/cosmwasm-schema-derive@3.0.0-ibc2.0
 - pkg:cargo/cosmwasm-schema-derive@3.0.0-rc.0
@@ -111,6 +113,7 @@
 - pkg:cargo/cosmwasm-schema-derive@3.0.10-rc.4
 - pkg:cargo/cosmwasm-schema-derive@3.0.11
 - pkg:cargo/cosmwasm-schema-derive@3.0.11-rc.0
+- pkg:cargo/cosmwasm-schema-derive@3.0.12
 - pkg:cargo/cosmwasm-schema-derive@3.0.2
 - pkg:cargo/cosmwasm-schema-derive@3.0.3
 - pkg:cargo/cosmwasm-schema-derive@3.0.4
