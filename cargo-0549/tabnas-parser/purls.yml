@@ -10,6 +10,7 @@
 - pkg:cargo/tabnas-parser@0.12.19
 - pkg:cargo/tabnas-parser@0.12.20
 - pkg:cargo/tabnas-parser@0.12.21
+- pkg:cargo/tabnas-parser@0.12.22
 - pkg:cargo/tabnas-parser@0.12.6
 - pkg:cargo/tabnas-parser@0.12.7
 - pkg:cargo/tabnas-parser@0.12.8
