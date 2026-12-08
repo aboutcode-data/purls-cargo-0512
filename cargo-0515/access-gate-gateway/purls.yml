@@ -5,3 +5,5 @@
 - pkg:cargo/access-gate-gateway@0.0.34
 - pkg:cargo/access-gate-gateway@0.0.35
 - pkg:cargo/access-gate-gateway@0.0.36
+- pkg:cargo/access-gate-gateway@0.0.38
+- pkg:cargo/access-gate-gateway@0.0.39
