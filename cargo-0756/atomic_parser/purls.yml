@@ -5,3 +5,4 @@
 - pkg:cargo/atomic_parser@1.0.2
 - pkg:cargo/atomic_parser@1.1.0
 - pkg:cargo/atomic_parser@1.1.1
+- pkg:cargo/atomic_parser@1.1.2
