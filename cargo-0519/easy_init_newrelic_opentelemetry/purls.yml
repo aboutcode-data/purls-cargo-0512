@@ -10,3 +10,4 @@
 - pkg:cargo/easy_init_newrelic_opentelemetry@0.6.0
 - pkg:cargo/easy_init_newrelic_opentelemetry@0.7.0
 - pkg:cargo/easy_init_newrelic_opentelemetry@0.7.1
+- pkg:cargo/easy_init_newrelic_opentelemetry@0.8.0
