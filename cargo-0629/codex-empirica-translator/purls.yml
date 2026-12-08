@@ -29,6 +29,7 @@
 - pkg:cargo/codex-empirica-translator@0.170.2
 - pkg:cargo/codex-empirica-translator@0.170.3
 - pkg:cargo/codex-empirica-translator@0.172.0
+- pkg:cargo/codex-empirica-translator@0.174.0
 - pkg:cargo/codex-empirica-translator@0.2.0
 - pkg:cargo/codex-empirica-translator@0.2.1
 - pkg:cargo/codex-empirica-translator@0.2.2
