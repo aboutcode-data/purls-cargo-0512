@@ -9,3 +9,6 @@
 - pkg:cargo/cantara-songlib@0.2.2
 - pkg:cargo/cantara-songlib@0.2.3
 - pkg:cargo/cantara-songlib@0.2.4
+- pkg:cargo/cantara-songlib@0.3.0
+- pkg:cargo/cantara-songlib@0.5.0
+- pkg:cargo/cantara-songlib@0.7.0
