@@ -48,3 +48,7 @@
 - pkg:cargo/vs-daemon@0.3.2
 - pkg:cargo/vs-daemon@0.3.3
 - pkg:cargo/vs-daemon@0.3.4
+- pkg:cargo/vs-daemon@0.3.5
+- pkg:cargo/vs-daemon@0.3.6
+- pkg:cargo/vs-daemon@0.3.7
+- pkg:cargo/vs-daemon@0.3.8
