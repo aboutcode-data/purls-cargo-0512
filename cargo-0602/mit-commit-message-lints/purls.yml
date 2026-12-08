@@ -398,3 +398,5 @@
 - pkg:cargo/mit-commit-message-lints@6.5.7
 - pkg:cargo/mit-commit-message-lints@6.6.0
 - pkg:cargo/mit-commit-message-lints@6.6.1
+- pkg:cargo/mit-commit-message-lints@6.6.2
+- pkg:cargo/mit-commit-message-lints@6.6.3
