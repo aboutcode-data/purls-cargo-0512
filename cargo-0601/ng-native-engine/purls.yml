@@ -1,3 +1,4 @@
+- pkg:cargo/ng-native-engine@0.10.0
 - pkg:cargo/ng-native-engine@0.4.1
 - pkg:cargo/ng-native-engine@0.5.0
 - pkg:cargo/ng-native-engine@0.6.0
