@@ -372,6 +372,9 @@
 - pkg:cargo/formal-ai@0.357.6
 - pkg:cargo/formal-ai@0.357.7
 - pkg:cargo/formal-ai@0.358.1
+- pkg:cargo/formal-ai@0.359.6
+- pkg:cargo/formal-ai@0.359.7
+- pkg:cargo/formal-ai@0.359.8
 - pkg:cargo/formal-ai@0.36.0
 - pkg:cargo/formal-ai@0.36.1
 - pkg:cargo/formal-ai@0.37.0
