@@ -59,3 +59,9 @@
 - pkg:cargo/calimero-tee-attestation@0.11.0-rc.2
 - pkg:cargo/calimero-tee-attestation@0.11.0-rc.3
 - pkg:cargo/calimero-tee-attestation@0.11.0-rc.4
+- pkg:cargo/calimero-tee-attestation@1.0.0-rc.39
+- pkg:cargo/calimero-tee-attestation@1.0.0-rc.40
+- pkg:cargo/calimero-tee-attestation@1.0.0-rc.41
+- pkg:cargo/calimero-tee-attestation@1.0.0-rc.42
+- pkg:cargo/calimero-tee-attestation@1.0.0-rc.43
+- pkg:cargo/calimero-tee-attestation@1.0.0-rc.44
