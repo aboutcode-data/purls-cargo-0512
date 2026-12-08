@@ -4,3 +4,6 @@
 - pkg:cargo/unrars@0.13.0
 - pkg:cargo/unrars@0.13.1
 - pkg:cargo/unrars@0.13.2
+- pkg:cargo/unrars@0.13.3
+- pkg:cargo/unrars@0.13.4
+- pkg:cargo/unrars@0.13.5
