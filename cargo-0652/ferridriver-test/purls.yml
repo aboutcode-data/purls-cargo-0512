@@ -6,3 +6,4 @@
 - pkg:cargo/ferridriver-test@0.7.0
 - pkg:cargo/ferridriver-test@0.8.0
 - pkg:cargo/ferridriver-test@0.8.1
+- pkg:cargo/ferridriver-test@0.9.0
