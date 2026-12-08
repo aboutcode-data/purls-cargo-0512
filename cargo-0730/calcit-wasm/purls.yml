@@ -1,0 +1,9 @@
+- pkg:cargo/calcit-wasm@0.58.1
+- pkg:cargo/calcit-wasm@0.58.2
+- pkg:cargo/calcit-wasm@0.59.0
+- pkg:cargo/calcit-wasm@0.59.1
+- pkg:cargo/calcit-wasm@0.60.0
+- pkg:cargo/calcit-wasm@0.60.1
+- pkg:cargo/calcit-wasm@0.61.0
+- pkg:cargo/calcit-wasm@0.62.0-alpha.2
+- pkg:cargo/calcit-wasm@0.62.0-alpha.3
