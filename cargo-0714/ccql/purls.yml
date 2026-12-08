@@ -12,3 +12,6 @@
 - pkg:cargo/ccql@0.7.0
 - pkg:cargo/ccql@0.8.0
 - pkg:cargo/ccql@0.8.1
+- pkg:cargo/ccql@0.8.2
+- pkg:cargo/ccql@0.8.3
+- pkg:cargo/ccql@0.8.4
