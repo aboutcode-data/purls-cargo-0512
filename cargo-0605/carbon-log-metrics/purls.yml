@@ -24,3 +24,5 @@
 - pkg:cargo/carbon-log-metrics@0.9.0
 - pkg:cargo/carbon-log-metrics@0.9.1
 - pkg:cargo/carbon-log-metrics@1.0.0
+- pkg:cargo/carbon-log-metrics@2.0.0
+- pkg:cargo/carbon-log-metrics@3.0.0

@@ -5,3 +5,5 @@
 - pkg:cargo/carbon-address-lookup-table-decoder@0.9.0
 - pkg:cargo/carbon-address-lookup-table-decoder@0.9.1
 - pkg:cargo/carbon-address-lookup-table-decoder@1.0.0
+- pkg:cargo/carbon-address-lookup-table-decoder@2.0.0
+- pkg:cargo/carbon-address-lookup-table-decoder@3.0.0

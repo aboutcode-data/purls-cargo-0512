@@ -25,3 +25,5 @@
 - pkg:cargo/carbon-core@0.9.0
 - pkg:cargo/carbon-core@0.9.1
 - pkg:cargo/carbon-core@1.0.0
+- pkg:cargo/carbon-core@2.0.0
+- pkg:cargo/carbon-core@3.0.0

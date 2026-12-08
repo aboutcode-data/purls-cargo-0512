@@ -9,3 +9,5 @@
 - pkg:cargo/carbon-kamino-farms-decoder@0.9.0
 - pkg:cargo/carbon-kamino-farms-decoder@0.9.1
 - pkg:cargo/carbon-kamino-farms-decoder@1.0.0
+- pkg:cargo/carbon-kamino-farms-decoder@2.0.0
+- pkg:cargo/carbon-kamino-farms-decoder@3.0.0

@@ -10,3 +10,5 @@
 - pkg:cargo/carbon-yellowstone-grpc-datasource@0.9.0
 - pkg:cargo/carbon-yellowstone-grpc-datasource@0.9.1
 - pkg:cargo/carbon-yellowstone-grpc-datasource@1.0.0
+- pkg:cargo/carbon-yellowstone-grpc-datasource@2.0.0
+- pkg:cargo/carbon-yellowstone-grpc-datasource@3.0.0
