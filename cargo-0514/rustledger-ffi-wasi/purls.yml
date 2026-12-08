@@ -27,6 +27,7 @@
 - pkg:cargo/rustledger-ffi-wasi@0.22.0
 - pkg:cargo/rustledger-ffi-wasi@0.23.0
 - pkg:cargo/rustledger-ffi-wasi@0.24.0
+- pkg:cargo/rustledger-ffi-wasi@0.25.0
 - pkg:cargo/rustledger-ffi-wasi@0.7.0
 - pkg:cargo/rustledger-ffi-wasi@0.7.2
 - pkg:cargo/rustledger-ffi-wasi@0.7.4
