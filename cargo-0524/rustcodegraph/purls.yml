@@ -17,3 +17,6 @@
 - pkg:cargo/rustcodegraph@1.2.9
 - pkg:cargo/rustcodegraph@2.0.2
 - pkg:cargo/rustcodegraph@2.0.3
+- pkg:cargo/rustcodegraph@2.0.5
+- pkg:cargo/rustcodegraph@2.0.6
+- pkg:cargo/rustcodegraph@2.0.7
