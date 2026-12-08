@@ -39,3 +39,5 @@
 - pkg:cargo/bun_runtime@0.6.0
 - pkg:cargo/bun_runtime@0.6.1
 - pkg:cargo/bun_runtime@0.6.2
+- pkg:cargo/bun_runtime@0.6.3
+- pkg:cargo/bun_runtime@0.6.4
