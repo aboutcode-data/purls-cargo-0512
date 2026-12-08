@@ -15,3 +15,5 @@
 - pkg:cargo/pidge-store@3.6.0
 - pkg:cargo/pidge-store@3.7.0
 - pkg:cargo/pidge-store@3.8.0
+- pkg:cargo/pidge-store@3.9.0
+- pkg:cargo/pidge-store@3.9.1
