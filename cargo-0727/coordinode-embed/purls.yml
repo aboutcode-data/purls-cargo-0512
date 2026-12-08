@@ -1,4 +1,5 @@
 - pkg:cargo/coordinode-embed@0.10.1
 - pkg:cargo/coordinode-embed@0.11.0
+- pkg:cargo/coordinode-embed@0.12.0
 - pkg:cargo/coordinode-embed@0.8.0
 - pkg:cargo/coordinode-embed@0.9.0
