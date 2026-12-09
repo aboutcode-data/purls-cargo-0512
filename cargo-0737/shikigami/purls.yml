@@ -22,6 +22,8 @@
 - pkg:cargo/shikigami@0.21.4
 - pkg:cargo/shikigami@0.22.0
 - pkg:cargo/shikigami@0.23.0
+- pkg:cargo/shikigami@0.23.1
+- pkg:cargo/shikigami@0.23.2
 - pkg:cargo/shikigami@0.3.0
 - pkg:cargo/shikigami@0.4.0
 - pkg:cargo/shikigami@0.4.1
