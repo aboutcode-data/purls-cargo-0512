@@ -12,3 +12,4 @@
 - pkg:cargo/govee-toolkit-cli@1.12.0
 - pkg:cargo/govee-toolkit-cli@1.13.0
 - pkg:cargo/govee-toolkit-cli@1.14.0
+- pkg:cargo/govee-toolkit-cli@1.14.1
