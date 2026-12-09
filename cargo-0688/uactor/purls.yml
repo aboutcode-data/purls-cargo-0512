@@ -28,6 +28,7 @@
 - pkg:cargo/uactor@0.18.2
 - pkg:cargo/uactor@0.18.3
 - pkg:cargo/uactor@0.18.4
+- pkg:cargo/uactor@0.18.5
 - pkg:cargo/uactor@0.2.1
 - pkg:cargo/uactor@0.3.2
 - pkg:cargo/uactor@0.3.3
