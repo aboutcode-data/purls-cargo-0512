@@ -78,3 +78,5 @@
 - pkg:cargo/bsv-rs@0.9.0-beta.8
 - pkg:cargo/bsv-rs@0.9.0-beta.9
 - pkg:cargo/bsv-rs@0.9.1
+- pkg:cargo/bsv-rs@0.9.3
+- pkg:cargo/bsv-rs@0.9.5
