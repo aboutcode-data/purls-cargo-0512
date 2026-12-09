@@ -14,6 +14,7 @@
 - pkg:cargo/ursula-shard@0.11.5
 - pkg:cargo/ursula-shard@0.11.6
 - pkg:cargo/ursula-shard@0.11.7
+- pkg:cargo/ursula-shard@0.11.8
 - pkg:cargo/ursula-shard@0.2.0
 - pkg:cargo/ursula-shard@0.3.0
 - pkg:cargo/ursula-shard@0.4.0
