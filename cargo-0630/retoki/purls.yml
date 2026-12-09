@@ -1,1 +1,5 @@
+- pkg:cargo/retoki@0.12.0
+- pkg:cargo/retoki@0.13.0
+- pkg:cargo/retoki@0.14.0
+- pkg:cargo/retoki@0.15.0
 - pkg:cargo/retoki@0.9.0
