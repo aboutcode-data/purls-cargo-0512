@@ -7,3 +7,5 @@
 - pkg:cargo/witness-log-network@0.6.0
 - pkg:cargo/witness-log-network@0.6.1
 - pkg:cargo/witness-log-network@0.7.1
+- pkg:cargo/witness-log-network@0.7.2
+- pkg:cargo/witness-log-network@0.7.3
