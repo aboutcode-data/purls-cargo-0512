@@ -108,4 +108,5 @@
 - pkg:cargo/binance-sdk@81.0.0
 - pkg:cargo/binance-sdk@81.1.0
 - pkg:cargo/binance-sdk@81.2.0
+- pkg:cargo/binance-sdk@82.0.0
 - pkg:cargo/binance-sdk@9.0.0
