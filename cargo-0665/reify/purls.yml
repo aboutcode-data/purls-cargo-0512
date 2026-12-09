@@ -6,3 +6,4 @@
 - pkg:cargo/reify@0.5.2
 - pkg:cargo/reify@0.5.5
 - pkg:cargo/reify@0.5.8
+- pkg:cargo/reify@0.5.9
