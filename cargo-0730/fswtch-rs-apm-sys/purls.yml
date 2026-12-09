@@ -1,1 +1,12 @@
 - pkg:cargo/fswtch-rs-apm-sys@0.10.2
+- pkg:cargo/fswtch-rs-apm-sys@0.11.0
+- pkg:cargo/fswtch-rs-apm-sys@0.11.1
+- pkg:cargo/fswtch-rs-apm-sys@0.11.2
+- pkg:cargo/fswtch-rs-apm-sys@0.12.0
+- pkg:cargo/fswtch-rs-apm-sys@0.12.1
+- pkg:cargo/fswtch-rs-apm-sys@0.13.0
+- pkg:cargo/fswtch-rs-apm-sys@0.13.0-alpha.1
+- pkg:cargo/fswtch-rs-apm-sys@0.13.1
+- pkg:cargo/fswtch-rs-apm-sys@0.14.0
+- pkg:cargo/fswtch-rs-apm-sys@0.15.0
+- pkg:cargo/fswtch-rs-apm-sys@0.16.0
