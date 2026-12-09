@@ -29,3 +29,4 @@
 - pkg:cargo/qmux@0.6.6
 - pkg:cargo/qmux@0.7.0
 - pkg:cargo/qmux@0.8.0
+- pkg:cargo/qmux@0.8.1
