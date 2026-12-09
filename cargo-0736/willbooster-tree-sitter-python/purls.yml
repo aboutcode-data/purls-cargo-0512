@@ -38,6 +38,8 @@
 - pkg:cargo/willbooster-tree-sitter-python@27.0.0
 - pkg:cargo/willbooster-tree-sitter-python@27.1.0
 - pkg:cargo/willbooster-tree-sitter-python@28.0.0
+- pkg:cargo/willbooster-tree-sitter-python@28.0.1
+- pkg:cargo/willbooster-tree-sitter-python@28.0.2
 - pkg:cargo/willbooster-tree-sitter-python@3.0.0
 - pkg:cargo/willbooster-tree-sitter-python@4.0.0
 - pkg:cargo/willbooster-tree-sitter-python@4.1.0
