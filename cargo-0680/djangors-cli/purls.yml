@@ -18,3 +18,4 @@
 - pkg:cargo/djangors-cli@0.9.0
 - pkg:cargo/djangors-cli@1.0.0
 - pkg:cargo/djangors-cli@1.1.0
+- pkg:cargo/djangors-cli@1.1.1

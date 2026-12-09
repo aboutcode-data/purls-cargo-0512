@@ -2,3 +2,4 @@
 - pkg:cargo/djangors-contrib-oauth@0.14.0
 - pkg:cargo/djangors-contrib-oauth@1.0.0
 - pkg:cargo/djangors-contrib-oauth@1.1.0
+- pkg:cargo/djangors-contrib-oauth@1.1.1
