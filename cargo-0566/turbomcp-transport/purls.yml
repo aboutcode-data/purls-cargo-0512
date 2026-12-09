@@ -85,3 +85,4 @@
 - pkg:cargo/turbomcp-transport@3.7.0
 - pkg:cargo/turbomcp-transport@3.7.1
 - pkg:cargo/turbomcp-transport@3.7.2
+- pkg:cargo/turbomcp-transport@3.7.3
