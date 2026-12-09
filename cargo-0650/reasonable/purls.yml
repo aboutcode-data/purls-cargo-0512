@@ -96,3 +96,8 @@
 - pkg:cargo/reasonable@0.4.0-a1
 - pkg:cargo/reasonable@0.4.0-a2
 - pkg:cargo/reasonable@0.4.1
+- pkg:cargo/reasonable@0.4.3
+- pkg:cargo/reasonable@0.4.4
+- pkg:cargo/reasonable@0.4.4-a1
+- pkg:cargo/reasonable@0.5.0-a1
+- pkg:cargo/reasonable@0.5.0-a2

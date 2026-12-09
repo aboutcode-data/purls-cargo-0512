@@ -28,3 +28,4 @@
 - pkg:cargo/refine@1.4.0
 - pkg:cargo/refine@2.0.0
 - pkg:cargo/refine@3.0.0
+- pkg:cargo/refine@3.1.0
