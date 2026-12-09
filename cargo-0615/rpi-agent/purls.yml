@@ -114,3 +114,6 @@
 - pkg:cargo/rpi-agent@0.9.5
 - pkg:cargo/rpi-agent@0.9.6
 - pkg:cargo/rpi-agent@1.0.0
+- pkg:cargo/rpi-agent@1.0.1
+- pkg:cargo/rpi-agent@1.1.0
+- pkg:cargo/rpi-agent@2.0.0

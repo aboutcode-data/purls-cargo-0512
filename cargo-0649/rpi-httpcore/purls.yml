@@ -10,3 +10,5 @@
 - pkg:cargo/rpi-httpcore@0.1.29
 - pkg:cargo/rpi-httpcore@0.1.30
 - pkg:cargo/rpi-httpcore@0.1.31
+- pkg:cargo/rpi-httpcore@0.1.32
+- pkg:cargo/rpi-httpcore@0.1.33
