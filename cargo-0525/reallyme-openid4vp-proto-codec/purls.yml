@@ -3,3 +3,5 @@
 - pkg:cargo/reallyme-openid4vp-proto-codec@0.3.1
 - pkg:cargo/reallyme-openid4vp-proto-codec@0.4.0
 - pkg:cargo/reallyme-openid4vp-proto-codec@0.4.1
+- pkg:cargo/reallyme-openid4vp-proto-codec@0.4.2
+- pkg:cargo/reallyme-openid4vp-proto-codec@0.4.3
