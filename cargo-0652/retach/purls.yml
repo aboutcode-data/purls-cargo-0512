@@ -1,3 +1,6 @@
+- pkg:cargo/retach@0.10.0
+- pkg:cargo/retach@0.10.1
+- pkg:cargo/retach@0.11.0
 - pkg:cargo/retach@0.4.0
 - pkg:cargo/retach@0.6.1
 - pkg:cargo/retach@0.6.2
