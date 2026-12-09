@@ -10,3 +10,15 @@
 - pkg:cargo/req-cli@0.3.0
 - pkg:cargo/req-cli@0.3.1
 - pkg:cargo/req-cli@0.3.2
+- pkg:cargo/req-cli@0.4.0-rc.1
+- pkg:cargo/req-cli@0.4.0-rc.2
+- pkg:cargo/req-cli@0.4.0-rc.3
+- pkg:cargo/req-cli@0.4.0-rc.4
+- pkg:cargo/req-cli@0.4.0-rc.5
+- pkg:cargo/req-cli@0.5.0
+- pkg:cargo/req-cli@0.5.0-rc.2
+- pkg:cargo/req-cli@0.5.0-rc.3
+- pkg:cargo/req-cli@0.5.0-rc.6
+- pkg:cargo/req-cli@0.5.0-rc.7
+- pkg:cargo/req-cli@0.5.0-rc.8
+- pkg:cargo/req-cli@0.5.0-rc.9

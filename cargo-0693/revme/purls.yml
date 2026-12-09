@@ -25,6 +25,9 @@
 - pkg:cargo/revme@14.0.0
 - pkg:cargo/revme@15.0.0
 - pkg:cargo/revme@16.0.0
+- pkg:cargo/revme@17.0.1
+- pkg:cargo/revme@17.0.2
+- pkg:cargo/revme@17.0.3
 - pkg:cargo/revme@2.0.0
 - pkg:cargo/revme@2.1.0
 - pkg:cargo/revme@2.2.0
@@ -45,6 +48,13 @@
 - pkg:cargo/revme@4.0.1
 - pkg:cargo/revme@4.0.2
 - pkg:cargo/revme@4.1.0
+- pkg:cargo/revme@41.0.0
+- pkg:cargo/revme@42.0.0
+- pkg:cargo/revme@42.0.1
+- pkg:cargo/revme@43.0.0
+- pkg:cargo/revme@43.0.1
+- pkg:cargo/revme@43.0.2
+- pkg:cargo/revme@43.0.3
 - pkg:cargo/revme@5.0.0
 - pkg:cargo/revme@5.1.0
 - pkg:cargo/revme@5.1.1

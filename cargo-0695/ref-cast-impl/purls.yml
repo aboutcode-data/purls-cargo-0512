@@ -26,6 +26,8 @@
 - pkg:cargo/ref-cast-impl@1.0.23
 - pkg:cargo/ref-cast-impl@1.0.24
 - pkg:cargo/ref-cast-impl@1.0.25
+- pkg:cargo/ref-cast-impl@1.0.26
+- pkg:cargo/ref-cast-impl@1.0.27
 - pkg:cargo/ref-cast-impl@1.0.3
 - pkg:cargo/ref-cast-impl@1.0.4
 - pkg:cargo/ref-cast-impl@1.0.5
