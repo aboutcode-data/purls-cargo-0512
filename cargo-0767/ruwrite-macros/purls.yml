@@ -5,3 +5,4 @@
 - pkg:cargo/ruwrite-macros@0.5.3
 - pkg:cargo/ruwrite-macros@0.6.0
 - pkg:cargo/ruwrite-macros@0.7.0
+- pkg:cargo/ruwrite-macros@1.0.0

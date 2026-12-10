@@ -8,3 +8,4 @@
 - pkg:cargo/ruwrite@0.5.3
 - pkg:cargo/ruwrite@0.6.0
 - pkg:cargo/ruwrite@0.7.0
+- pkg:cargo/ruwrite@1.0.0
