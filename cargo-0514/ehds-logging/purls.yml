@@ -65,6 +65,7 @@
 - pkg:cargo/ehds-logging@0.43.0
 - pkg:cargo/ehds-logging@0.44.0
 - pkg:cargo/ehds-logging@0.44.1
+- pkg:cargo/ehds-logging@0.45.0
 - pkg:cargo/ehds-logging@0.5.0
 - pkg:cargo/ehds-logging@0.5.1
 - pkg:cargo/ehds-logging@0.5.2
