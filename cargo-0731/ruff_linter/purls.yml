@@ -21,3 +21,4 @@
 - pkg:cargo/ruff_linter@0.17.4
 - pkg:cargo/ruff_linter@0.17.5
 - pkg:cargo/ruff_linter@0.17.6
+- pkg:cargo/ruff_linter@0.17.7
