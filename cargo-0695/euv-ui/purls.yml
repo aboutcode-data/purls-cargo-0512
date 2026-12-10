@@ -324,6 +324,7 @@
 - pkg:cargo/euv-ui@0.66.0
 - pkg:cargo/euv-ui@0.67.0
 - pkg:cargo/euv-ui@0.68.0
+- pkg:cargo/euv-ui@0.69.0
 - pkg:cargo/euv-ui@0.8.22
 - pkg:cargo/euv-ui@0.8.23
 - pkg:cargo/euv-ui@0.8.24
