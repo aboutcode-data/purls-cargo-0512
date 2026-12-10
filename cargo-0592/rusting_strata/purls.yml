@@ -8,3 +8,6 @@
 - pkg:cargo/rusting_strata@1.6.0
 - pkg:cargo/rusting_strata@1.6.1
 - pkg:cargo/rusting_strata@1.7.0
+- pkg:cargo/rusting_strata@1.8.0
+- pkg:cargo/rusting_strata@1.8.1
+- pkg:cargo/rusting_strata@1.8.2
