@@ -23,3 +23,5 @@
 - pkg:cargo/rustmaninoff-engine@0.6.8
 - pkg:cargo/rustmaninoff-engine@0.6.9
 - pkg:cargo/rustmaninoff-engine@0.7.0
+- pkg:cargo/rustmaninoff-engine@0.7.1
+- pkg:cargo/rustmaninoff-engine@0.7.2
