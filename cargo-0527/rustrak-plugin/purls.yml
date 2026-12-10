@@ -6,3 +6,4 @@
 - pkg:cargo/rustrak-plugin@0.37.0
 - pkg:cargo/rustrak-plugin@0.38.0
 - pkg:cargo/rustrak-plugin@0.38.1
+- pkg:cargo/rustrak-plugin@0.38.2
