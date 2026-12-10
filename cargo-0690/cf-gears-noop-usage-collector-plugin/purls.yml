@@ -23,3 +23,4 @@
 - pkg:cargo/cf-gears-noop-usage-collector-plugin@0.2.6
 - pkg:cargo/cf-gears-noop-usage-collector-plugin@0.2.7
 - pkg:cargo/cf-gears-noop-usage-collector-plugin@0.2.8
+- pkg:cargo/cf-gears-noop-usage-collector-plugin@0.2.9
