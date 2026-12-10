@@ -5,6 +5,10 @@
 - pkg:cargo/rouge-webview@0.10.4
 - pkg:cargo/rouge-webview@0.10.5
 - pkg:cargo/rouge-webview@0.10.6
+- pkg:cargo/rouge-webview@0.11.0
+- pkg:cargo/rouge-webview@0.11.1
+- pkg:cargo/rouge-webview@0.12.0
+- pkg:cargo/rouge-webview@0.12.1
 - pkg:cargo/rouge-webview@0.7.0
 - pkg:cargo/rouge-webview@0.8.0
 - pkg:cargo/rouge-webview@0.8.1
