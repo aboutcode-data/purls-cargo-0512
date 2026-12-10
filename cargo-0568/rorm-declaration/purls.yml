@@ -8,3 +8,4 @@
 - pkg:cargo/rorm-declaration@0.5.1
 - pkg:cargo/rorm-declaration@0.5.2
 - pkg:cargo/rorm-declaration@0.6.0
+- pkg:cargo/rorm-declaration@0.7.0
