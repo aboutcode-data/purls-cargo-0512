@@ -48,6 +48,7 @@
 - pkg:cargo/rococo-runtime@4.0.0
 - pkg:cargo/rococo-runtime@40.0.0
 - pkg:cargo/rococo-runtime@41.0.0
+- pkg:cargo/rococo-runtime@42.0.0
 - pkg:cargo/rococo-runtime@5.0.0
 - pkg:cargo/rococo-runtime@6.0.0
 - pkg:cargo/rococo-runtime@7.0.0
