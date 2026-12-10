@@ -79,3 +79,4 @@
 - pkg:cargo/openehr-adl@0.7.0
 - pkg:cargo/openehr-adl@0.8.0
 - pkg:cargo/openehr-adl@0.8.1
+- pkg:cargo/openehr-adl@0.9.0
