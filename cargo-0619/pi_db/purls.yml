@@ -88,6 +88,7 @@
 - pkg:cargo/pi_db@0.2.1
 - pkg:cargo/pi_db@0.2.2
 - pkg:cargo/pi_db@0.2.5
+- pkg:cargo/pi_db@0.20.0
 - pkg:cargo/pi_db@0.3.0
 - pkg:cargo/pi_db@0.3.1
 - pkg:cargo/pi_db@0.5.2
