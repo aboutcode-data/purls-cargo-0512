@@ -41,3 +41,4 @@
 - pkg:cargo/microsoft-webui@3.3.0
 - pkg:cargo/microsoft-webui@3.4.0
 - pkg:cargo/microsoft-webui@3.5.0
+- pkg:cargo/microsoft-webui@3.5.1
