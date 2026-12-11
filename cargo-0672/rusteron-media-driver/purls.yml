@@ -165,3 +165,4 @@
 - pkg:cargo/rusteron-media-driver@0.3.4
 - pkg:cargo/rusteron-media-driver@0.3.5
 - pkg:cargo/rusteron-media-driver@0.3.6
+- pkg:cargo/rusteron-media-driver@0.3.7
