@@ -1,3 +1,5 @@
 - pkg:cargo/timberfs-core@0.0.0
 - pkg:cargo/timberfs-core@0.36.0
 - pkg:cargo/timberfs-core@0.37.0
+- pkg:cargo/timberfs-core@0.38.0
+- pkg:cargo/timberfs-core@0.39.0
