@@ -54,3 +54,4 @@
 - pkg:cargo/quarb-text-pdf@0.75.0
 - pkg:cargo/quarb-text-pdf@0.76.0
 - pkg:cargo/quarb-text-pdf@0.77.0
+- pkg:cargo/quarb-text-pdf@0.78.0
