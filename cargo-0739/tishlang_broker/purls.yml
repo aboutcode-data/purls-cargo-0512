@@ -16,3 +16,4 @@
 - pkg:cargo/tishlang_broker@3.0.1
 - pkg:cargo/tishlang_broker@3.1.0
 - pkg:cargo/tishlang_broker@3.1.1
+- pkg:cargo/tishlang_broker@3.2.0
