@@ -61,6 +61,10 @@
 - pkg:cargo/minutes-cli@0.37.0
 - pkg:cargo/minutes-cli@0.38.0
 - pkg:cargo/minutes-cli@0.39.0
+- pkg:cargo/minutes-cli@0.40.0
+- pkg:cargo/minutes-cli@0.40.1
+- pkg:cargo/minutes-cli@0.40.2
+- pkg:cargo/minutes-cli@0.40.3
 - pkg:cargo/minutes-cli@0.7.0
 - pkg:cargo/minutes-cli@0.8.0
 - pkg:cargo/minutes-cli@0.8.3
