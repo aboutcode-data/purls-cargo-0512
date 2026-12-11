@@ -23,3 +23,5 @@
 - pkg:cargo/plughost-core@0.2.7
 - pkg:cargo/plughost-core@0.2.8
 - pkg:cargo/plughost-core@0.2.9
+- pkg:cargo/plughost-core@0.3.0
+- pkg:cargo/plughost-core@0.3.1
