@@ -4,3 +4,4 @@
 - pkg:cargo/sv-checks@0.7.0
 - pkg:cargo/sv-checks@0.7.1
 - pkg:cargo/sv-checks@0.8.0
+- pkg:cargo/sv-checks@0.9.0
