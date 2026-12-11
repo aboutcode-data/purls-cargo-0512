@@ -193,3 +193,4 @@
 - pkg:cargo/rusteron-code-gen@0.3.4
 - pkg:cargo/rusteron-code-gen@0.3.5
 - pkg:cargo/rusteron-code-gen@0.3.6
+- pkg:cargo/rusteron-code-gen@0.3.7
