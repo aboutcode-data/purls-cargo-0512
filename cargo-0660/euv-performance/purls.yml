@@ -77,3 +77,6 @@
 - pkg:cargo/euv-performance@0.67.0
 - pkg:cargo/euv-performance@0.68.0
 - pkg:cargo/euv-performance@0.69.0
+- pkg:cargo/euv-performance@0.70.0
+- pkg:cargo/euv-performance@0.71.0
+- pkg:cargo/euv-performance@0.72.0
