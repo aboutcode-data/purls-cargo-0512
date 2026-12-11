@@ -6,6 +6,11 @@
 - pkg:cargo/lns-artifact-contract@0.121.0
 - pkg:cargo/lns-artifact-contract@0.122.0
 - pkg:cargo/lns-artifact-contract@0.123.0
+- pkg:cargo/lns-artifact-contract@0.124.0
+- pkg:cargo/lns-artifact-contract@0.125.0
+- pkg:cargo/lns-artifact-contract@0.126.0
+- pkg:cargo/lns-artifact-contract@0.127.0
+- pkg:cargo/lns-artifact-contract@0.128.0
 - pkg:cargo/lns-artifact-contract@0.13.0
 - pkg:cargo/lns-artifact-contract@0.14.0
 - pkg:cargo/lns-artifact-contract@0.15.0
