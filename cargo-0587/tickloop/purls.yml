@@ -53,4 +53,7 @@
 - pkg:cargo/tickloop@0.2.82
 - pkg:cargo/tickloop@0.2.83
 - pkg:cargo/tickloop@0.2.84
+- pkg:cargo/tickloop@0.2.85
+- pkg:cargo/tickloop@0.2.86
+- pkg:cargo/tickloop@0.2.87
 - pkg:cargo/tickloop@0.2.9
