@@ -95,6 +95,7 @@
 - pkg:cargo/aptu-coder@0.47.0
 - pkg:cargo/aptu-coder@0.47.1
 - pkg:cargo/aptu-coder@0.48.0
+- pkg:cargo/aptu-coder@0.49.0
 - pkg:cargo/aptu-coder@0.7.0
 - pkg:cargo/aptu-coder@0.8.0
 - pkg:cargo/aptu-coder@0.8.1
