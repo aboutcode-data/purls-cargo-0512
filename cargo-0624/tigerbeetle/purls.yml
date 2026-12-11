@@ -2,3 +2,4 @@
 - pkg:cargo/tigerbeetle@0.17.9
 - pkg:cargo/tigerbeetle@0.17.9-pre.1
 - pkg:cargo/tigerbeetle@0.18.0
+- pkg:cargo/tigerbeetle@0.18.1
