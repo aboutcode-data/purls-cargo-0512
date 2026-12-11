@@ -12,3 +12,4 @@
 - pkg:cargo/apollo-redis-client@0.6.6
 - pkg:cargo/apollo-redis-client@0.6.7
 - pkg:cargo/apollo-redis-client@0.6.8
+- pkg:cargo/apollo-redis-client@0.7.0
