@@ -1,1 +1,4 @@
 - pkg:cargo/pigou@0.4.0
+- pkg:cargo/pigou@0.4.1
+- pkg:cargo/pigou@0.4.2
+- pkg:cargo/pigou@0.4.3
