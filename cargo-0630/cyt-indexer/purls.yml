@@ -114,6 +114,7 @@
 - pkg:cargo/cyt-indexer@2.18.1
 - pkg:cargo/cyt-indexer@2.18.2
 - pkg:cargo/cyt-indexer@2.18.3
+- pkg:cargo/cyt-indexer@2.18.4
 - pkg:cargo/cyt-indexer@2.2.0
 - pkg:cargo/cyt-indexer@2.3.0
 - pkg:cargo/cyt-indexer@2.3.1
