@@ -12,3 +12,4 @@
 - pkg:cargo/iroh-dns@1.4.2
 - pkg:cargo/iroh-dns@1.5.0
 - pkg:cargo/iroh-dns@1.6.0
+- pkg:cargo/iroh-dns@1.7.0
