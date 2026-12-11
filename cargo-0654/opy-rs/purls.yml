@@ -116,6 +116,8 @@
 - pkg:cargo/opy-rs@0.4.15
 - pkg:cargo/opy-rs@0.4.16
 - pkg:cargo/opy-rs@0.4.17
+- pkg:cargo/opy-rs@0.4.18
+- pkg:cargo/opy-rs@0.4.19
 - pkg:cargo/opy-rs@0.4.2
 - pkg:cargo/opy-rs@0.4.3
 - pkg:cargo/opy-rs@0.4.4
