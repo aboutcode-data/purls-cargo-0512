@@ -136,6 +136,10 @@
 - pkg:cargo/durable-workflow@5.0.0
 - pkg:cargo/durable-workflow@5.1.0
 - pkg:cargo/durable-workflow@5.10.0
+- pkg:cargo/durable-workflow@5.11.0
+- pkg:cargo/durable-workflow@5.11.1
+- pkg:cargo/durable-workflow@5.12.0
+- pkg:cargo/durable-workflow@5.12.1
 - pkg:cargo/durable-workflow@5.2.0
 - pkg:cargo/durable-workflow@5.2.1
 - pkg:cargo/durable-workflow@5.3.0
