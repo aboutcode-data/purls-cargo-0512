@@ -100,3 +100,4 @@
 - pkg:cargo/s2n-quic-crypto@0.90.0
 - pkg:cargo/s2n-quic-crypto@0.91.0
 - pkg:cargo/s2n-quic-crypto@0.92.0
+- pkg:cargo/s2n-quic-crypto@0.93.0
