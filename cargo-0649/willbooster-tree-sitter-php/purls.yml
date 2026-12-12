@@ -37,6 +37,7 @@
 - pkg:cargo/willbooster-tree-sitter-php@25.0.0
 - pkg:cargo/willbooster-tree-sitter-php@25.1.0
 - pkg:cargo/willbooster-tree-sitter-php@26.0.0
+- pkg:cargo/willbooster-tree-sitter-php@26.0.1
 - pkg:cargo/willbooster-tree-sitter-php@3.0.0
 - pkg:cargo/willbooster-tree-sitter-php@3.0.1
 - pkg:cargo/willbooster-tree-sitter-php@3.0.2

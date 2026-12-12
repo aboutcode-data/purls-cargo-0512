@@ -9,3 +9,5 @@
 - pkg:cargo/willbooster-tree-sitter-vbnet@6.0.0
 - pkg:cargo/willbooster-tree-sitter-vbnet@7.0.0
 - pkg:cargo/willbooster-tree-sitter-vbnet@8.0.0
+- pkg:cargo/willbooster-tree-sitter-vbnet@8.0.1
+- pkg:cargo/willbooster-tree-sitter-vbnet@8.0.2
