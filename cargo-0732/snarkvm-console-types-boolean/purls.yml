@@ -102,3 +102,4 @@
 - pkg:cargo/snarkvm-console-types-boolean@4.9.0
 - pkg:cargo/snarkvm-console-types-boolean@4.9.1
 - pkg:cargo/snarkvm-console-types-boolean@5.0.0
+- pkg:cargo/snarkvm-console-types-boolean@5.1.0

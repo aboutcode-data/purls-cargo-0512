@@ -65,3 +65,4 @@
 - pkg:cargo/snarkvm-ledger-store@4.9.0
 - pkg:cargo/snarkvm-ledger-store@4.9.1
 - pkg:cargo/snarkvm-ledger-store@5.0.0
+- pkg:cargo/snarkvm-ledger-store@5.1.0

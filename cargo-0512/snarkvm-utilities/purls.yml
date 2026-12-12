@@ -132,3 +132,4 @@
 - pkg:cargo/snarkvm-utilities@4.9.0
 - pkg:cargo/snarkvm-utilities@4.9.1
 - pkg:cargo/snarkvm-utilities@5.0.0
+- pkg:cargo/snarkvm-utilities@5.1.0
