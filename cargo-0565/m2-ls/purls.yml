@@ -10,6 +10,8 @@
 - pkg:cargo/m2-ls@2.1.2
 - pkg:cargo/m2-ls@2.10.0
 - pkg:cargo/m2-ls@2.11.0
+- pkg:cargo/m2-ls@2.12.0
+- pkg:cargo/m2-ls@2.12.1
 - pkg:cargo/m2-ls@2.2.0
 - pkg:cargo/m2-ls@2.3.0
 - pkg:cargo/m2-ls@2.4.0
