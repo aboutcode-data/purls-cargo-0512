@@ -1,6 +1,8 @@
 - pkg:cargo/do-harness@0.1.0
 - pkg:cargo/do-harness@0.1.1
 - pkg:cargo/do-harness@0.1.2
+- pkg:cargo/do-harness@0.10.0
+- pkg:cargo/do-harness@0.11.0
 - pkg:cargo/do-harness@0.2.0
 - pkg:cargo/do-harness@0.2.1
 - pkg:cargo/do-harness@0.3.0
