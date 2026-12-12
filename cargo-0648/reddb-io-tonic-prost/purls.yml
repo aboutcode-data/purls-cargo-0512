@@ -167,3 +167,5 @@
 - pkg:cargo/reddb-io-tonic-prost@1.51.3
 - pkg:cargo/reddb-io-tonic-prost@1.51.4
 - pkg:cargo/reddb-io-tonic-prost@1.51.5
+- pkg:cargo/reddb-io-tonic-prost@1.52.0
+- pkg:cargo/reddb-io-tonic-prost@1.53.2
