@@ -1,1 +1,2 @@
 - pkg:cargo/wgpu-types-kora@28.0.1
+- pkg:cargo/wgpu-types-kora@31.0.1
