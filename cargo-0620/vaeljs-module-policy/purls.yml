@@ -1,5 +1,9 @@
 - pkg:cargo/vaeljs-module-policy@0.0.0-alpha.10
 - pkg:cargo/vaeljs-module-policy@0.0.0-alpha.11
+- pkg:cargo/vaeljs-module-policy@0.0.0-alpha.12
+- pkg:cargo/vaeljs-module-policy@0.0.0-alpha.13
+- pkg:cargo/vaeljs-module-policy@0.0.0-alpha.14
+- pkg:cargo/vaeljs-module-policy@0.0.0-alpha.15
 - pkg:cargo/vaeljs-module-policy@0.0.0-alpha.4
 - pkg:cargo/vaeljs-module-policy@0.0.0-alpha.5
 - pkg:cargo/vaeljs-module-policy@0.0.0-alpha.6
