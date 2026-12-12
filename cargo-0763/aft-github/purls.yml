@@ -1,3 +1,6 @@
 - pkg:cargo/aft-github@0.69.0
 - pkg:cargo/aft-github@0.70.0
 - pkg:cargo/aft-github@0.71.0
+- pkg:cargo/aft-github@0.72.0
+- pkg:cargo/aft-github@0.72.1
+- pkg:cargo/aft-github@0.73.0
