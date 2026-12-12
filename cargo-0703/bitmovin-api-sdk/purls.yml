@@ -17,3 +17,4 @@
 - pkg:cargo/bitmovin-api-sdk@1.289.0
 - pkg:cargo/bitmovin-api-sdk@1.290.0
 - pkg:cargo/bitmovin-api-sdk@1.290.1
+- pkg:cargo/bitmovin-api-sdk@1.291.0
