@@ -1,4 +1,5 @@
 - pkg:cargo/glory-resource@0.10.0
+- pkg:cargo/glory-resource@0.11.0
 - pkg:cargo/glory-resource@0.6.0
 - pkg:cargo/glory-resource@0.7.0
 - pkg:cargo/glory-resource@0.7.1

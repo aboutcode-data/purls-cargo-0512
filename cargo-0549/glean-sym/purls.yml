@@ -9,3 +9,4 @@
 - pkg:cargo/glean-sym@71.0.0
 - pkg:cargo/glean-sym@71.1.0
 - pkg:cargo/glean-sym@71.2.0
+- pkg:cargo/glean-sym@72.0.0
