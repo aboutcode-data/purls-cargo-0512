@@ -55,6 +55,7 @@
 - pkg:cargo/rivet-error@2.3.33
 - pkg:cargo/rivet-error@2.3.34
 - pkg:cargo/rivet-error@2.3.35
+- pkg:cargo/rivet-error@2.3.36
 - pkg:cargo/rivet-error@2.3.4
 - pkg:cargo/rivet-error@2.3.5
 - pkg:cargo/rivet-error@2.3.5-rc.1
