@@ -31,3 +31,4 @@
 - pkg:cargo/flatbuffers@25.12.19
 - pkg:cargo/flatbuffers@25.2.10
 - pkg:cargo/flatbuffers@25.9.23
+- pkg:cargo/flatbuffers@26.12.11
