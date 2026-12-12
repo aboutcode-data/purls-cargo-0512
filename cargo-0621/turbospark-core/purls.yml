@@ -1,5 +1,6 @@
 - pkg:cargo/turbospark-core@0.1.0
 - pkg:cargo/turbospark-core@0.11.0
+- pkg:cargo/turbospark-core@0.15.0
 - pkg:cargo/turbospark-core@0.3.0
 - pkg:cargo/turbospark-core@0.7.0
 - pkg:cargo/turbospark-core@0.7.1
