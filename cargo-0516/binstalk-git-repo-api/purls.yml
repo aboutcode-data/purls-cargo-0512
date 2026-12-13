@@ -60,3 +60,4 @@
 - pkg:cargo/binstalk-git-repo-api@0.5.8
 - pkg:cargo/binstalk-git-repo-api@0.5.9
 - pkg:cargo/binstalk-git-repo-api@0.6.0
+- pkg:cargo/binstalk-git-repo-api@0.6.1
