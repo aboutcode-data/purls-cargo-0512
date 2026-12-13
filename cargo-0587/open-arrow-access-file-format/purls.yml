@@ -43,6 +43,7 @@
 - pkg:cargo/open-arrow-access-file-format@0.22.4
 - pkg:cargo/open-arrow-access-file-format@0.22.5
 - pkg:cargo/open-arrow-access-file-format@0.22.6
+- pkg:cargo/open-arrow-access-file-format@0.22.7
 - pkg:cargo/open-arrow-access-file-format@0.3.0
 - pkg:cargo/open-arrow-access-file-format@0.3.1
 - pkg:cargo/open-arrow-access-file-format@0.4.0
