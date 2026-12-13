@@ -73,3 +73,4 @@
 - pkg:cargo/vantage-surrealdb@3.2.0
 - pkg:cargo/vantage-surrealdb@3.3.0
 - pkg:cargo/vantage-surrealdb@3.3.1
+- pkg:cargo/vantage-surrealdb@3.4.0
