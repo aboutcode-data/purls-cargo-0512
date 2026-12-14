@@ -2,3 +2,5 @@
 - pkg:cargo/binforge-derive@0.1.0-alpha.6
 - pkg:cargo/binforge-derive@0.1.0-alpha.7
 - pkg:cargo/binforge-derive@0.1.0-alpha.8
+- pkg:cargo/binforge-derive@1.0.0
+- pkg:cargo/binforge-derive@1.0.1
