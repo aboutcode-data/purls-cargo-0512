@@ -56,3 +56,4 @@
 - pkg:cargo/rig-sqlite@0.47.1
 - pkg:cargo/rig-sqlite@0.47.2
 - pkg:cargo/rig-sqlite@0.48.0-rc.1
+- pkg:cargo/rig-sqlite@0.48.0-rc.2
