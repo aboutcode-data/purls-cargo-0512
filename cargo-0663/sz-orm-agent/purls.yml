@@ -6,6 +6,7 @@
 - pkg:cargo/sz-orm-agent@10.13.5
 - pkg:cargo/sz-orm-agent@10.6.0
 - pkg:cargo/sz-orm-agent@10.7.0
+- pkg:cargo/sz-orm-agent@11.0.0
 - pkg:cargo/sz-orm-agent@6.0.0
 - pkg:cargo/sz-orm-agent@6.2.0
 - pkg:cargo/sz-orm-agent@7.3.0
