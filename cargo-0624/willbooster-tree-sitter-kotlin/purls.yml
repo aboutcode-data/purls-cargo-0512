@@ -59,6 +59,7 @@
 - pkg:cargo/willbooster-tree-sitter-kotlin@26.1.0
 - pkg:cargo/willbooster-tree-sitter-kotlin@26.1.1
 - pkg:cargo/willbooster-tree-sitter-kotlin@26.1.2
+- pkg:cargo/willbooster-tree-sitter-kotlin@27.0.0
 - pkg:cargo/willbooster-tree-sitter-kotlin@3.0.0
 - pkg:cargo/willbooster-tree-sitter-kotlin@4.0.0
 - pkg:cargo/willbooster-tree-sitter-kotlin@4.0.1
