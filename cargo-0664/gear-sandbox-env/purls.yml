@@ -48,3 +48,4 @@
 - pkg:cargo/gear-sandbox-env@1.9.2
 - pkg:cargo/gear-sandbox-env@2.0.0
 - pkg:cargo/gear-sandbox-env@2.0.0-pre.1
+- pkg:cargo/gear-sandbox-env@2.2.1

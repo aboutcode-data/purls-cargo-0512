@@ -41,3 +41,4 @@
 - pkg:cargo/gear-stack-buffer@1.9.2
 - pkg:cargo/gear-stack-buffer@2.0.0
 - pkg:cargo/gear-stack-buffer@2.0.0-pre.1
+- pkg:cargo/gear-stack-buffer@2.2.1
