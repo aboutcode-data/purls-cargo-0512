@@ -6,6 +6,7 @@
 - pkg:cargo/sz-orm-multimodal@10.13.5
 - pkg:cargo/sz-orm-multimodal@10.6.0
 - pkg:cargo/sz-orm-multimodal@10.7.0
+- pkg:cargo/sz-orm-multimodal@11.0.0
 - pkg:cargo/sz-orm-multimodal@6.0.0
 - pkg:cargo/sz-orm-multimodal@7.3.0
 - pkg:cargo/sz-orm-multimodal@7.6.0

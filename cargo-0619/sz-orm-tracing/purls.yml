@@ -12,6 +12,7 @@
 - pkg:cargo/sz-orm-tracing@10.13.5
 - pkg:cargo/sz-orm-tracing@10.6.0
 - pkg:cargo/sz-orm-tracing@10.7.0
+- pkg:cargo/sz-orm-tracing@11.0.0
 - pkg:cargo/sz-orm-tracing@2.0.0
 - pkg:cargo/sz-orm-tracing@2.1.0
 - pkg:cargo/sz-orm-tracing@2.3.0
