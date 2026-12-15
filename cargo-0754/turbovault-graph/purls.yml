@@ -35,3 +35,4 @@
 - pkg:cargo/turbovault-graph@4.1.0
 - pkg:cargo/turbovault-graph@4.2.0
 - pkg:cargo/turbovault-graph@4.2.1
+- pkg:cargo/turbovault-graph@5.0.0
