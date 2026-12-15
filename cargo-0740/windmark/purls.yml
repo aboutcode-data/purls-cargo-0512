@@ -23,6 +23,7 @@
 - pkg:cargo/windmark@0.10.0
 - pkg:cargo/windmark@0.10.1
 - pkg:cargo/windmark@0.11.0
+- pkg:cargo/windmark@0.12.0
 - pkg:cargo/windmark@0.2.0
 - pkg:cargo/windmark@0.2.1
 - pkg:cargo/windmark@0.2.2
