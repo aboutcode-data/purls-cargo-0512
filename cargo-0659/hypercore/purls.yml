@@ -26,6 +26,7 @@
 - pkg:cargo/hypercore@0.16.0
 - pkg:cargo/hypercore@0.17.0-alpha.1
 - pkg:cargo/hypercore@0.17.0-alpha.2
+- pkg:cargo/hypercore@0.17.0-alpha.3
 - pkg:cargo/hypercore@0.3.0
 - pkg:cargo/hypercore@0.3.1
 - pkg:cargo/hypercore@0.3.2
