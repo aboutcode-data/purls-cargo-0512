@@ -12,3 +12,4 @@
 - pkg:cargo/pqfile-cli@4.3.3
 - pkg:cargo/pqfile-cli@4.3.4
 - pkg:cargo/pqfile-cli@4.4.0
+- pkg:cargo/pqfile-cli@4.5.0
