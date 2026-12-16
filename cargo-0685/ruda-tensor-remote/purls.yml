@@ -66,5 +66,6 @@
 - pkg:cargo/ruda-tensor-remote@0.21.68
 - pkg:cargo/ruda-tensor-remote@0.21.69
 - pkg:cargo/ruda-tensor-remote@0.21.7
+- pkg:cargo/ruda-tensor-remote@0.21.70
 - pkg:cargo/ruda-tensor-remote@0.21.8
 - pkg:cargo/ruda-tensor-remote@0.21.9
