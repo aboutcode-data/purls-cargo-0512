@@ -38,7 +38,14 @@
 - pkg:cargo/mibz2@0.5.21
 - pkg:cargo/mibz2@0.5.22
 - pkg:cargo/mibz2@0.5.23
+- pkg:cargo/mibz2@0.5.25
+- pkg:cargo/mibz2@0.5.26
+- pkg:cargo/mibz2@0.5.27
+- pkg:cargo/mibz2@0.5.28
+- pkg:cargo/mibz2@0.5.29
 - pkg:cargo/mibz2@0.5.3
+- pkg:cargo/mibz2@0.5.30
+- pkg:cargo/mibz2@0.5.31
 - pkg:cargo/mibz2@0.5.4
 - pkg:cargo/mibz2@0.5.5
 - pkg:cargo/mibz2@0.5.6
