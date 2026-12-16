@@ -1,6 +1,8 @@
 - pkg:cargo/zwc-sdk@0.2.0
 - pkg:cargo/zwc-sdk@0.2.13
 - pkg:cargo/zwc-sdk@0.2.15
+- pkg:cargo/zwc-sdk@0.2.24
+- pkg:cargo/zwc-sdk@0.2.25
 - pkg:cargo/zwc-sdk@0.2.4
 - pkg:cargo/zwc-sdk@0.2.5
 - pkg:cargo/zwc-sdk@0.2.6

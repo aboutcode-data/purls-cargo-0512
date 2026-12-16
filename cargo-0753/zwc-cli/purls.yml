@@ -12,6 +12,11 @@
 - pkg:cargo/zwc-cli@0.2.2
 - pkg:cargo/zwc-cli@0.2.20
 - pkg:cargo/zwc-cli@0.2.21
+- pkg:cargo/zwc-cli@0.2.22
+- pkg:cargo/zwc-cli@0.2.23
+- pkg:cargo/zwc-cli@0.2.24
+- pkg:cargo/zwc-cli@0.2.25
+- pkg:cargo/zwc-cli@0.2.26
 - pkg:cargo/zwc-cli@0.2.6
 - pkg:cargo/zwc-cli@0.2.7
 - pkg:cargo/zwc-cli@0.2.8
