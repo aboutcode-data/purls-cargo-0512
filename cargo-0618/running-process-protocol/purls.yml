@@ -9,6 +9,7 @@
 - pkg:cargo/running-process-protocol@4.10.19
 - pkg:cargo/running-process-protocol@4.10.20
 - pkg:cargo/running-process-protocol@4.10.21
+- pkg:cargo/running-process-protocol@4.10.22
 - pkg:cargo/running-process-protocol@4.10.7
 - pkg:cargo/running-process-protocol@4.10.8
 - pkg:cargo/running-process-protocol@4.10.9
