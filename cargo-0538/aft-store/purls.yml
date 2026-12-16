@@ -12,3 +12,4 @@
 - pkg:cargo/aft-store@0.73.0
 - pkg:cargo/aft-store@0.73.2
 - pkg:cargo/aft-store@0.73.3
+- pkg:cargo/aft-store@0.74.0
