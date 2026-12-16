@@ -12,3 +12,4 @@
 - pkg:cargo/ace-macros@0.5.5
 - pkg:cargo/ace-macros@0.6.0
 - pkg:cargo/ace-macros@0.6.1
+- pkg:cargo/ace-macros@0.7.0
