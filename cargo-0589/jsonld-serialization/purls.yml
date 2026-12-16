@@ -15,3 +15,4 @@
 - pkg:cargo/jsonld-serialization@0.28.0
 - pkg:cargo/jsonld-serialization@0.29.0
 - pkg:cargo/jsonld-serialization@0.29.1
+- pkg:cargo/jsonld-serialization@0.29.2
