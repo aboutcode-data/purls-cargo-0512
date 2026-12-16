@@ -23,3 +23,5 @@
 - pkg:cargo/rosy-compiler@1.17.1
 - pkg:cargo/rosy-compiler@1.18.0
 - pkg:cargo/rosy-compiler@1.19.0
+- pkg:cargo/rosy-compiler@1.19.1
+- pkg:cargo/rosy-compiler@1.19.2
