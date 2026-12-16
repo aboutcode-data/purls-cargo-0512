@@ -85,4 +85,5 @@
 - pkg:cargo/risc0-circuit-rv32im@4.0.5
 - pkg:cargo/risc0-circuit-rv32im@4.0.6-rc.1
 - pkg:cargo/risc0-circuit-rv32im@4.1.0
+- pkg:cargo/risc0-circuit-rv32im@4.2.0
 - pkg:cargo/risc0-circuit-rv32im@5.0.0-rc.1
