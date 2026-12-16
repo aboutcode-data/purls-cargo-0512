@@ -1,1 +1,2 @@
 - pkg:cargo/skia-wgpu@0.158.0
+- pkg:cargo/skia-wgpu@0.159.0
