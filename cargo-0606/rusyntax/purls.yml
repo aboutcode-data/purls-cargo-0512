@@ -1,3 +1,4 @@
 - pkg:cargo/rusyntax@0.1.0
 - pkg:cargo/rusyntax@0.1.0-dev.5
 - pkg:cargo/rusyntax@0.2.0
+- pkg:cargo/rusyntax@0.3.0
