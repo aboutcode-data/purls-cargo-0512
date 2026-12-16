@@ -57,3 +57,4 @@
 - pkg:cargo/Rustb@0.6.7
 - pkg:cargo/Rustb@0.7.0
 - pkg:cargo/Rustb@0.7.1
+- pkg:cargo/Rustb@0.8.0
