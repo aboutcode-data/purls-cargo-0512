@@ -1,1 +1,2 @@
 - pkg:cargo/ifpdf-freetype@0.3.0
+- pkg:cargo/ifpdf-freetype@0.4.0
