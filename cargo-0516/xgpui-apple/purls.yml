@@ -1,4 +1,5 @@
 - pkg:cargo/xgpui-apple@1.0.0
+- pkg:cargo/xgpui-apple@10.0.0
 - pkg:cargo/xgpui-apple@2.0.0
 - pkg:cargo/xgpui-apple@2.0.1
 - pkg:cargo/xgpui-apple@3.0.0
@@ -11,3 +12,5 @@
 - pkg:cargo/xgpui-apple@6.0.0
 - pkg:cargo/xgpui-apple@6.0.1
 - pkg:cargo/xgpui-apple@7.0.0
+- pkg:cargo/xgpui-apple@8.0.0
+- pkg:cargo/xgpui-apple@9.0.0
