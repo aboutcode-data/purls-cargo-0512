@@ -1,5 +1,6 @@
 - pkg:cargo/rust-tool-base@0.10.1
 - pkg:cargo/rust-tool-base@0.10.10
+- pkg:cargo/rust-tool-base@0.10.11
 - pkg:cargo/rust-tool-base@0.10.2
 - pkg:cargo/rust-tool-base@0.10.3
 - pkg:cargo/rust-tool-base@0.10.4
