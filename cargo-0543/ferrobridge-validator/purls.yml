@@ -53,6 +53,12 @@
 - pkg:cargo/ferrobridge-validator@0.34.0
 - pkg:cargo/ferrobridge-validator@0.35.0
 - pkg:cargo/ferrobridge-validator@0.35.1
+- pkg:cargo/ferrobridge-validator@0.36.0
+- pkg:cargo/ferrobridge-validator@0.36.1
+- pkg:cargo/ferrobridge-validator@0.37.0
+- pkg:cargo/ferrobridge-validator@0.37.1
+- pkg:cargo/ferrobridge-validator@0.38.0
+- pkg:cargo/ferrobridge-validator@0.39.0
 - pkg:cargo/ferrobridge-validator@0.4.0
 - pkg:cargo/ferrobridge-validator@0.5.0
 - pkg:cargo/ferrobridge-validator@0.6.0
