@@ -170,4 +170,6 @@
 - pkg:cargo/biolib@1.4.696
 - pkg:cargo/biolib@1.4.7
 - pkg:cargo/biolib@1.4.708
+- pkg:cargo/biolib@1.4.713
+- pkg:cargo/biolib@1.4.716
 - pkg:cargo/biolib@1.4.8
