@@ -41,3 +41,4 @@
 - pkg:cargo/affinidi-did-authentication@0.5.0
 - pkg:cargo/affinidi-did-authentication@0.6.0
 - pkg:cargo/affinidi-did-authentication@0.6.1
+- pkg:cargo/affinidi-did-authentication@0.7.0
