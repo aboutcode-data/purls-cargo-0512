@@ -79,6 +79,8 @@
 - pkg:cargo/vti-rooms@0.55.0
 - pkg:cargo/vti-rooms@0.56.0
 - pkg:cargo/vti-rooms@0.57.0
+- pkg:cargo/vti-rooms@0.58.0
+- pkg:cargo/vti-rooms@0.59.0
 - pkg:cargo/vti-rooms@0.6.0
 - pkg:cargo/vti-rooms@0.6.1
 - pkg:cargo/vti-rooms@0.7.0
