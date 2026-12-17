@@ -4,6 +4,7 @@
 - pkg:cargo/tmxr-command@0.17.1
 - pkg:cargo/tmxr-command@0.18.0
 - pkg:cargo/tmxr-command@0.18.1
+- pkg:cargo/tmxr-command@0.19.0
 - pkg:cargo/tmxr-command@0.2.4
 - pkg:cargo/tmxr-command@0.3.0
 - pkg:cargo/tmxr-command@0.4.0
