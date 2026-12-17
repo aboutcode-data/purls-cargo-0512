@@ -12,3 +12,4 @@
 - pkg:cargo/opendht@4.4.104
 - pkg:cargo/opendht@4.5.0-rc.1
 - pkg:cargo/opendht@4.5.0-rc.2
+- pkg:cargo/opendht@4.5.0-rc.5
