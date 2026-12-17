@@ -1,3 +1,8 @@
 - pkg:cargo/plughost-remote-sender@0.3.0
 - pkg:cargo/plughost-remote-sender@0.3.1
 - pkg:cargo/plughost-remote-sender@0.3.2
+- pkg:cargo/plughost-remote-sender@0.3.3
+- pkg:cargo/plughost-remote-sender@0.4.0
+- pkg:cargo/plughost-remote-sender@0.4.1
+- pkg:cargo/plughost-remote-sender@0.4.2
+- pkg:cargo/plughost-remote-sender@0.5.0
