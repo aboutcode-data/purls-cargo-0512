@@ -50,6 +50,7 @@
 - pkg:cargo/kimoyo@0.6.5
 - pkg:cargo/kimoyo@0.6.50
 - pkg:cargo/kimoyo@0.6.51
+- pkg:cargo/kimoyo@0.6.52
 - pkg:cargo/kimoyo@0.6.6
 - pkg:cargo/kimoyo@0.6.7
 - pkg:cargo/kimoyo@0.6.8
