@@ -24,7 +24,11 @@
 - pkg:cargo/featrs@0.6.16
 - pkg:cargo/featrs@0.6.17
 - pkg:cargo/featrs@0.6.18
+- pkg:cargo/featrs@0.6.19
 - pkg:cargo/featrs@0.6.2
+- pkg:cargo/featrs@0.6.20
+- pkg:cargo/featrs@0.6.21
+- pkg:cargo/featrs@0.6.22
 - pkg:cargo/featrs@0.6.3
 - pkg:cargo/featrs@0.6.4
 - pkg:cargo/featrs@0.6.5
@@ -32,3 +36,6 @@
 - pkg:cargo/featrs@0.6.7
 - pkg:cargo/featrs@0.6.8
 - pkg:cargo/featrs@0.6.9
+- pkg:cargo/featrs@0.7.0
+- pkg:cargo/featrs@0.7.1
+- pkg:cargo/featrs@0.7.2
