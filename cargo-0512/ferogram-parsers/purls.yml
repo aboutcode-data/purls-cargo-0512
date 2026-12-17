@@ -23,3 +23,4 @@
 - pkg:cargo/ferogram-parsers@0.6.7-b1
 - pkg:cargo/ferogram-parsers@0.6.7-b2
 - pkg:cargo/ferogram-parsers@0.6.8
+- pkg:cargo/ferogram-parsers@0.6.9
