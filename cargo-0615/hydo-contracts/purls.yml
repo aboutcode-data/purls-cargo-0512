@@ -1,5 +1,6 @@
 - pkg:cargo/hydo-contracts@0.10.0
 - pkg:cargo/hydo-contracts@0.11.0
+- pkg:cargo/hydo-contracts@0.12.0
 - pkg:cargo/hydo-contracts@0.3.4
 - pkg:cargo/hydo-contracts@0.4.0
 - pkg:cargo/hydo-contracts@0.4.1
