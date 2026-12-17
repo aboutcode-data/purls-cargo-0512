@@ -41,7 +41,15 @@
 - pkg:cargo/kimoyo@0.6.41
 - pkg:cargo/kimoyo@0.6.42
 - pkg:cargo/kimoyo@0.6.43
+- pkg:cargo/kimoyo@0.6.44
+- pkg:cargo/kimoyo@0.6.45
+- pkg:cargo/kimoyo@0.6.46
+- pkg:cargo/kimoyo@0.6.47
+- pkg:cargo/kimoyo@0.6.48
+- pkg:cargo/kimoyo@0.6.49
 - pkg:cargo/kimoyo@0.6.5
+- pkg:cargo/kimoyo@0.6.50
+- pkg:cargo/kimoyo@0.6.51
 - pkg:cargo/kimoyo@0.6.6
 - pkg:cargo/kimoyo@0.6.7
 - pkg:cargo/kimoyo@0.6.8
