@@ -55,3 +55,4 @@
 - pkg:cargo/txtx-addon-network-svm@0.3.7
 - pkg:cargo/txtx-addon-network-svm@0.3.8
 - pkg:cargo/txtx-addon-network-svm@0.3.9
+- pkg:cargo/txtx-addon-network-svm@0.4.0
