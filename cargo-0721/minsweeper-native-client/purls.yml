@@ -16,3 +16,5 @@
 - pkg:cargo/minsweeper-native-client@1.3.2
 - pkg:cargo/minsweeper-native-client@1.3.3
 - pkg:cargo/minsweeper-native-client@1.3.4
+- pkg:cargo/minsweeper-native-client@1.5.2
+- pkg:cargo/minsweeper-native-client@1.5.3
