@@ -100,3 +100,4 @@
 - pkg:cargo/bin-encode-decode@11.6.0
 - pkg:cargo/bin-encode-decode@11.7.0
 - pkg:cargo/bin-encode-decode@11.8.0
+- pkg:cargo/bin-encode-decode@12.0.0
