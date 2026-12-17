@@ -27,3 +27,4 @@
 - pkg:cargo/rill-runtime-protocol@1.5.3
 - pkg:cargo/rill-runtime-protocol@1.5.5
 - pkg:cargo/rill-runtime-protocol@1.5.6
+- pkg:cargo/rill-runtime-protocol@1.9.0
