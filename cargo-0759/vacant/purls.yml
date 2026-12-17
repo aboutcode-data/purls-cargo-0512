@@ -23,6 +23,7 @@
 - pkg:cargo/vacant@0.4.23
 - pkg:cargo/vacant@0.4.24
 - pkg:cargo/vacant@0.4.25
+- pkg:cargo/vacant@0.4.27
 - pkg:cargo/vacant@0.4.3
 - pkg:cargo/vacant@0.4.4
 - pkg:cargo/vacant@0.4.5
