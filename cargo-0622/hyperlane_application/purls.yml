@@ -150,3 +150,5 @@
 - pkg:cargo/hyperlane_application@24.2.0
 - pkg:cargo/hyperlane_application@24.3.0
 - pkg:cargo/hyperlane_application@24.4.0
+- pkg:cargo/hyperlane_application@25.0.0
+- pkg:cargo/hyperlane_application@25.0.1
