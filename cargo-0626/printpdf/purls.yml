@@ -29,6 +29,8 @@
 - pkg:cargo/printpdf@0.13.0
 - pkg:cargo/printpdf@0.13.1
 - pkg:cargo/printpdf@0.13.2
+- pkg:cargo/printpdf@0.13.3
+- pkg:cargo/printpdf@0.13.4
 - pkg:cargo/printpdf@0.2.0
 - pkg:cargo/printpdf@0.2.1
 - pkg:cargo/printpdf@0.2.10
