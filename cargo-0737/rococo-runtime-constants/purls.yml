@@ -31,6 +31,7 @@
 - pkg:cargo/rococo-runtime-constants@34.0.0
 - pkg:cargo/rococo-runtime-constants@35.0.0
 - pkg:cargo/rococo-runtime-constants@36.0.0
+- pkg:cargo/rococo-runtime-constants@37.0.0
 - pkg:cargo/rococo-runtime-constants@4.0.0
 - pkg:cargo/rococo-runtime-constants@5.0.0
 - pkg:cargo/rococo-runtime-constants@6.0.0
