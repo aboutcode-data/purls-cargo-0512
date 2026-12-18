@@ -51,3 +51,4 @@
 - pkg:cargo/mq-bridge-app@1.7.1
 - pkg:cargo/mq-bridge-app@1.8.0
 - pkg:cargo/mq-bridge-app@2.0.0
+- pkg:cargo/mq-bridge-app@2.1.0
