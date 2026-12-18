@@ -3,3 +3,4 @@
 - pkg:cargo/lsp-bridge@0.2.1
 - pkg:cargo/lsp-bridge@0.4.0
 - pkg:cargo/lsp-bridge@0.4.4
+- pkg:cargo/lsp-bridge@0.4.6
