@@ -8,6 +8,7 @@
 - pkg:cargo/protosol@16.0.0
 - pkg:cargo/protosol@17.0.0
 - pkg:cargo/protosol@18.0.0
+- pkg:cargo/protosol@19.0.0
 - pkg:cargo/protosol@2.0.0
 - pkg:cargo/protosol@5.2.0
 - pkg:cargo/protosol@5.3.0
