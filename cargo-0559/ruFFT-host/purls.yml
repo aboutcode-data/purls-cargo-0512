@@ -125,3 +125,4 @@
 - pkg:cargo/ruFFT-host@0.3.0
 - pkg:cargo/ruFFT-host@0.3.1
 - pkg:cargo/ruFFT-host@0.3.2
+- pkg:cargo/ruFFT-host@0.3.3

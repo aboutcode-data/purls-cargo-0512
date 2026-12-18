@@ -23,3 +23,4 @@
 - pkg:cargo/ruff@0.17.5
 - pkg:cargo/ruff@0.17.6
 - pkg:cargo/ruff@0.17.7
+- pkg:cargo/ruff@0.17.8
