@@ -5,6 +5,7 @@
 - pkg:cargo/rust-webx-ai-gateway@2.11.0
 - pkg:cargo/rust-webx-ai-gateway@2.11.1
 - pkg:cargo/rust-webx-ai-gateway@2.11.2
+- pkg:cargo/rust-webx-ai-gateway@2.12.0
 - pkg:cargo/rust-webx-ai-gateway@2.5.0
 - pkg:cargo/rust-webx-ai-gateway@2.6.0
 - pkg:cargo/rust-webx-ai-gateway@2.7.0
