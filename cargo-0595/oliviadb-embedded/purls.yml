@@ -1,1 +1,2 @@
 - pkg:cargo/oliviadb-embedded@0.5.2
+- pkg:cargo/oliviadb-embedded@0.5.5
