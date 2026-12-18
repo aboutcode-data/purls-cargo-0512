@@ -1,3 +1,5 @@
 - pkg:cargo/openemr@0.0.1
 - pkg:cargo/openemr@0.1.0
 - pkg:cargo/openemr@0.1.1
+- pkg:cargo/openemr@0.1.2
+- pkg:cargo/openemr@0.1.3
