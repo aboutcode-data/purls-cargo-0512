@@ -13,3 +13,5 @@
 - pkg:cargo/tarantool-proc@4.0.1
 - pkg:cargo/tarantool-proc@4.0.2
 - pkg:cargo/tarantool-proc@4.1.0
+- pkg:cargo/tarantool-proc@4.1.1
+- pkg:cargo/tarantool-proc@4.2.0
