@@ -1,3 +1,6 @@
 - pkg:cargo/taskfast-chains@0.1.0
 - pkg:cargo/taskfast-chains@1.0.0
 - pkg:cargo/taskfast-chains@2.0.0
+- pkg:cargo/taskfast-chains@2.1.0
+- pkg:cargo/taskfast-chains@3.0.0
+- pkg:cargo/taskfast-chains@3.0.1
