@@ -1,3 +1,4 @@
+- pkg:cargo/pleasehold@0.10.0
 - pkg:cargo/pleasehold@0.8.36
 - pkg:cargo/pleasehold@0.8.37
 - pkg:cargo/pleasehold@0.8.40
