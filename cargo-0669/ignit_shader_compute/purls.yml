@@ -1,2 +1,3 @@
 - pkg:cargo/ignit_shader_compute@1.6.3
 - pkg:cargo/ignit_shader_compute@1.7.0
+- pkg:cargo/ignit_shader_compute@1.8.0
