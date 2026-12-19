@@ -13,3 +13,4 @@
 - pkg:cargo/etag@2.0.6
 - pkg:cargo/etag@3.0.0
 - pkg:cargo/etag@4.0.0
+- pkg:cargo/etag@4.1.0
