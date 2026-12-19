@@ -55,3 +55,4 @@
 - pkg:cargo/cc6502@1.0.7
 - pkg:cargo/cc6502@1.0.8
 - pkg:cargo/cc6502@1.0.9
+- pkg:cargo/cc6502@1.1.0
