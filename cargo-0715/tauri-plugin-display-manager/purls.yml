@@ -1,1 +1,2 @@
 - pkg:cargo/tauri-plugin-display-manager@2.0.0
+- pkg:cargo/tauri-plugin-display-manager@2.0.1
