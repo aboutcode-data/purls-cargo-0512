@@ -155,3 +155,4 @@
 - pkg:cargo/hugo-build@0.172.1
 - pkg:cargo/hugo-build@0.172.2
 - pkg:cargo/hugo-build@0.172.3
+- pkg:cargo/hugo-build@0.172.4
