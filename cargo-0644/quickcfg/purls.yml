@@ -18,3 +18,9 @@
 - pkg:cargo/quickcfg@0.6.3
 - pkg:cargo/quickcfg@0.7.0
 - pkg:cargo/quickcfg@0.7.4
+- pkg:cargo/quickcfg@0.7.5
+- pkg:cargo/quickcfg@0.7.6
+- pkg:cargo/quickcfg@0.8.0
+- pkg:cargo/quickcfg@0.8.1
+- pkg:cargo/quickcfg@0.8.2
+- pkg:cargo/quickcfg@0.9.0
