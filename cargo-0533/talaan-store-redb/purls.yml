@@ -3,3 +3,5 @@
 - pkg:cargo/talaan-store-redb@0.4.1
 - pkg:cargo/talaan-store-redb@0.4.2
 - pkg:cargo/talaan-store-redb@0.4.3
+- pkg:cargo/talaan-store-redb@0.4.4
+- pkg:cargo/talaan-store-redb@0.4.5
