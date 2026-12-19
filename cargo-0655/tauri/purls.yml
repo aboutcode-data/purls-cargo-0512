@@ -200,6 +200,7 @@
 - pkg:cargo/tauri@2.12.6
 - pkg:cargo/tauri@2.12.7
 - pkg:cargo/tauri@2.13.0
+- pkg:cargo/tauri@2.13.1
 - pkg:cargo/tauri@2.2.0
 - pkg:cargo/tauri@2.2.1
 - pkg:cargo/tauri@2.2.2
@@ -235,3 +236,4 @@
 - pkg:cargo/tauri@3.0.0-alpha.4
 - pkg:cargo/tauri@3.0.0-alpha.5
 - pkg:cargo/tauri@3.0.0-alpha.6
+- pkg:cargo/tauri@3.0.0-alpha.7
