@@ -37,6 +37,9 @@
 - pkg:cargo/taskcluster-upload@117.2.0
 - pkg:cargo/taskcluster-upload@118.0.0
 - pkg:cargo/taskcluster-upload@118.0.1
+- pkg:cargo/taskcluster-upload@118.1.0
+- pkg:cargo/taskcluster-upload@119.0.0
+- pkg:cargo/taskcluster-upload@120.0.0
 - pkg:cargo/taskcluster-upload@43.0.0
 - pkg:cargo/taskcluster-upload@43.1.0
 - pkg:cargo/taskcluster-upload@43.2.0
