@@ -634,3 +634,7 @@
 - pkg:cargo/wmill@1.913.0
 - pkg:cargo/wmill@1.913.1
 - pkg:cargo/wmill@1.914.0
+- pkg:cargo/wmill@1.915.0
+- pkg:cargo/wmill@1.915.1
+- pkg:cargo/wmill@1.916.0
+- pkg:cargo/wmill@1.917.0
