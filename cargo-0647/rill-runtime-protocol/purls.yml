@@ -16,6 +16,7 @@
 - pkg:cargo/rill-runtime-protocol@1.0.0-rc.5
 - pkg:cargo/rill-runtime-protocol@1.0.0-rc.6
 - pkg:cargo/rill-runtime-protocol@1.1.0
+- pkg:cargo/rill-runtime-protocol@1.10.0
 - pkg:cargo/rill-runtime-protocol@1.2.0
 - pkg:cargo/rill-runtime-protocol@1.2.0-rc.1
 - pkg:cargo/rill-runtime-protocol@1.2.0-rc.2
