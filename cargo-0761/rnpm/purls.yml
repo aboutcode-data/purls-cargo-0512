@@ -1,3 +1,4 @@
+- pkg:cargo/rnpm@0.10.0
 - pkg:cargo/rnpm@0.8.32
 - pkg:cargo/rnpm@0.8.33
 - pkg:cargo/rnpm@0.8.34
