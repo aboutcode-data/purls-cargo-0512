@@ -5,3 +5,6 @@
 - pkg:cargo/takumi-pdf@0.21.1
 - pkg:cargo/takumi-pdf@0.21.2
 - pkg:cargo/takumi-pdf@0.21.3
+- pkg:cargo/takumi-pdf@0.22.0
+- pkg:cargo/takumi-pdf@0.22.1
+- pkg:cargo/takumi-pdf@0.22.2
