@@ -44,3 +44,4 @@
 - pkg:cargo/jsonschema-value@0.65.0
 - pkg:cargo/jsonschema-value@0.66.0
 - pkg:cargo/jsonschema-value@0.66.1
+- pkg:cargo/jsonschema-value@0.67.0
