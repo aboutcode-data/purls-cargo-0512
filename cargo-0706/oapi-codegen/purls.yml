@@ -17,3 +17,4 @@
 - pkg:cargo/oapi-codegen@1.5.7
 - pkg:cargo/oapi-codegen@1.5.8
 - pkg:cargo/oapi-codegen@1.5.9
+- pkg:cargo/oapi-codegen@1.6.0
