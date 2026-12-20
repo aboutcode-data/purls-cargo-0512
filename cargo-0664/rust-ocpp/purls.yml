@@ -33,3 +33,4 @@
 - pkg:cargo/rust-ocpp@3.0.1
 - pkg:cargo/rust-ocpp@3.0.3
 - pkg:cargo/rust-ocpp@3.0.4
+- pkg:cargo/rust-ocpp@4.0.1
