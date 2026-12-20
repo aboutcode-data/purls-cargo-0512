@@ -5,6 +5,7 @@
 - pkg:cargo/atlassian-cli-auth@0.13.0
 - pkg:cargo/atlassian-cli-auth@0.14.0
 - pkg:cargo/atlassian-cli-auth@0.14.1
+- pkg:cargo/atlassian-cli-auth@0.15.0
 - pkg:cargo/atlassian-cli-auth@0.2.6
 - pkg:cargo/atlassian-cli-auth@0.2.7
 - pkg:cargo/atlassian-cli-auth@0.2.8
