@@ -46,3 +46,4 @@
 - pkg:cargo/russell_ode@5.8.1
 - pkg:cargo/russell_ode@6.0.0
 - pkg:cargo/russell_ode@6.1.0
+- pkg:cargo/russell_ode@6.1.1
