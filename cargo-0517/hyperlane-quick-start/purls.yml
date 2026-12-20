@@ -314,6 +314,7 @@
 - pkg:cargo/hyperlane-quick-start@24.4.0
 - pkg:cargo/hyperlane-quick-start@25.0.0
 - pkg:cargo/hyperlane-quick-start@25.0.1
+- pkg:cargo/hyperlane-quick-start@25.0.2
 - pkg:cargo/hyperlane-quick-start@9.2.0
 - pkg:cargo/hyperlane-quick-start@9.2.1
 - pkg:cargo/hyperlane-quick-start@9.2.10
