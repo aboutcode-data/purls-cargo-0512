@@ -3,6 +3,7 @@
 - pkg:cargo/codewhale-command-contract@0.10.2
 - pkg:cargo/codewhale-command-contract@0.10.3
 - pkg:cargo/codewhale-command-contract@0.10.4
+- pkg:cargo/codewhale-command-contract@0.10.5
 - pkg:cargo/codewhale-command-contract@0.9.10
 - pkg:cargo/codewhale-command-contract@0.9.11
 - pkg:cargo/codewhale-command-contract@0.9.12
