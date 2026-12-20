@@ -56,3 +56,4 @@
 - pkg:cargo/google-cloud-pubsub@1.6.0
 - pkg:cargo/google-cloud-pubsub@1.7.0
 - pkg:cargo/google-cloud-pubsub@1.8.0
+- pkg:cargo/google-cloud-pubsub@1.9.0
