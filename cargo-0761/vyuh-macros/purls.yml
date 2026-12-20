@@ -27,6 +27,8 @@
 - pkg:cargo/vyuh-macros@0.2.42
 - pkg:cargo/vyuh-macros@0.2.43
 - pkg:cargo/vyuh-macros@0.2.44
+- pkg:cargo/vyuh-macros@0.2.47
+- pkg:cargo/vyuh-macros@0.2.48
 - pkg:cargo/vyuh-macros@0.2.5
 - pkg:cargo/vyuh-macros@0.2.6
 - pkg:cargo/vyuh-macros@0.2.7
