@@ -12,3 +12,4 @@
 - pkg:cargo/flashmind-llm@0.3.7
 - pkg:cargo/flashmind-llm@0.3.8
 - pkg:cargo/flashmind-llm@0.3.9
+- pkg:cargo/flashmind-llm@0.5.0
