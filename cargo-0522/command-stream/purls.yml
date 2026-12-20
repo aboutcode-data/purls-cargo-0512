@@ -54,3 +54,8 @@
 - pkg:cargo/command-stream@1.7.0
 - pkg:cargo/command-stream@1.8.0
 - pkg:cargo/command-stream@1.9.0
+- pkg:cargo/command-stream@2.0.0
+- pkg:cargo/command-stream@2.1.0
+- pkg:cargo/command-stream@2.2.0
+- pkg:cargo/command-stream@2.3.0
+- pkg:cargo/command-stream@3.0.0
