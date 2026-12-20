@@ -64,6 +64,7 @@
 - pkg:cargo/rdf-reasoning@2.23.16
 - pkg:cargo/rdf-reasoning@2.23.17
 - pkg:cargo/rdf-reasoning@2.23.18
+- pkg:cargo/rdf-reasoning@2.23.19
 - pkg:cargo/rdf-reasoning@2.23.2
 - pkg:cargo/rdf-reasoning@2.23.3
 - pkg:cargo/rdf-reasoning@2.23.4
