@@ -10,3 +10,4 @@
 - pkg:cargo/fswtch-rs-apm-sys@0.14.0
 - pkg:cargo/fswtch-rs-apm-sys@0.15.0
 - pkg:cargo/fswtch-rs-apm-sys@0.16.0
+- pkg:cargo/fswtch-rs-apm-sys@0.17.0
