@@ -27,3 +27,10 @@
 - pkg:cargo/code-engine@2.5.1
 - pkg:cargo/code-engine@2.5.2
 - pkg:cargo/code-engine@2.5.3
+- pkg:cargo/code-engine@2.6.0
+- pkg:cargo/code-engine@2.6.1
+- pkg:cargo/code-engine@2.6.2
+- pkg:cargo/code-engine@2.6.3
+- pkg:cargo/code-engine@2.6.4
+- pkg:cargo/code-engine@2.7.0
+- pkg:cargo/code-engine@2.7.1
