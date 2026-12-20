@@ -29,3 +29,4 @@
 - pkg:cargo/cosmian_pkcs11_module@5.28.0
 - pkg:cargo/cosmian_pkcs11_module@5.29.0
 - pkg:cargo/cosmian_pkcs11_module@5.30.0
+- pkg:cargo/cosmian_pkcs11_module@5.31.0
