@@ -1,1 +1,2 @@
 - pkg:cargo/cogzilla-zarr@0.15.0
+- pkg:cargo/cogzilla-zarr@0.17.0
