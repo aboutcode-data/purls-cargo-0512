@@ -45,3 +45,5 @@
 - pkg:cargo/aprender-zram@0.78.0
 - pkg:cargo/aprender-zram@0.79.1
 - pkg:cargo/aprender-zram@0.80.0
+- pkg:cargo/aprender-zram@0.81.0
+- pkg:cargo/aprender-zram@0.82.0
