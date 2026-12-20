@@ -6,3 +6,5 @@
 - pkg:cargo/ngsi-ld@2.0.0
 - pkg:cargo/ngsi-ld@2.0.1
 - pkg:cargo/ngsi-ld@2.1.0
+- pkg:cargo/ngsi-ld@3.0.0
+- pkg:cargo/ngsi-ld@3.0.1
