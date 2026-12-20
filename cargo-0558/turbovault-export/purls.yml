@@ -36,3 +36,4 @@
 - pkg:cargo/turbovault-export@4.2.0
 - pkg:cargo/turbovault-export@4.2.1
 - pkg:cargo/turbovault-export@5.0.0
+- pkg:cargo/turbovault-export@6.0.0-rc.1

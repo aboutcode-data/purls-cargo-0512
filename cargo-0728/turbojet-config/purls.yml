@@ -8,6 +8,7 @@
 - pkg:cargo/turbojet-config@0.12.2
 - pkg:cargo/turbojet-config@0.12.3
 - pkg:cargo/turbojet-config@0.12.4
+- pkg:cargo/turbojet-config@0.13.0
 - pkg:cargo/turbojet-config@0.2.0
 - pkg:cargo/turbojet-config@0.3.0
 - pkg:cargo/turbojet-config@0.3.1
