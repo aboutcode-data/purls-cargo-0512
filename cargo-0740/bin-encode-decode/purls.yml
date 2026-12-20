@@ -104,3 +104,5 @@
 - pkg:cargo/bin-encode-decode@12.1.0
 - pkg:cargo/bin-encode-decode@12.2.0
 - pkg:cargo/bin-encode-decode@12.3.0
+- pkg:cargo/bin-encode-decode@13.0.0
+- pkg:cargo/bin-encode-decode@14.0.0
