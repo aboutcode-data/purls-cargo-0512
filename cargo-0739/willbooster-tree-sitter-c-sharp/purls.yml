@@ -99,6 +99,7 @@
 - pkg:cargo/willbooster-tree-sitter-c-sharp@41.0.0
 - pkg:cargo/willbooster-tree-sitter-c-sharp@42.0.0
 - pkg:cargo/willbooster-tree-sitter-c-sharp@43.0.0
+- pkg:cargo/willbooster-tree-sitter-c-sharp@43.1.0
 - pkg:cargo/willbooster-tree-sitter-c-sharp@5.0.0
 - pkg:cargo/willbooster-tree-sitter-c-sharp@5.0.1
 - pkg:cargo/willbooster-tree-sitter-c-sharp@5.0.2
