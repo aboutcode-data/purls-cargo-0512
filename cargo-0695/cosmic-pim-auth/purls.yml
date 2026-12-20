@@ -14,3 +14,4 @@
 - pkg:cargo/cosmic-pim-auth@5.0.0
 - pkg:cargo/cosmic-pim-auth@6.0.0
 - pkg:cargo/cosmic-pim-auth@7.0.0
+- pkg:cargo/cosmic-pim-auth@8.0.0
