@@ -165,3 +165,4 @@
 - pkg:cargo/durable-workflow@6.5.1
 - pkg:cargo/durable-workflow@6.5.2
 - pkg:cargo/durable-workflow@6.5.3
+- pkg:cargo/durable-workflow@6.6.0
