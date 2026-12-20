@@ -33,6 +33,7 @@
 - pkg:cargo/tambo@0.19.1
 - pkg:cargo/tambo@0.19.10
 - pkg:cargo/tambo@0.19.11
+- pkg:cargo/tambo@0.19.12
 - pkg:cargo/tambo@0.19.2
 - pkg:cargo/tambo@0.19.3
 - pkg:cargo/tambo@0.19.4
