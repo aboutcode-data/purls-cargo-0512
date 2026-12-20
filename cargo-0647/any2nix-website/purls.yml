@@ -4,3 +4,4 @@
 - pkg:cargo/any2nix-website@0.1.6
 - pkg:cargo/any2nix-website@0.1.7
 - pkg:cargo/any2nix-website@0.1.8
+- pkg:cargo/any2nix-website@0.1.9
