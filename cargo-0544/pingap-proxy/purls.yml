@@ -3,3 +3,4 @@
 - pkg:cargo/pingap-proxy@0.15.0
 - pkg:cargo/pingap-proxy@0.16.0
 - pkg:cargo/pingap-proxy@0.16.1
+- pkg:cargo/pingap-proxy@0.18.0
