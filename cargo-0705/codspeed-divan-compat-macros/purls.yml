@@ -33,3 +33,4 @@
 - pkg:cargo/codspeed-divan-compat-macros@5.0.3
 - pkg:cargo/codspeed-divan-compat-macros@6.0.0
 - pkg:cargo/codspeed-divan-compat-macros@6.1.0
+- pkg:cargo/codspeed-divan-compat-macros@6.2.0
