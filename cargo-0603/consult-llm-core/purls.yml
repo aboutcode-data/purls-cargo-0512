@@ -35,6 +35,8 @@
 - pkg:cargo/consult-llm-core@3.0.40
 - pkg:cargo/consult-llm-core@3.0.41
 - pkg:cargo/consult-llm-core@3.0.42
+- pkg:cargo/consult-llm-core@3.0.43
+- pkg:cargo/consult-llm-core@3.0.44
 - pkg:cargo/consult-llm-core@3.0.5
 - pkg:cargo/consult-llm-core@3.0.6
 - pkg:cargo/consult-llm-core@3.0.7
