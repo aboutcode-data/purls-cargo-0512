@@ -8,3 +8,4 @@
 - pkg:cargo/cortexkit-agent-identity@0.1.7
 - pkg:cargo/cortexkit-agent-identity@0.1.8
 - pkg:cargo/cortexkit-agent-identity@0.1.9
+- pkg:cargo/cortexkit-agent-identity@0.2.0
