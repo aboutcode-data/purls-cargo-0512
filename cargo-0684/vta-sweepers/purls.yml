@@ -83,6 +83,7 @@
 - pkg:cargo/vta-sweepers@0.63.0
 - pkg:cargo/vta-sweepers@0.64.0
 - pkg:cargo/vta-sweepers@0.65.0
+- pkg:cargo/vta-sweepers@0.66.0
 - pkg:cargo/vta-sweepers@0.7.0
 - pkg:cargo/vta-sweepers@0.8.0
 - pkg:cargo/vta-sweepers@0.9.0
