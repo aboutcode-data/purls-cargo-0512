@@ -2,3 +2,4 @@
 - pkg:cargo/iris-plugin-sdk@0.0.2
 - pkg:cargo/iris-plugin-sdk@0.0.3
 - pkg:cargo/iris-plugin-sdk@0.1.0
+- pkg:cargo/iris-plugin-sdk@0.1.1
