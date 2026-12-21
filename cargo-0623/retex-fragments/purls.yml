@@ -1,7 +1,16 @@
 - pkg:cargo/retex-fragments@2.10.0
 - pkg:cargo/retex-fragments@2.10.1
+- pkg:cargo/retex-fragments@2.10.10
+- pkg:cargo/retex-fragments@2.10.11
 - pkg:cargo/retex-fragments@2.10.2
 - pkg:cargo/retex-fragments@2.10.3
+- pkg:cargo/retex-fragments@2.10.4
+- pkg:cargo/retex-fragments@2.10.5
+- pkg:cargo/retex-fragments@2.10.6
+- pkg:cargo/retex-fragments@2.10.7
+- pkg:cargo/retex-fragments@2.10.8
+- pkg:cargo/retex-fragments@2.10.9
+- pkg:cargo/retex-fragments@2.11.0
 - pkg:cargo/retex-fragments@2.4.0
 - pkg:cargo/retex-fragments@2.4.1
 - pkg:cargo/retex-fragments@2.5.0
