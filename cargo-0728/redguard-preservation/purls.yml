@@ -45,6 +45,7 @@
 - pkg:cargo/redguard-preservation@0.20.7
 - pkg:cargo/redguard-preservation@0.20.8
 - pkg:cargo/redguard-preservation@0.20.9
+- pkg:cargo/redguard-preservation@0.21.0
 - pkg:cargo/redguard-preservation@0.6.0
 - pkg:cargo/redguard-preservation@0.6.1
 - pkg:cargo/redguard-preservation@0.6.2
