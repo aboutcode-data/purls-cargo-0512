@@ -1,1 +1,3 @@
 - pkg:cargo/regen-vendor-tera@1.20.1-regen.2
+- pkg:cargo/regen-vendor-tera@1.20.1-regen.3
+- pkg:cargo/regen-vendor-tera@1.20.1-regen.4
