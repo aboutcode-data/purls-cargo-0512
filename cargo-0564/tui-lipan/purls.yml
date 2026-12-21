@@ -147,6 +147,7 @@
 - pkg:cargo/tui-lipan@0.56.0
 - pkg:cargo/tui-lipan@0.56.1
 - pkg:cargo/tui-lipan@0.56.2
+- pkg:cargo/tui-lipan@0.57.0
 - pkg:cargo/tui-lipan@0.6.0
 - pkg:cargo/tui-lipan@0.6.1
 - pkg:cargo/tui-lipan@0.7.0
