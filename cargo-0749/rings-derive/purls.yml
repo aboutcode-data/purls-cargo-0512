@@ -9,6 +9,7 @@
 - pkg:cargo/rings-derive@0.5.1
 - pkg:cargo/rings-derive@0.6.0
 - pkg:cargo/rings-derive@0.7.0
+- pkg:cargo/rings-derive@1.0.0
 - pkg:cargo/rings-derive@1.0.0-pre.5
 - pkg:cargo/rings-derive@1.0.0-pre.6
 - pkg:cargo/rings-derive@1.0.0-pre.8
