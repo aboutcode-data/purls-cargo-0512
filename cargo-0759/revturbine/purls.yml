@@ -48,6 +48,9 @@
 - pkg:cargo/revturbine@0.17.0
 - pkg:cargo/revturbine@0.18.0
 - pkg:cargo/revturbine@0.19.0
+- pkg:cargo/revturbine@0.19.1
+- pkg:cargo/revturbine@0.19.2
+- pkg:cargo/revturbine@0.19.3
 - pkg:cargo/revturbine@0.2.86
 - pkg:cargo/revturbine@0.2.87
 - pkg:cargo/revturbine@0.2.88
