@@ -27,6 +27,8 @@
 - pkg:cargo/willbooster-tree-sitter-go@2.1.3
 - pkg:cargo/willbooster-tree-sitter-go@2.1.4
 - pkg:cargo/willbooster-tree-sitter-go@20.0.0
+- pkg:cargo/willbooster-tree-sitter-go@20.0.1
+- pkg:cargo/willbooster-tree-sitter-go@20.0.2
 - pkg:cargo/willbooster-tree-sitter-go@3.0.0
 - pkg:cargo/willbooster-tree-sitter-go@3.0.1
 - pkg:cargo/willbooster-tree-sitter-go@3.0.2
