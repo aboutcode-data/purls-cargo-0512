@@ -32,3 +32,4 @@
 - pkg:cargo/repl-core@2.0.0
 - pkg:cargo/repl-core@2.0.1
 - pkg:cargo/repl-core@3.0.0
+- pkg:cargo/repl-core@3.0.1
