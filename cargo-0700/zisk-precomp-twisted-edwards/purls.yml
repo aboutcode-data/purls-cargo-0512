@@ -1,1 +1,2 @@
 - pkg:cargo/zisk-precomp-twisted-edwards@1.4.0-alpha
+- pkg:cargo/zisk-precomp-twisted-edwards@1.5.0-alpha
