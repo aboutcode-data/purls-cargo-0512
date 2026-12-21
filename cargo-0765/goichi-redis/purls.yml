@@ -1,1 +1,2 @@
 - pkg:cargo/goichi-redis@0.0.1
+- pkg:cargo/goichi-redis@0.0.2
