@@ -5,3 +5,4 @@
 - pkg:cargo/gofd-sys@0.2.8
 - pkg:cargo/gofd-sys@0.2.9
 - pkg:cargo/gofd-sys@0.3.0
+- pkg:cargo/gofd-sys@0.3.1
