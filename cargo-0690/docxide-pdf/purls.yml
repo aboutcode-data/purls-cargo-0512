@@ -37,6 +37,7 @@
 - pkg:cargo/docxide-pdf@0.23.0
 - pkg:cargo/docxide-pdf@0.23.1
 - pkg:cargo/docxide-pdf@0.23.2
+- pkg:cargo/docxide-pdf@0.23.3
 - pkg:cargo/docxide-pdf@0.6.0
 - pkg:cargo/docxide-pdf@0.7.0
 - pkg:cargo/docxide-pdf@0.7.1
