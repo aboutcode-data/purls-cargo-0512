@@ -156,3 +156,4 @@
 - pkg:cargo/vtcode-agent-plugins@0.192.2
 - pkg:cargo/vtcode-agent-plugins@0.192.3
 - pkg:cargo/vtcode-agent-plugins@0.192.4
+- pkg:cargo/vtcode-agent-plugins@0.193.0
