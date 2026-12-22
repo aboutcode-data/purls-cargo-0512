@@ -78,7 +78,11 @@
 - pkg:cargo/kimoyo@0.7.26
 - pkg:cargo/kimoyo@0.7.27
 - pkg:cargo/kimoyo@0.7.28
+- pkg:cargo/kimoyo@0.7.29
 - pkg:cargo/kimoyo@0.7.3
+- pkg:cargo/kimoyo@0.7.30
+- pkg:cargo/kimoyo@0.7.31
+- pkg:cargo/kimoyo@0.7.32
 - pkg:cargo/kimoyo@0.7.4
 - pkg:cargo/kimoyo@0.7.5
 - pkg:cargo/kimoyo@0.7.6
