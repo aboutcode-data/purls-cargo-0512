@@ -1,3 +1,4 @@
 - pkg:cargo/microsoft-webui-state-derive@3.5.1
 - pkg:cargo/microsoft-webui-state-derive@3.6.0
 - pkg:cargo/microsoft-webui-state-derive@3.6.1
+- pkg:cargo/microsoft-webui-state-derive@3.6.2
