@@ -3,3 +3,4 @@
 - pkg:cargo/caramelo-macros@0.1.1
 - pkg:cargo/caramelo-macros@0.1.1-beta.1
 - pkg:cargo/caramelo-macros@0.1.1-beta.2
+- pkg:cargo/caramelo-macros@0.1.2
