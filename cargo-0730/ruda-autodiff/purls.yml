@@ -80,4 +80,5 @@
 - pkg:cargo/ruda-autodiff@0.21.80
 - pkg:cargo/ruda-autodiff@0.21.81
 - pkg:cargo/ruda-autodiff@0.21.82
+- pkg:cargo/ruda-autodiff@0.21.83
 - pkg:cargo/ruda-autodiff@0.21.9
