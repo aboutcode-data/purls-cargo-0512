@@ -45,6 +45,10 @@
 - pkg:cargo/copilot-sdk@2.0.16-preview.3
 - pkg:cargo/copilot-sdk@2.0.16-preview.4
 - pkg:cargo/copilot-sdk@2.0.16-preview.5
+- pkg:cargo/copilot-sdk@2.0.17-preview.0
+- pkg:cargo/copilot-sdk@2.0.17-preview.1
+- pkg:cargo/copilot-sdk@2.0.17-preview.2
+- pkg:cargo/copilot-sdk@2.0.17-preview.3
 - pkg:cargo/copilot-sdk@2.0.2
 - pkg:cargo/copilot-sdk@2.0.2-preview.0
 - pkg:cargo/copilot-sdk@2.0.2-preview.1
