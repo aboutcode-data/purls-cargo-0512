@@ -98,3 +98,5 @@
 - pkg:cargo/zbus@6.4.0
 - pkg:cargo/zbus@6.5.0
 - pkg:cargo/zbus@6.6.0
+- pkg:cargo/zbus@6.7.0
+- pkg:cargo/zbus@6.8.0
