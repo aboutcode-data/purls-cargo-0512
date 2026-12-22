@@ -4,3 +4,4 @@
 - pkg:cargo/protobuf-descriptor@0.2.2
 - pkg:cargo/protobuf-descriptor@0.2.3
 - pkg:cargo/protobuf-descriptor@0.3.1
+- pkg:cargo/protobuf-descriptor@0.3.2
