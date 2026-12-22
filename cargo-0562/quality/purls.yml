@@ -3,3 +3,7 @@
 - pkg:cargo/quality@4.0.1
 - pkg:cargo/quality@4.1.0
 - pkg:cargo/quality@4.2.0
+- pkg:cargo/quality@4.3.0
+- pkg:cargo/quality@4.4.0
+- pkg:cargo/quality@4.5.0
+- pkg:cargo/quality@4.5.1
