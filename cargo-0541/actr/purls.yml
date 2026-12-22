@@ -4,6 +4,7 @@
 - pkg:cargo/actr@0.12.0
 - pkg:cargo/actr@0.13.0
 - pkg:cargo/actr@0.14.0
+- pkg:cargo/actr@0.15.0
 - pkg:cargo/actr@0.2.1
 - pkg:cargo/actr@0.3.0
 - pkg:cargo/actr@0.3.1
