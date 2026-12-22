@@ -38,6 +38,9 @@
 - pkg:cargo/atuin-history@18.25.0
 - pkg:cargo/atuin-history@18.25.1
 - pkg:cargo/atuin-history@18.26.0
+- pkg:cargo/atuin-history@18.27.0
+- pkg:cargo/atuin-history@18.28.0
+- pkg:cargo/atuin-history@18.29.0
 - pkg:cargo/atuin-history@18.4.0
 - pkg:cargo/atuin-history@18.4.0-beta.3
 - pkg:cargo/atuin-history@18.5.0

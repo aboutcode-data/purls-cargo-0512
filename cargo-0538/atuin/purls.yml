@@ -70,6 +70,9 @@
 - pkg:cargo/atuin@18.25.0
 - pkg:cargo/atuin@18.25.1
 - pkg:cargo/atuin@18.26.0
+- pkg:cargo/atuin@18.27.0
+- pkg:cargo/atuin@18.28.0
+- pkg:cargo/atuin@18.29.0
 - pkg:cargo/atuin@18.3.0
 - pkg:cargo/atuin@18.4.0
 - pkg:cargo/atuin@18.5.0
