@@ -32,6 +32,7 @@
 - pkg:cargo/huozi@0.29.0
 - pkg:cargo/huozi@0.3.0
 - pkg:cargo/huozi@0.30.0
+- pkg:cargo/huozi@0.30.1
 - pkg:cargo/huozi@0.4.0
 - pkg:cargo/huozi@0.4.1
 - pkg:cargo/huozi@0.4.2
