@@ -3,6 +3,9 @@
 - pkg:cargo/foundry-rs@0.1.4
 - pkg:cargo/foundry-rs@0.1.6
 - pkg:cargo/foundry-rs@0.1.7
+- pkg:cargo/foundry-rs@0.10.0
+- pkg:cargo/foundry-rs@0.10.1
+- pkg:cargo/foundry-rs@0.11.0
 - pkg:cargo/foundry-rs@0.3.1
 - pkg:cargo/foundry-rs@0.3.11
 - pkg:cargo/foundry-rs@0.3.3

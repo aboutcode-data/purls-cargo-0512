@@ -107,3 +107,4 @@
 - pkg:cargo/forc-test@0.71.2
 - pkg:cargo/forc-test@0.72.0
 - pkg:cargo/forc-test@0.72.1
+- pkg:cargo/forc-test@0.73.1
