@@ -32,6 +32,7 @@
 - pkg:cargo/printobserver-store-sqlite@0.20.2
 - pkg:cargo/printobserver-store-sqlite@0.21.0
 - pkg:cargo/printobserver-store-sqlite@0.21.1
+- pkg:cargo/printobserver-store-sqlite@0.22.0
 - pkg:cargo/printobserver-store-sqlite@0.3.0
 - pkg:cargo/printobserver-store-sqlite@0.4.0
 - pkg:cargo/printobserver-store-sqlite@0.4.1
