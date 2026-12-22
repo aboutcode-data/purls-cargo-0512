@@ -7,3 +7,4 @@
 - pkg:cargo/downbeat@0.5.0
 - pkg:cargo/downbeat@0.6.0
 - pkg:cargo/downbeat@0.6.1
+- pkg:cargo/downbeat@0.6.2
