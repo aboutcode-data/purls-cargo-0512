@@ -70,3 +70,4 @@
 - pkg:cargo/casbin@2.7.0
 - pkg:cargo/casbin@2.8.0
 - pkg:cargo/casbin@2.9.0
+- pkg:cargo/casbin@3.0.0
