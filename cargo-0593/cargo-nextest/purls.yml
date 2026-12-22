@@ -56,7 +56,17 @@
 - pkg:cargo/cargo-nextest@0.9.140-b.1
 - pkg:cargo/cargo-nextest@0.9.140-b.2
 - pkg:cargo/cargo-nextest@0.9.143
+- pkg:cargo/cargo-nextest@0.9.144
+- pkg:cargo/cargo-nextest@0.9.145
+- pkg:cargo/cargo-nextest@0.9.146
+- pkg:cargo/cargo-nextest@0.9.148
+- pkg:cargo/cargo-nextest@0.9.149
 - pkg:cargo/cargo-nextest@0.9.15
+- pkg:cargo/cargo-nextest@0.9.150
+- pkg:cargo/cargo-nextest@0.9.151
+- pkg:cargo/cargo-nextest@0.9.152
+- pkg:cargo/cargo-nextest@0.9.152-b.1
+- pkg:cargo/cargo-nextest@0.9.154
 - pkg:cargo/cargo-nextest@0.9.16
 - pkg:cargo/cargo-nextest@0.9.17
 - pkg:cargo/cargo-nextest@0.9.18
