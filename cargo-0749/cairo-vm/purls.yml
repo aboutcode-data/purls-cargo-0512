@@ -62,3 +62,6 @@
 - pkg:cargo/cairo-vm@3.2.0
 - pkg:cargo/cairo-vm@3.2.1
 - pkg:cargo/cairo-vm@4.0.0
+- pkg:cargo/cairo-vm@4.0.1
+- pkg:cargo/cairo-vm@4.0.2
+- pkg:cargo/cairo-vm@4.1.0
