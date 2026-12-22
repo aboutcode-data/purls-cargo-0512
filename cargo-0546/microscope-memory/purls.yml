@@ -1,3 +1,4 @@
 - pkg:cargo/microscope-memory@0.6.0
 - pkg:cargo/microscope-memory@0.6.1
 - pkg:cargo/microscope-memory@1.2.0
+- pkg:cargo/microscope-memory@2.1.1
