@@ -8,3 +8,4 @@
 - pkg:cargo/rustfront@0.7.0
 - pkg:cargo/rustfront@1.0.0
 - pkg:cargo/rustfront@1.0.1
+- pkg:cargo/rustfront@5.2.0
