@@ -7,3 +7,4 @@
 - pkg:cargo/quickjs-jit-runtime@0.14.2
 - pkg:cargo/quickjs-jit-runtime@0.15.0
 - pkg:cargo/quickjs-jit-runtime@0.15.1
+- pkg:cargo/quickjs-jit-runtime@0.15.2
