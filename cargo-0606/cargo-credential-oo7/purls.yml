@@ -3,4 +3,9 @@
 - pkg:cargo/cargo-credential-oo7@0.5.0
 - pkg:cargo/cargo-credential-oo7@0.6.0
 - pkg:cargo/cargo-credential-oo7@0.6.0-alpha
+- pkg:cargo/cargo-credential-oo7@0.7.0
 - pkg:cargo/cargo-credential-oo7@0.7.0-alpha
+- pkg:cargo/cargo-credential-oo7@0.7.0-beta
+- pkg:cargo/cargo-credential-oo7@0.7.1
+- pkg:cargo/cargo-credential-oo7@0.7.2
+- pkg:cargo/cargo-credential-oo7@0.7.3
