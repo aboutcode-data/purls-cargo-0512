@@ -40,7 +40,11 @@
 - pkg:cargo/elixcee@1.0.15
 - pkg:cargo/elixcee@1.0.16
 - pkg:cargo/elixcee@1.0.17
+- pkg:cargo/elixcee@1.0.18
+- pkg:cargo/elixcee@1.0.19
 - pkg:cargo/elixcee@1.0.2
+- pkg:cargo/elixcee@1.0.20
+- pkg:cargo/elixcee@1.0.21
 - pkg:cargo/elixcee@1.0.3
 - pkg:cargo/elixcee@1.0.4
 - pkg:cargo/elixcee@1.0.5
@@ -48,3 +52,8 @@
 - pkg:cargo/elixcee@1.0.7
 - pkg:cargo/elixcee@1.0.8
 - pkg:cargo/elixcee@1.0.9
+- pkg:cargo/elixcee@1.1.0
+- pkg:cargo/elixcee@1.1.1
+- pkg:cargo/elixcee@1.2.0
+- pkg:cargo/elixcee@1.2.1
+- pkg:cargo/elixcee@1.2.2
