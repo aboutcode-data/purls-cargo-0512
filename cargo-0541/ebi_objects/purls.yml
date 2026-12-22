@@ -127,6 +127,10 @@
 - pkg:cargo/ebi_objects@0.3.203
 - pkg:cargo/ebi_objects@0.3.204
 - pkg:cargo/ebi_objects@0.3.205
+- pkg:cargo/ebi_objects@0.3.206
+- pkg:cargo/ebi_objects@0.3.207
+- pkg:cargo/ebi_objects@0.3.208
+- pkg:cargo/ebi_objects@0.3.209
 - pkg:cargo/ebi_objects@0.3.21
 - pkg:cargo/ebi_objects@0.3.22
 - pkg:cargo/ebi_objects@0.3.23
