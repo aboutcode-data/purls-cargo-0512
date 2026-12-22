@@ -17,3 +17,4 @@
 - pkg:cargo/apalis-postgres@1.1.0
 - pkg:cargo/apalis-postgres@1.1.1
 - pkg:cargo/apalis-postgres@1.2.0
+- pkg:cargo/apalis-postgres@1.3.0
