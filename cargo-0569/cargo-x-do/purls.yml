@@ -1,2 +1,5 @@
+- pkg:cargo/cargo-x-do@0.1.0
 - pkg:cargo/cargo-x-do@0.1.0-dev.1
 - pkg:cargo/cargo-x-do@0.1.0-dev.3
+- pkg:cargo/cargo-x-do@0.1.0-dev.4
+- pkg:cargo/cargo-x-do@0.1.3
