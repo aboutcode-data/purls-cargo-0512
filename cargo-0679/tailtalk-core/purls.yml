@@ -2,3 +2,4 @@
 - pkg:cargo/tailtalk-core@0.12.1
 - pkg:cargo/tailtalk-core@0.14.0
 - pkg:cargo/tailtalk-core@0.14.1
+- pkg:cargo/tailtalk-core@0.15.0
