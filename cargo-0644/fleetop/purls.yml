@@ -18,3 +18,5 @@
 - pkg:cargo/fleetop@0.6.4
 - pkg:cargo/fleetop@0.6.5
 - pkg:cargo/fleetop@0.6.6
+- pkg:cargo/fleetop@0.6.7
+- pkg:cargo/fleetop@0.7.0
