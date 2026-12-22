@@ -1,2 +1,3 @@
 - pkg:cargo/shmlock@0.2.0
 - pkg:cargo/shmlock@0.3.0
+- pkg:cargo/shmlock@0.3.2
