@@ -1,1 +1,2 @@
 - pkg:cargo/anybuild-cli@0.34.0
+- pkg:cargo/anybuild-cli@0.34.1
