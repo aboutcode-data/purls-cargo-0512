@@ -31,3 +31,5 @@
 - pkg:cargo/camel-matchers@0.70.0
 - pkg:cargo/camel-matchers@0.71.0
 - pkg:cargo/camel-matchers@0.72.0
+- pkg:cargo/camel-matchers@0.73.0
+- pkg:cargo/camel-matchers@0.74.0
