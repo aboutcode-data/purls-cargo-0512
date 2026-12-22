@@ -1,1 +1,2 @@
 - pkg:cargo/kiseri-mssql@0.0.0
+- pkg:cargo/kiseri-mssql@0.7.0

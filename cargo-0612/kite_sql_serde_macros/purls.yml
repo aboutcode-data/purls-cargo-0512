@@ -9,3 +9,4 @@
 - pkg:cargo/kite_sql_serde_macros@0.2.5
 - pkg:cargo/kite_sql_serde_macros@0.2.6
 - pkg:cargo/kite_sql_serde_macros@0.2.7
+- pkg:cargo/kite_sql_serde_macros@0.3.0
