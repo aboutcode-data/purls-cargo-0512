@@ -1,2 +1,16 @@
+- pkg:cargo/casm@0.10.0
+- pkg:cargo/casm@0.11.1
+- pkg:cargo/casm@0.11.2
+- pkg:cargo/casm@0.12.0
+- pkg:cargo/casm@0.13.0
+- pkg:cargo/casm@0.15.0
 - pkg:cargo/casm@0.2.0
 - pkg:cargo/casm@0.3.0
+- pkg:cargo/casm@0.3.7
+- pkg:cargo/casm@0.3.9
+- pkg:cargo/casm@0.4.0
+- pkg:cargo/casm@0.5.0
+- pkg:cargo/casm@0.6.0
+- pkg:cargo/casm@0.7.1
+- pkg:cargo/casm@0.8.0
+- pkg:cargo/casm@0.9.0
