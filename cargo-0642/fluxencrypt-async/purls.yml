@@ -1,5 +1,6 @@
 - pkg:cargo/fluxencrypt-async@0.1.1
 - pkg:cargo/fluxencrypt-async@0.1.3
+- pkg:cargo/fluxencrypt-async@0.10.0
 - pkg:cargo/fluxencrypt-async@0.3.5
 - pkg:cargo/fluxencrypt-async@0.3.6
 - pkg:cargo/fluxencrypt-async@0.3.7
