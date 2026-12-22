@@ -1,3 +1,7 @@
+- pkg:cargo/atip-check@0.10.0
+- pkg:cargo/atip-check@0.10.1
+- pkg:cargo/atip-check@0.10.2
+- pkg:cargo/atip-check@0.10.3
 - pkg:cargo/atip-check@0.3.1
 - pkg:cargo/atip-check@0.3.2
 - pkg:cargo/atip-check@0.3.3
