@@ -23,6 +23,7 @@
 - pkg:cargo/pray-transport@1.28.0
 - pkg:cargo/pray-transport@1.29.0
 - pkg:cargo/pray-transport@1.30.0
+- pkg:cargo/pray-transport@1.31.0
 - pkg:cargo/pray-transport@1.5.1
 - pkg:cargo/pray-transport@1.6.0
 - pkg:cargo/pray-transport@1.7.0
