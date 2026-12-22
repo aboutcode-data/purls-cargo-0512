@@ -24,6 +24,8 @@
 - pkg:cargo/cargo-smart-release@0.21.10
 - pkg:cargo/cargo-smart-release@0.21.11
 - pkg:cargo/cargo-smart-release@0.21.12
+- pkg:cargo/cargo-smart-release@0.21.13
+- pkg:cargo/cargo-smart-release@0.21.14
 - pkg:cargo/cargo-smart-release@0.21.2
 - pkg:cargo/cargo-smart-release@0.21.3
 - pkg:cargo/cargo-smart-release@0.21.4
@@ -32,6 +34,7 @@
 - pkg:cargo/cargo-smart-release@0.21.7
 - pkg:cargo/cargo-smart-release@0.21.8
 - pkg:cargo/cargo-smart-release@0.21.9
+- pkg:cargo/cargo-smart-release@0.22.0
 - pkg:cargo/cargo-smart-release@0.3.0
 - pkg:cargo/cargo-smart-release@0.3.1
 - pkg:cargo/cargo-smart-release@0.4.0
