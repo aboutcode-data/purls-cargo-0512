@@ -15,3 +15,5 @@
 - pkg:cargo/oliviadb-dli@0.5.5
 - pkg:cargo/oliviadb-dli@0.6.0
 - pkg:cargo/oliviadb-dli@0.6.1
+- pkg:cargo/oliviadb-dli@0.6.4
+- pkg:cargo/oliviadb-dli@0.6.5
