@@ -4,3 +4,4 @@
 - pkg:cargo/gunnar-grpc@4.0.0
 - pkg:cargo/gunnar-grpc@5.0.0
 - pkg:cargo/gunnar-grpc@6.0.0
+- pkg:cargo/gunnar-grpc@7.0.0
