@@ -17,3 +17,4 @@
 - pkg:cargo/otel-arrow-dfe-query-engine-languages@0.68.0
 - pkg:cargo/otel-arrow-dfe-query-engine-languages@0.69.0
 - pkg:cargo/otel-arrow-dfe-query-engine-languages@0.70.0
+- pkg:cargo/otel-arrow-dfe-query-engine-languages@0.71.0
