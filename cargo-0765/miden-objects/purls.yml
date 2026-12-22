@@ -45,3 +45,4 @@
 - pkg:cargo/miden-objects@0.9.3
 - pkg:cargo/miden-objects@0.9.4
 - pkg:cargo/miden-objects@1.0.0-rc.1
+- pkg:cargo/miden-objects@1.0.0-rc.2
