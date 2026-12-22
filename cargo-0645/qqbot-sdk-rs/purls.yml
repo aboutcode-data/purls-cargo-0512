@@ -16,3 +16,4 @@
 - pkg:cargo/qqbot-sdk-rs@0.6.2
 - pkg:cargo/qqbot-sdk-rs@0.6.3
 - pkg:cargo/qqbot-sdk-rs@0.6.4
+- pkg:cargo/qqbot-sdk-rs@0.7.0
