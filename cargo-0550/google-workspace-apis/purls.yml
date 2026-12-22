@@ -12,3 +12,4 @@
 - pkg:cargo/google-workspace-apis@1.0.0
 - pkg:cargo/google-workspace-apis@1.1.0
 - pkg:cargo/google-workspace-apis@1.2.0
+- pkg:cargo/google-workspace-apis@2.0.0
