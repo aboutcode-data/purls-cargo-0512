@@ -1,4 +1,5 @@
 - pkg:cargo/gunnar@1.11.0
+- pkg:cargo/gunnar@1.12.0
 - pkg:cargo/gunnar@1.5.0
 - pkg:cargo/gunnar@1.5.1
 - pkg:cargo/gunnar@1.5.2

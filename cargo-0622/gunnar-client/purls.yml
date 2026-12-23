@@ -7,3 +7,4 @@
 - pkg:cargo/gunnar-client@1.7.0
 - pkg:cargo/gunnar-client@1.8.0
 - pkg:cargo/gunnar-client@1.9.0
+- pkg:cargo/gunnar-client@2.0.0
