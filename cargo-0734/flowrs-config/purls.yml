@@ -16,3 +16,4 @@
 - pkg:cargo/flowrs-config@0.14.1
 - pkg:cargo/flowrs-config@0.15.0
 - pkg:cargo/flowrs-config@0.15.1
+- pkg:cargo/flowrs-config@0.15.2
