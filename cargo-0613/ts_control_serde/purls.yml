@@ -9,3 +9,5 @@
 - pkg:cargo/ts_control_serde@0.6.1
 - pkg:cargo/ts_control_serde@0.7.0
 - pkg:cargo/ts_control_serde@0.7.1
+- pkg:cargo/ts_control_serde@0.8.0
+- pkg:cargo/ts_control_serde@0.8.1
