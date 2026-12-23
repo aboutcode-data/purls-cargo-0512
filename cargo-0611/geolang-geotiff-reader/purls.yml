@@ -7,3 +7,4 @@
 - pkg:cargo/geolang-geotiff-reader@0.2.4
 - pkg:cargo/geolang-geotiff-reader@0.2.5
 - pkg:cargo/geolang-geotiff-reader@0.3.0
+- pkg:cargo/geolang-geotiff-reader@0.3.1
