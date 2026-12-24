@@ -26,3 +26,4 @@
 - pkg:cargo/ridx-format@0.4.3
 - pkg:cargo/ridx-format@0.5.0
 - pkg:cargo/ridx-format@0.5.1
+- pkg:cargo/ridx-format@0.5.2
