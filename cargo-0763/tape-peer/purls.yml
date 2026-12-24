@@ -1,1 +1,2 @@
 - pkg:cargo/tape-peer@0.5.7
+- pkg:cargo/tape-peer@0.7.0
