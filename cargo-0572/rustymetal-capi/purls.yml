@@ -1,1 +1,2 @@
 - pkg:cargo/rustymetal-capi@0.4.0
+- pkg:cargo/rustymetal-capi@0.5.0
