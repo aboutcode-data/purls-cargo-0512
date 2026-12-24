@@ -2,6 +2,7 @@
 - pkg:cargo/ertangle-core@1.12.0
 - pkg:cargo/ertangle-core@1.13.0
 - pkg:cargo/ertangle-core@1.15.0
+- pkg:cargo/ertangle-core@1.16.0
 - pkg:cargo/ertangle-core@1.5.0
 - pkg:cargo/ertangle-core@1.7.0
 - pkg:cargo/ertangle-core@1.8.0
