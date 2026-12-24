@@ -2,3 +2,4 @@
 - pkg:cargo/ifc-lite-ifcx-kernel@35.1.0
 - pkg:cargo/ifc-lite-ifcx-kernel@36.0.0
 - pkg:cargo/ifc-lite-ifcx-kernel@38.0.0
+- pkg:cargo/ifc-lite-ifcx-kernel@38.0.1
