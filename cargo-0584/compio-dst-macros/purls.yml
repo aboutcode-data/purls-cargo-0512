@@ -3,4 +3,8 @@
 - pkg:cargo/compio-dst-macros@0.2.1-dst.3
 - pkg:cargo/compio-dst-macros@0.2.1-dst.4
 - pkg:cargo/compio-dst-macros@0.2.1-dst.5
+- pkg:cargo/compio-dst-macros@0.2.1-dst.5.1
+- pkg:cargo/compio-dst-macros@0.2.1-dst.5.2
+- pkg:cargo/compio-dst-macros@0.2.1-dst.5.3
+- pkg:cargo/compio-dst-macros@0.2.1-dst.6
 - pkg:cargo/compio-dst-macros@0.2.2-dst.1
