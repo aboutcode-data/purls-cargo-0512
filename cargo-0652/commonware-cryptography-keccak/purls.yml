@@ -1,1 +1,2 @@
 - pkg:cargo/commonware-cryptography-keccak@2026.11.0
+- pkg:cargo/commonware-cryptography-keccak@2026.12.0
