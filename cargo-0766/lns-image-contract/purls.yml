@@ -20,4 +20,7 @@
 - pkg:cargo/lns-image-contract@0.139.0
 - pkg:cargo/lns-image-contract@0.140.0
 - pkg:cargo/lns-image-contract@0.141.0
+- pkg:cargo/lns-image-contract@0.142.0
+- pkg:cargo/lns-image-contract@0.143.0
+- pkg:cargo/lns-image-contract@0.144.0
 - pkg:cargo/lns-image-contract@0.4.0
