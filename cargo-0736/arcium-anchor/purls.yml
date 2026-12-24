@@ -17,6 +17,8 @@
 - pkg:cargo/arcium-anchor@0.2.0
 - pkg:cargo/arcium-anchor@0.20.0-rc.1
 - pkg:cargo/arcium-anchor@0.20.0-rc.2
+- pkg:cargo/arcium-anchor@0.20.0-rc.3
+- pkg:cargo/arcium-anchor@0.20.0-rc.4
 - pkg:cargo/arcium-anchor@0.3.0
 - pkg:cargo/arcium-anchor@0.3.0-hotfix
 - pkg:cargo/arcium-anchor@0.3.1
