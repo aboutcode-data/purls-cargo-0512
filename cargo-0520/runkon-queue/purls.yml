@@ -3,3 +3,6 @@
 - pkg:cargo/runkon-queue@0.20.0-alpha
 - pkg:cargo/runkon-queue@0.21.0-alpha
 - pkg:cargo/runkon-queue@0.22.0-alpha
+- pkg:cargo/runkon-queue@0.23.0-alpha
+- pkg:cargo/runkon-queue@0.24.0-alpha
+- pkg:cargo/runkon-queue@0.25.0-alpha
