@@ -1,3 +1,5 @@
 - pkg:cargo/runmat-build-identity@0.7.1
 - pkg:cargo/runmat-build-identity@0.7.5
 - pkg:cargo/runmat-build-identity@0.7.6
+- pkg:cargo/runmat-build-identity@0.7.7
+- pkg:cargo/runmat-build-identity@0.7.8

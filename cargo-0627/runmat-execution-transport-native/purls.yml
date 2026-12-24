@@ -1,3 +1,5 @@
 - pkg:cargo/runmat-execution-transport-native@0.6.2
 - pkg:cargo/runmat-execution-transport-native@0.7.5
 - pkg:cargo/runmat-execution-transport-native@0.7.6
+- pkg:cargo/runmat-execution-transport-native@0.7.7
+- pkg:cargo/runmat-execution-transport-native@0.7.8
