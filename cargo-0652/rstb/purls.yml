@@ -20,3 +20,4 @@
 - pkg:cargo/rstb@0.8.1
 - pkg:cargo/rstb@0.9.0
 - pkg:cargo/rstb@1.0.0
+- pkg:cargo/rstb@2.0.0
