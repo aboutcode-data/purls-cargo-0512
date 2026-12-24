@@ -9,3 +9,4 @@
 - pkg:cargo/rustuya-core@0.4.5
 - pkg:cargo/rustuya-core@0.4.6
 - pkg:cargo/rustuya-core@0.4.7
+- pkg:cargo/rustuya-core@0.4.8-rc.1
