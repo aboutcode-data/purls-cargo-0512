@@ -39,3 +39,4 @@
 - pkg:cargo/rolldown_plugin_lazy_compilation@1.3.4
 - pkg:cargo/rolldown_plugin_lazy_compilation@1.5.0
 - pkg:cargo/rolldown_plugin_lazy_compilation@1.5.1
+- pkg:cargo/rolldown_plugin_lazy_compilation@1.6.0
