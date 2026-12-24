@@ -78,6 +78,17 @@
 - pkg:cargo/capnp-rpc@0.26.2
 - pkg:cargo/capnp-rpc@0.26.3
 - pkg:cargo/capnp-rpc@0.27.0
+- pkg:cargo/capnp-rpc@0.27.1
+- pkg:cargo/capnp-rpc@0.27.2
+- pkg:cargo/capnp-rpc@0.27.3
+- pkg:cargo/capnp-rpc@0.27.4
+- pkg:cargo/capnp-rpc@0.27.5
+- pkg:cargo/capnp-rpc@0.28.0
+- pkg:cargo/capnp-rpc@0.28.1
+- pkg:cargo/capnp-rpc@0.28.2
+- pkg:cargo/capnp-rpc@0.28.3
+- pkg:cargo/capnp-rpc@0.28.4
+- pkg:cargo/capnp-rpc@0.28.5
 - pkg:cargo/capnp-rpc@0.3.0
 - pkg:cargo/capnp-rpc@0.3.1
 - pkg:cargo/capnp-rpc@0.3.2
