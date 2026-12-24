@@ -21,3 +21,4 @@
 - pkg:cargo/rustdl@0.6.0
 - pkg:cargo/rustdl@0.6.1
 - pkg:cargo/rustdl@0.7.0
+- pkg:cargo/rustdl@0.8.0
