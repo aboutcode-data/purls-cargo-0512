@@ -74,6 +74,7 @@
 - pkg:cargo/etunnel@1.7.54
 - pkg:cargo/etunnel@1.7.55
 - pkg:cargo/etunnel@1.7.56
+- pkg:cargo/etunnel@1.7.58
 - pkg:cargo/etunnel@1.7.6
 - pkg:cargo/etunnel@1.7.8
 - pkg:cargo/etunnel@1.7.9
