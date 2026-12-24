@@ -54,3 +54,6 @@
 - pkg:cargo/calcit-wasm@0.74.3
 - pkg:cargo/calcit-wasm@0.74.4
 - pkg:cargo/calcit-wasm@0.75.0
+- pkg:cargo/calcit-wasm@0.76.0
+- pkg:cargo/calcit-wasm@0.76.1
+- pkg:cargo/calcit-wasm@0.78.0
