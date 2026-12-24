@@ -41,4 +41,5 @@
 - pkg:cargo/atm-bd-types@0.26.0
 - pkg:cargo/atm-bd-types@0.26.3
 - pkg:cargo/atm-bd-types@0.26.4
+- pkg:cargo/atm-bd-types@0.26.6
 - pkg:cargo/atm-bd-types@0.4.0
