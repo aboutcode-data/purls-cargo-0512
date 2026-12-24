@@ -9,6 +9,7 @@
 - pkg:cargo/acton_test@10.0.0
 - pkg:cargo/acton_test@11.0.0
 - pkg:cargo/acton_test@11.1.0
+- pkg:cargo/acton_test@12.0.0
 - pkg:cargo/acton_test@3.0.0-beta.1
 - pkg:cargo/acton_test@3.3.0
 - pkg:cargo/acton_test@3.3.1

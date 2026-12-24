@@ -1,5 +1,6 @@
 - pkg:cargo/acton-core@11.0.0
 - pkg:cargo/acton-core@11.1.0
+- pkg:cargo/acton-core@12.0.0
 - pkg:cargo/acton-core@3.0.0
 - pkg:cargo/acton-core@3.0.0-alpha.1
 - pkg:cargo/acton-core@3.0.1
