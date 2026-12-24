@@ -17,3 +17,6 @@
 - pkg:cargo/osmptparser@5.0.1
 - pkg:cargo/osmptparser@5.1.0
 - pkg:cargo/osmptparser@6.0.0
+- pkg:cargo/osmptparser@6.0.1
+- pkg:cargo/osmptparser@6.0.2
+- pkg:cargo/osmptparser@6.0.3
