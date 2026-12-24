@@ -1,3 +1,13 @@
+- pkg:cargo/rstsr-common@0.10.0
+- pkg:cargo/rstsr-common@0.10.0-alpha.1
+- pkg:cargo/rstsr-common@0.10.0-alpha.2
+- pkg:cargo/rstsr-common@0.10.1
+- pkg:cargo/rstsr-common@0.10.2
+- pkg:cargo/rstsr-common@0.10.3
+- pkg:cargo/rstsr-common@0.10.4
+- pkg:cargo/rstsr-common@0.11.0
+- pkg:cargo/rstsr-common@0.11.0-alpha.1
+- pkg:cargo/rstsr-common@0.11.1
 - pkg:cargo/rstsr-common@0.2.7
 - pkg:cargo/rstsr-common@0.3.0
 - pkg:cargo/rstsr-common@0.3.1
@@ -30,3 +40,4 @@
 - pkg:cargo/rstsr-common@0.7.8
 - pkg:cargo/rstsr-common@0.7.9
 - pkg:cargo/rstsr-common@0.8.0
+- pkg:cargo/rstsr-common@0.9.0
