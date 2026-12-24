@@ -15,3 +15,4 @@
 - pkg:cargo/osmflow-cli@0.18.2
 - pkg:cargo/osmflow-cli@0.18.3
 - pkg:cargo/osmflow-cli@0.18.4
+- pkg:cargo/osmflow-cli@0.18.5
