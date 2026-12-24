@@ -10,3 +10,4 @@
 - pkg:cargo/qp-plonky2-verifier@1.5.5
 - pkg:cargo/qp-plonky2-verifier@1.5.6
 - pkg:cargo/qp-plonky2-verifier@1.6.0
+- pkg:cargo/qp-plonky2-verifier@2.0.0
