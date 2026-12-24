@@ -177,6 +177,7 @@
 - pkg:cargo/edifact-randomize@0.56.4
 - pkg:cargo/edifact-randomize@0.56.5
 - pkg:cargo/edifact-randomize@0.56.6
+- pkg:cargo/edifact-randomize@0.56.7
 - pkg:cargo/edifact-randomize@0.6.0
 - pkg:cargo/edifact-randomize@0.7.0
 - pkg:cargo/edifact-randomize@0.8.0
