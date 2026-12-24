@@ -1,0 +1,3 @@
+- pkg:cargo/canvist_crdt@0.0.0
+- pkg:cargo/canvist_crdt@0.3.0
+- pkg:cargo/canvist_crdt@0.3.1
