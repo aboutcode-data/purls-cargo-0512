@@ -13,6 +13,7 @@
 - pkg:cargo/cf-gears-account-management@0.15.1
 - pkg:cargo/cf-gears-account-management@0.16.0
 - pkg:cargo/cf-gears-account-management@0.16.1
+- pkg:cargo/cf-gears-account-management@0.17.0
 - pkg:cargo/cf-gears-account-management@0.2.0
 - pkg:cargo/cf-gears-account-management@0.3.0
 - pkg:cargo/cf-gears-account-management@0.3.1
