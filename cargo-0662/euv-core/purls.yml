@@ -515,6 +515,14 @@
 - pkg:cargo/euv-core@0.75.1
 - pkg:cargo/euv-core@0.75.2
 - pkg:cargo/euv-core@0.75.3
+- pkg:cargo/euv-core@0.76.0
+- pkg:cargo/euv-core@0.76.1
+- pkg:cargo/euv-core@0.76.2
+- pkg:cargo/euv-core@0.76.3
+- pkg:cargo/euv-core@0.76.4
+- pkg:cargo/euv-core@0.76.5
+- pkg:cargo/euv-core@0.76.6
+- pkg:cargo/euv-core@0.76.7
 - pkg:cargo/euv-core@0.8.0
 - pkg:cargo/euv-core@0.8.1
 - pkg:cargo/euv-core@0.8.10
