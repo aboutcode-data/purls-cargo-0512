@@ -31,3 +31,4 @@
 - pkg:cargo/openapi-forge-cli@1.0.3
 - pkg:cargo/openapi-forge-cli@1.0.4
 - pkg:cargo/openapi-forge-cli@1.0.5
+- pkg:cargo/openapi-forge-cli@1.0.6
