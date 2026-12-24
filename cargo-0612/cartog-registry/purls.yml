@@ -8,3 +8,5 @@
 - pkg:cargo/cartog-registry@0.36.2
 - pkg:cargo/cartog-registry@0.37.0
 - pkg:cargo/cartog-registry@0.38.0
+- pkg:cargo/cartog-registry@0.39.0
+- pkg:cargo/cartog-registry@0.40.0
