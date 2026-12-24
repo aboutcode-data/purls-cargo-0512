@@ -1,4 +1,5 @@
 - pkg:cargo/rust-fs-ntfs@0.10.1
 - pkg:cargo/rust-fs-ntfs@0.10.2
 - pkg:cargo/rust-fs-ntfs@0.12.0
+- pkg:cargo/rust-fs-ntfs@0.13.0
 - pkg:cargo/rust-fs-ntfs@0.9.0
