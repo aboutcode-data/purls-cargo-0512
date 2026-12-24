@@ -7,3 +7,5 @@
 - pkg:cargo/plughost-device@0.5.1
 - pkg:cargo/plughost-device@0.5.2
 - pkg:cargo/plughost-device@0.6.0
+- pkg:cargo/plughost-device@0.6.1
+- pkg:cargo/plughost-device@0.6.2
