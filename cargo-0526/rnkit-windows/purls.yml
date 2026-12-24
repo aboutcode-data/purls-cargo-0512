@@ -7,3 +7,5 @@
 - pkg:cargo/rnkit-windows@0.1.7
 - pkg:cargo/rnkit-windows@0.2.0
 - pkg:cargo/rnkit-windows@0.3.0
+- pkg:cargo/rnkit-windows@0.3.1
+- pkg:cargo/rnkit-windows@0.4.0
