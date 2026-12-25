@@ -19,3 +19,4 @@
 - pkg:cargo/jsonld-vocab@0.30.0
 - pkg:cargo/jsonld-vocab@0.30.1
 - pkg:cargo/jsonld-vocab@0.31.0
+- pkg:cargo/jsonld-vocab@0.32.0
