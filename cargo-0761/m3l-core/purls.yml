@@ -21,6 +21,7 @@
 - pkg:cargo/m3l-core@0.29.0
 - pkg:cargo/m3l-core@0.29.1
 - pkg:cargo/m3l-core@0.30.0
+- pkg:cargo/m3l-core@0.31.0
 - pkg:cargo/m3l-core@0.4.1
 - pkg:cargo/m3l-core@0.5.0
 - pkg:cargo/m3l-core@0.5.1
