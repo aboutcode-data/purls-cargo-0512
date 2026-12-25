@@ -143,3 +143,5 @@
 - pkg:cargo/remem-ai@0.7.18
 - pkg:cargo/remem-ai@0.7.20
 - pkg:cargo/remem-ai@0.7.21
+- pkg:cargo/remem-ai@0.7.25
+- pkg:cargo/remem-ai@0.7.26
