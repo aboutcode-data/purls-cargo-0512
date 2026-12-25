@@ -1,4 +1,5 @@
 - pkg:cargo/shardcache-client-rs@0.1.0
+- pkg:cargo/shardcache-client-rs@0.12.1
 - pkg:cargo/shardcache-client-rs@0.2.0
 - pkg:cargo/shardcache-client-rs@0.2.1
 - pkg:cargo/shardcache-client-rs@0.3.0
