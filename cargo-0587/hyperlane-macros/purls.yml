@@ -286,6 +286,9 @@
 - pkg:cargo/hyperlane-macros@24.0.0
 - pkg:cargo/hyperlane-macros@24.0.1
 - pkg:cargo/hyperlane-macros@24.0.2
+- pkg:cargo/hyperlane-macros@24.1.0
+- pkg:cargo/hyperlane-macros@24.2.0
+- pkg:cargo/hyperlane-macros@24.3.0
 - pkg:cargo/hyperlane-macros@3.0.0
 - pkg:cargo/hyperlane-macros@4.0.0
 - pkg:cargo/hyperlane-macros@4.0.1
