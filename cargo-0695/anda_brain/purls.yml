@@ -15,6 +15,7 @@
 - pkg:cargo/anda_brain@0.13.8
 - pkg:cargo/anda_brain@0.14.0
 - pkg:cargo/anda_brain@0.14.1
+- pkg:cargo/anda_brain@0.15.0
 - pkg:cargo/anda_brain@0.6.0
 - pkg:cargo/anda_brain@0.6.1
 - pkg:cargo/anda_brain@0.6.10
