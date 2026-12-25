@@ -5,3 +5,6 @@
 - pkg:cargo/bs-cli@0.1.4
 - pkg:cargo/bs-cli@0.1.5
 - pkg:cargo/bs-cli@0.1.6
+- pkg:cargo/bs-cli@0.2.0
+- pkg:cargo/bs-cli@0.3.0
+- pkg:cargo/bs-cli@0.4.0
