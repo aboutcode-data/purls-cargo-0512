@@ -48,7 +48,9 @@
 - pkg:cargo/shacl-structural-model@6.5.26
 - pkg:cargo/shacl-structural-model@6.5.27
 - pkg:cargo/shacl-structural-model@6.5.28
+- pkg:cargo/shacl-structural-model@6.5.29
 - pkg:cargo/shacl-structural-model@6.5.3
+- pkg:cargo/shacl-structural-model@6.5.30
 - pkg:cargo/shacl-structural-model@6.5.4
 - pkg:cargo/shacl-structural-model@6.5.5
 - pkg:cargo/shacl-structural-model@6.5.6
