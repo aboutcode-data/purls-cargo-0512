@@ -137,3 +137,4 @@
 - pkg:cargo/s2-cli@0.58.1
 - pkg:cargo/s2-cli@0.59.0
 - pkg:cargo/s2-cli@0.60.0
+- pkg:cargo/s2-cli@0.60.1

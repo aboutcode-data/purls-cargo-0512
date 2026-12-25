@@ -102,3 +102,4 @@
 - pkg:cargo/s2n-quic-transport@0.91.0
 - pkg:cargo/s2n-quic-transport@0.92.0
 - pkg:cargo/s2n-quic-transport@0.93.0
+- pkg:cargo/s2n-quic-transport@0.94.0
