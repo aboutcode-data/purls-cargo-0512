@@ -1,3 +1,7 @@
 - pkg:cargo/goichi-redis@0.0.1
 - pkg:cargo/goichi-redis@0.0.2
 - pkg:cargo/goichi-redis@0.0.3
+- pkg:cargo/goichi-redis@0.0.4
+- pkg:cargo/goichi-redis@0.0.5
+- pkg:cargo/goichi-redis@0.0.6
+- pkg:cargo/goichi-redis@0.0.7
