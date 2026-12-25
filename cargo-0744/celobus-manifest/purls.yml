@@ -9,6 +9,8 @@
 - pkg:cargo/celobus-manifest@0.11.3
 - pkg:cargo/celobus-manifest@0.11.4
 - pkg:cargo/celobus-manifest@0.12.0
+- pkg:cargo/celobus-manifest@0.12.1
+- pkg:cargo/celobus-manifest@0.12.2
 - pkg:cargo/celobus-manifest@0.2.0
 - pkg:cargo/celobus-manifest@0.3.0
 - pkg:cargo/celobus-manifest@0.3.1
