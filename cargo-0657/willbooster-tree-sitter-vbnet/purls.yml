@@ -3,7 +3,17 @@
 - pkg:cargo/willbooster-tree-sitter-vbnet@10.0.0
 - pkg:cargo/willbooster-tree-sitter-vbnet@11.0.0
 - pkg:cargo/willbooster-tree-sitter-vbnet@12.0.0
+- pkg:cargo/willbooster-tree-sitter-vbnet@13.0.0
+- pkg:cargo/willbooster-tree-sitter-vbnet@13.0.1
+- pkg:cargo/willbooster-tree-sitter-vbnet@14.0.0
+- pkg:cargo/willbooster-tree-sitter-vbnet@15.0.0
+- pkg:cargo/willbooster-tree-sitter-vbnet@16.0.0
+- pkg:cargo/willbooster-tree-sitter-vbnet@17.0.0
+- pkg:cargo/willbooster-tree-sitter-vbnet@18.0.0
+- pkg:cargo/willbooster-tree-sitter-vbnet@19.0.0
 - pkg:cargo/willbooster-tree-sitter-vbnet@2.0.0
+- pkg:cargo/willbooster-tree-sitter-vbnet@20.0.0
+- pkg:cargo/willbooster-tree-sitter-vbnet@21.0.0
 - pkg:cargo/willbooster-tree-sitter-vbnet@3.0.0
 - pkg:cargo/willbooster-tree-sitter-vbnet@4.0.0
 - pkg:cargo/willbooster-tree-sitter-vbnet@4.0.1
