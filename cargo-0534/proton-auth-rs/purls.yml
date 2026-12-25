@@ -11,3 +11,4 @@
 - pkg:cargo/proton-auth-rs@0.7.0
 - pkg:cargo/proton-auth-rs@0.7.1
 - pkg:cargo/proton-auth-rs@0.7.2
+- pkg:cargo/proton-auth-rs@0.8.0
