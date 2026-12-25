@@ -2,3 +2,4 @@
 - pkg:cargo/urldecoder@1.4.0
 - pkg:cargo/urldecoder@2.0.0
 - pkg:cargo/urldecoder@2.0.1
+- pkg:cargo/urldecoder@3.0.0
