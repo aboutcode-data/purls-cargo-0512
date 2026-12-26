@@ -45,6 +45,9 @@
 - pkg:cargo/coroflow@0.30.0
 - pkg:cargo/coroflow@0.31.0
 - pkg:cargo/coroflow@0.32.0
+- pkg:cargo/coroflow@0.33.0
+- pkg:cargo/coroflow@0.33.1
+- pkg:cargo/coroflow@0.34.0
 - pkg:cargo/coroflow@0.9.0
 - pkg:cargo/coroflow@0.9.1
 - pkg:cargo/coroflow@0.9.10
