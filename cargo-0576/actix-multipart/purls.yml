@@ -38,6 +38,7 @@
 - pkg:cargo/actix-multipart@0.8.1
 - pkg:cargo/actix-multipart@0.8.10
 - pkg:cargo/actix-multipart@0.8.11
+- pkg:cargo/actix-multipart@0.8.12
 - pkg:cargo/actix-multipart@0.8.2
 - pkg:cargo/actix-multipart@0.8.3
 - pkg:cargo/actix-multipart@0.8.4
