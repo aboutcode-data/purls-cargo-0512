@@ -8,6 +8,7 @@
 - pkg:cargo/rust-webx-engine@2.13.0
 - pkg:cargo/rust-webx-engine@2.14.0
 - pkg:cargo/rust-webx-engine@2.15.0
+- pkg:cargo/rust-webx-engine@2.16.0
 - pkg:cargo/rust-webx-engine@2.5.0
 - pkg:cargo/rust-webx-engine@2.6.0
 - pkg:cargo/rust-webx-engine@2.7.0
