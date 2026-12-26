@@ -1,1 +1,2 @@
 - pkg:cargo/rusticdoc-client@0.10.2
+- pkg:cargo/rusticdoc-client@0.10.3
