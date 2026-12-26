@@ -14,3 +14,14 @@
 - pkg:cargo/atomic-snowflake@12.3.0
 - pkg:cargo/atomic-snowflake@13.0.0
 - pkg:cargo/atomic-snowflake@14.0.0
+- pkg:cargo/atomic-snowflake@15.0.0
+- pkg:cargo/atomic-snowflake@16.0.0
+- pkg:cargo/atomic-snowflake@17.0.0
+- pkg:cargo/atomic-snowflake@17.1.0
+- pkg:cargo/atomic-snowflake@17.2.0
+- pkg:cargo/atomic-snowflake@17.3.0
+- pkg:cargo/atomic-snowflake@17.4.0
+- pkg:cargo/atomic-snowflake@17.5.0
+- pkg:cargo/atomic-snowflake@17.6.0
+- pkg:cargo/atomic-snowflake@17.7.0
+- pkg:cargo/atomic-snowflake@17.8.0
