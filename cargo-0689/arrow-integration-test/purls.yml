@@ -73,3 +73,4 @@
 - pkg:cargo/arrow-integration-test@60.0.0
 - pkg:cargo/arrow-integration-test@60.1.0
 - pkg:cargo/arrow-integration-test@60.2.0
+- pkg:cargo/arrow-integration-test@60.3.0
