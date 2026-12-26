@@ -28,4 +28,6 @@
 - pkg:cargo/roder-api@0.3.7
 - pkg:cargo/roder-api@0.3.8
 - pkg:cargo/roder-api@0.5.2
+- pkg:cargo/roder-api@0.5.20
+- pkg:cargo/roder-api@0.5.21
 - pkg:cargo/roder-api@0.5.3
