@@ -20,3 +20,4 @@
 - pkg:cargo/hyperspace-sdk@4.2.3
 - pkg:cargo/hyperspace-sdk@4.2.4
 - pkg:cargo/hyperspace-sdk@4.2.5
+- pkg:cargo/hyperspace-sdk@4.3.0
