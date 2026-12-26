@@ -54,6 +54,7 @@
 - pkg:cargo/proc-macro-tool@0.8.4
 - pkg:cargo/proc-macro-tool@0.8.40
 - pkg:cargo/proc-macro-tool@0.8.41
+- pkg:cargo/proc-macro-tool@0.8.42
 - pkg:cargo/proc-macro-tool@0.8.5
 - pkg:cargo/proc-macro-tool@0.8.6
 - pkg:cargo/proc-macro-tool@0.8.7
