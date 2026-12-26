@@ -1,2 +1,3 @@
 - pkg:cargo/rustier_js_syntax@0.0.2
 - pkg:cargo/rustier_js_syntax@0.1.2
+- pkg:cargo/rustier_js_syntax@0.2.0
