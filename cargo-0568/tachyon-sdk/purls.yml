@@ -17,3 +17,6 @@
 - pkg:cargo/tachyon-sdk@0.4.231
 - pkg:cargo/tachyon-sdk@0.4.232
 - pkg:cargo/tachyon-sdk@0.4.233
+- pkg:cargo/tachyon-sdk@0.4.234
+- pkg:cargo/tachyon-sdk@0.4.236
+- pkg:cargo/tachyon-sdk@0.4.240
