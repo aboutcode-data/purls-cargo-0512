@@ -13,3 +13,4 @@
 - pkg:cargo/qubit-io-binary@0.8.4
 - pkg:cargo/qubit-io-binary@0.8.5
 - pkg:cargo/qubit-io-binary@0.8.6
+- pkg:cargo/qubit-io-binary@0.9.0
