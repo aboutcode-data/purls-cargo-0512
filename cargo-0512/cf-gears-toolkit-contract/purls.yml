@@ -23,3 +23,4 @@
 - pkg:cargo/cf-gears-toolkit-contract@0.5.3
 - pkg:cargo/cf-gears-toolkit-contract@0.5.4
 - pkg:cargo/cf-gears-toolkit-contract@0.6.0
+- pkg:cargo/cf-gears-toolkit-contract@0.6.1
