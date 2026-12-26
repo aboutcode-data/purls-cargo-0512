@@ -69,6 +69,7 @@
 - pkg:cargo/snomed-owl@0.65.2
 - pkg:cargo/snomed-owl@0.66.0
 - pkg:cargo/snomed-owl@0.66.1
+- pkg:cargo/snomed-owl@0.67.0
 - pkg:cargo/snomed-owl@0.7.0
 - pkg:cargo/snomed-owl@0.8.0
 - pkg:cargo/snomed-owl@0.9.0
