@@ -23,3 +23,4 @@
 - pkg:cargo/cooklang-sync-client@0.6.2
 - pkg:cargo/cooklang-sync-client@0.6.3
 - pkg:cargo/cooklang-sync-client@0.7.0
+- pkg:cargo/cooklang-sync-client@0.8.0
