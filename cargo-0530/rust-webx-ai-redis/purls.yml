@@ -2,3 +2,4 @@
 - pkg:cargo/rust-webx-ai-redis@2.13.0
 - pkg:cargo/rust-webx-ai-redis@2.14.0
 - pkg:cargo/rust-webx-ai-redis@2.15.0
+- pkg:cargo/rust-webx-ai-redis@2.16.0
