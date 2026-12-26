@@ -35,3 +35,4 @@
 - pkg:cargo/taskfast-cli@3.0.1
 - pkg:cargo/taskfast-cli@3.1.0
 - pkg:cargo/taskfast-cli@4.0.0
+- pkg:cargo/taskfast-cli@4.1.0
