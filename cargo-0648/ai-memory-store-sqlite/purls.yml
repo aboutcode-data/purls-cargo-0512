@@ -1,1 +1,2 @@
 - pkg:cargo/ai-memory-store-sqlite@1.0.3
+- pkg:cargo/ai-memory-store-sqlite@1.0.4
