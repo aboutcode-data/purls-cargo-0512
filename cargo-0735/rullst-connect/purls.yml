@@ -21,7 +21,9 @@
 - pkg:cargo/rullst-connect@13.0.0-alpha.6
 - pkg:cargo/rullst-connect@13.0.0-rc.1
 - pkg:cargo/rullst-connect@13.0.0-rc.2
+- pkg:cargo/rullst-connect@13.1.0
 - pkg:cargo/rullst-connect@13.1.0-rc.1
+- pkg:cargo/rullst-connect@13.1.0-rc.2
 - pkg:cargo/rullst-connect@5.2.3
 - pkg:cargo/rullst-connect@6.0.0
 - pkg:cargo/rullst-connect@6.1.1
