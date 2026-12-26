@@ -45,3 +45,5 @@
 - pkg:cargo/code-kb-cli@3.0.0
 - pkg:cargo/code-kb-cli@3.1.0
 - pkg:cargo/code-kb-cli@3.2.0
+- pkg:cargo/code-kb-cli@3.2.1
+- pkg:cargo/code-kb-cli@3.2.2
