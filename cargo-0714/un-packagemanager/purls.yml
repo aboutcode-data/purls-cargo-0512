@@ -1,2 +1,5 @@
 - pkg:cargo/un-packagemanager@1.0.0
 - pkg:cargo/un-packagemanager@1.0.1
+- pkg:cargo/un-packagemanager@2.0.0
+- pkg:cargo/un-packagemanager@2.1.0
+- pkg:cargo/un-packagemanager@2.2.0
