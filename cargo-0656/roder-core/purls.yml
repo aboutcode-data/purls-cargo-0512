@@ -30,3 +30,4 @@
 - pkg:cargo/roder-core@0.5.2
 - pkg:cargo/roder-core@0.5.3
 - pkg:cargo/roder-core@0.5.5
+- pkg:cargo/roder-core@0.7.13
