@@ -31,5 +31,8 @@
 - pkg:cargo/concept-store@0.19.3
 - pkg:cargo/concept-store@0.20.0
 - pkg:cargo/concept-store@0.21.0
+- pkg:cargo/concept-store@0.22.0
+- pkg:cargo/concept-store@0.23.0
+- pkg:cargo/concept-store@0.24.0
 - pkg:cargo/concept-store@0.3.1
 - pkg:cargo/concept-store@0.7.0

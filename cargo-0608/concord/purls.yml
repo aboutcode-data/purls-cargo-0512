@@ -98,3 +98,4 @@
 - pkg:cargo/concord@2.7.3
 - pkg:cargo/concord@2.7.4
 - pkg:cargo/concord@2.8.0
+- pkg:cargo/concord@2.8.1
