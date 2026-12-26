@@ -41,3 +41,4 @@
 - pkg:cargo/openbao@2.2.6
 - pkg:cargo/openbao@2.2.7
 - pkg:cargo/openbao@2.3.0
+- pkg:cargo/openbao@2.3.1
