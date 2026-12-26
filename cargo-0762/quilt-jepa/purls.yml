@@ -1,1 +1,3 @@
 - pkg:cargo/quilt-jepa@0.6.0
+- pkg:cargo/quilt-jepa@0.6.1
+- pkg:cargo/quilt-jepa@0.6.2
