@@ -1,3 +1,4 @@
 - pkg:cargo/coxswain-plugin@2.39.0
 - pkg:cargo/coxswain-plugin@2.40.0
 - pkg:cargo/coxswain-plugin@3.0.0
+- pkg:cargo/coxswain-plugin@3.1.0
