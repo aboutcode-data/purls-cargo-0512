@@ -94,6 +94,7 @@
 - pkg:cargo/ifc-lite-core@36.0.0
 - pkg:cargo/ifc-lite-core@38.0.0
 - pkg:cargo/ifc-lite-core@38.0.1
+- pkg:cargo/ifc-lite-core@38.1.0
 - pkg:cargo/ifc-lite-core@4.0.0
 - pkg:cargo/ifc-lite-core@4.1.0
 - pkg:cargo/ifc-lite-core@4.1.1
