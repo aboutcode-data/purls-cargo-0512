@@ -1,2 +1,3 @@
+- pkg:cargo/rust-webx-outbox-ef@2.16.0
 - pkg:cargo/rust-webx-outbox-ef@2.7.0
 - pkg:cargo/rust-webx-outbox-ef@2.9.0
