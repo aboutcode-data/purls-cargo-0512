@@ -1,1 +1,2 @@
 - pkg:cargo/colab-cli-rs@0.6.3
+- pkg:cargo/colab-cli-rs@0.6.4
