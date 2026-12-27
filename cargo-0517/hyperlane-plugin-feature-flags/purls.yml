@@ -7,9 +7,15 @@
 - pkg:cargo/hyperlane-plugin-feature-flags@24.16.0
 - pkg:cargo/hyperlane-plugin-feature-flags@24.20.0
 - pkg:cargo/hyperlane-plugin-feature-flags@24.25.0
+- pkg:cargo/hyperlane-plugin-feature-flags@24.34.0
 - pkg:cargo/hyperlane-plugin-feature-flags@24.4.0
+- pkg:cargo/hyperlane-plugin-feature-flags@24.40.0
+- pkg:cargo/hyperlane-plugin-feature-flags@24.47.0
 - pkg:cargo/hyperlane-plugin-feature-flags@24.5.0
+- pkg:cargo/hyperlane-plugin-feature-flags@24.57.0
 - pkg:cargo/hyperlane-plugin-feature-flags@24.6.0
+- pkg:cargo/hyperlane-plugin-feature-flags@24.69.0
 - pkg:cargo/hyperlane-plugin-feature-flags@24.7.0
+- pkg:cargo/hyperlane-plugin-feature-flags@24.77.0
 - pkg:cargo/hyperlane-plugin-feature-flags@24.8.0
 - pkg:cargo/hyperlane-plugin-feature-flags@24.9.0
