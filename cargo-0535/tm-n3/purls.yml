@@ -2,3 +2,5 @@
 - pkg:cargo/tm-n3@0.12.0
 - pkg:cargo/tm-n3@0.13.0
 - pkg:cargo/tm-n3@0.14.0
+- pkg:cargo/tm-n3@0.15.0
+- pkg:cargo/tm-n3@0.15.1
