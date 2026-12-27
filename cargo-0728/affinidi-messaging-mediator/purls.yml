@@ -295,6 +295,7 @@
 - pkg:cargo/affinidi-messaging-mediator@0.70.3
 - pkg:cargo/affinidi-messaging-mediator@0.71.0
 - pkg:cargo/affinidi-messaging-mediator@0.71.1
+- pkg:cargo/affinidi-messaging-mediator@0.72.0
 - pkg:cargo/affinidi-messaging-mediator@0.8.0
 - pkg:cargo/affinidi-messaging-mediator@0.8.1
 - pkg:cargo/affinidi-messaging-mediator@0.8.10
