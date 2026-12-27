@@ -10,3 +10,4 @@
 - pkg:cargo/aft-base@0.73.2
 - pkg:cargo/aft-base@0.73.3
 - pkg:cargo/aft-base@0.74.0
+- pkg:cargo/aft-base@0.75.0
