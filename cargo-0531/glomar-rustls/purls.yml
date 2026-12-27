@@ -8,3 +8,4 @@
 - pkg:cargo/glomar-rustls@0.4.4
 - pkg:cargo/glomar-rustls@0.5.0
 - pkg:cargo/glomar-rustls@0.6.0
+- pkg:cargo/glomar-rustls@0.7.0
