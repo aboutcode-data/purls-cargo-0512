@@ -17,4 +17,5 @@
 - pkg:cargo/hyperlane-plugin-proxy-protocol@24.7.0
 - pkg:cargo/hyperlane-plugin-proxy-protocol@24.77.0
 - pkg:cargo/hyperlane-plugin-proxy-protocol@24.8.0
+- pkg:cargo/hyperlane-plugin-proxy-protocol@24.89.0
 - pkg:cargo/hyperlane-plugin-proxy-protocol@24.9.0
