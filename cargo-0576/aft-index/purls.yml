@@ -8,3 +8,5 @@
 - pkg:cargo/aft-index@0.73.3
 - pkg:cargo/aft-index@0.74.0
 - pkg:cargo/aft-index@0.75.0
+- pkg:cargo/aft-index@0.76.0
+- pkg:cargo/aft-index@0.77.0
