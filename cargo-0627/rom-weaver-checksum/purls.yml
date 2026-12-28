@@ -33,6 +33,7 @@
 - pkg:cargo/rom-weaver-checksum@0.29.0
 - pkg:cargo/rom-weaver-checksum@0.29.1
 - pkg:cargo/rom-weaver-checksum@0.29.2
+- pkg:cargo/rom-weaver-checksum@0.30.0
 - pkg:cargo/rom-weaver-checksum@0.6.0
 - pkg:cargo/rom-weaver-checksum@0.6.7
 - pkg:cargo/rom-weaver-checksum@0.7.1
