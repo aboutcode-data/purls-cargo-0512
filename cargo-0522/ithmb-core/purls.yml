@@ -1,4 +1,5 @@
 - pkg:cargo/ithmb-core@1.9.10
+- pkg:cargo/ithmb-core@1.9.13
 - pkg:cargo/ithmb-core@1.9.5
 - pkg:cargo/ithmb-core@1.9.6
 - pkg:cargo/ithmb-core@1.9.9
