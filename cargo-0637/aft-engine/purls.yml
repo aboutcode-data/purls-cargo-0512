@@ -9,3 +9,5 @@
 - pkg:cargo/aft-engine@0.74.0
 - pkg:cargo/aft-engine@0.75.0
 - pkg:cargo/aft-engine@0.76.0
+- pkg:cargo/aft-engine@0.77.0
+- pkg:cargo/aft-engine@0.77.1
