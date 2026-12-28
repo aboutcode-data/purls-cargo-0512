@@ -8,6 +8,7 @@
 - pkg:cargo/ping-openmls-sdk-core@0.10.12
 - pkg:cargo/ping-openmls-sdk-core@0.10.13
 - pkg:cargo/ping-openmls-sdk-core@0.10.14
+- pkg:cargo/ping-openmls-sdk-core@0.10.15
 - pkg:cargo/ping-openmls-sdk-core@0.10.2
 - pkg:cargo/ping-openmls-sdk-core@0.10.3
 - pkg:cargo/ping-openmls-sdk-core@0.10.5
