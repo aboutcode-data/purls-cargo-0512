@@ -1,3 +1,4 @@
 - pkg:cargo/hyperlane-plugin-priority-hints@24.57.0
 - pkg:cargo/hyperlane-plugin-priority-hints@24.69.0
 - pkg:cargo/hyperlane-plugin-priority-hints@24.77.0
+- pkg:cargo/hyperlane-plugin-priority-hints@24.89.0
