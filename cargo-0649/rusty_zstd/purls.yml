@@ -12,6 +12,7 @@
 - pkg:cargo/rusty_zstd@0.4.2
 - pkg:cargo/rusty_zstd@0.5.0
 - pkg:cargo/rusty_zstd@0.5.1
+- pkg:cargo/rusty_zstd@0.5.10
 - pkg:cargo/rusty_zstd@0.5.2
 - pkg:cargo/rusty_zstd@0.5.3
 - pkg:cargo/rusty_zstd@0.5.4
@@ -19,3 +20,4 @@
 - pkg:cargo/rusty_zstd@0.5.6
 - pkg:cargo/rusty_zstd@0.5.7
 - pkg:cargo/rusty_zstd@0.5.8
+- pkg:cargo/rusty_zstd@0.5.9
