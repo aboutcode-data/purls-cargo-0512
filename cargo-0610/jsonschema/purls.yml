@@ -145,6 +145,7 @@
 - pkg:cargo/jsonschema@0.66.0
 - pkg:cargo/jsonschema@0.66.1
 - pkg:cargo/jsonschema@0.67.0
+- pkg:cargo/jsonschema@0.68.0
 - pkg:cargo/jsonschema@0.7.0
 - pkg:cargo/jsonschema@0.8.0
 - pkg:cargo/jsonschema@0.8.1
