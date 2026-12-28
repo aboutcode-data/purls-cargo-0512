@@ -67,3 +67,5 @@
 - pkg:cargo/opensymphony@4.2.3
 - pkg:cargo/opensymphony@4.3.0
 - pkg:cargo/opensymphony@4.3.1
+- pkg:cargo/opensymphony@4.3.2
+- pkg:cargo/opensymphony@4.3.3
