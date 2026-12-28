@@ -1,1 +1,6 @@
 - pkg:cargo/rustcrawl@2026.12.24
+- pkg:cargo/rustcrawl@2026.12.26
+- pkg:cargo/rustcrawl@2026.12.27
+- pkg:cargo/rustcrawl@2026.12.28
+- pkg:cargo/rustcrawl@2026.12.29
+- pkg:cargo/rustcrawl@2026.1228.0
