@@ -16,3 +16,4 @@
 - pkg:cargo/tsink@0.9.0
 - pkg:cargo/tsink@1.0.0
 - pkg:cargo/tsink@1.1.0
+- pkg:cargo/tsink@1.1.1
