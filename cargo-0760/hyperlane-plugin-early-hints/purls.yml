@@ -1,5 +1,6 @@
 - pkg:cargo/hyperlane-plugin-early-hints@24.102.0
 - pkg:cargo/hyperlane-plugin-early-hints@24.11.0
+- pkg:cargo/hyperlane-plugin-early-hints@24.117.0
 - pkg:cargo/hyperlane-plugin-early-hints@24.12.0
 - pkg:cargo/hyperlane-plugin-early-hints@24.13.0
 - pkg:cargo/hyperlane-plugin-early-hints@24.14.0
