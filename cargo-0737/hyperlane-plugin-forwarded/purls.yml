@@ -1,4 +1,5 @@
 - pkg:cargo/hyperlane-plugin-forwarded@24.102.0
+- pkg:cargo/hyperlane-plugin-forwarded@24.117.0
 - pkg:cargo/hyperlane-plugin-forwarded@24.40.0
 - pkg:cargo/hyperlane-plugin-forwarded@24.47.0
 - pkg:cargo/hyperlane-plugin-forwarded@24.57.0
