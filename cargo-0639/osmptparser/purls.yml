@@ -22,3 +22,6 @@
 - pkg:cargo/osmptparser@6.0.3
 - pkg:cargo/osmptparser@6.1.0
 - pkg:cargo/osmptparser@6.1.1
+- pkg:cargo/osmptparser@6.1.2
+- pkg:cargo/osmptparser@7.0.0
+- pkg:cargo/osmptparser@7.1.0
