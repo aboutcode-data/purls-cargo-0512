@@ -17,3 +17,4 @@
 - pkg:cargo/genmeta-curl@0.8.1
 - pkg:cargo/genmeta-curl@0.8.1-preview.1
 - pkg:cargo/genmeta-curl@0.8.2
+- pkg:cargo/genmeta-curl@0.8.3
