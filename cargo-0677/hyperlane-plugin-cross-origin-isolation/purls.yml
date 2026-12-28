@@ -1,3 +1,5 @@
+- pkg:cargo/hyperlane-plugin-cross-origin-isolation@24.102.0
 - pkg:cargo/hyperlane-plugin-cross-origin-isolation@24.57.0
 - pkg:cargo/hyperlane-plugin-cross-origin-isolation@24.69.0
 - pkg:cargo/hyperlane-plugin-cross-origin-isolation@24.77.0
+- pkg:cargo/hyperlane-plugin-cross-origin-isolation@24.89.0
