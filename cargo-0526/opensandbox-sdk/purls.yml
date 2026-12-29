@@ -6,3 +6,5 @@
 - pkg:cargo/opensandbox-sdk@1.6.0
 - pkg:cargo/opensandbox-sdk@1.7.0
 - pkg:cargo/opensandbox-sdk@1.8.0
+- pkg:cargo/opensandbox-sdk@1.9.0
+- pkg:cargo/opensandbox-sdk@2.0.0
