@@ -18,6 +18,7 @@
 - pkg:cargo/bixverse-rs@0.15.1
 - pkg:cargo/bixverse-rs@0.15.2
 - pkg:cargo/bixverse-rs@0.16.0
+- pkg:cargo/bixverse-rs@0.16.1
 - pkg:cargo/bixverse-rs@0.2.0
 - pkg:cargo/bixverse-rs@0.3.0
 - pkg:cargo/bixverse-rs@0.3.1
