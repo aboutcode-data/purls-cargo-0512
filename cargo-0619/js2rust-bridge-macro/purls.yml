@@ -11,6 +11,10 @@
 - pkg:cargo/js2rust-bridge-macro@0.20.1
 - pkg:cargo/js2rust-bridge-macro@0.20.2
 - pkg:cargo/js2rust-bridge-macro@0.20.3
+- pkg:cargo/js2rust-bridge-macro@0.20.4
+- pkg:cargo/js2rust-bridge-macro@0.20.5
+- pkg:cargo/js2rust-bridge-macro@0.21.0
+- pkg:cargo/js2rust-bridge-macro@0.21.1
 - pkg:cargo/js2rust-bridge-macro@0.3.2
 - pkg:cargo/js2rust-bridge-macro@0.8.0
 - pkg:cargo/js2rust-bridge-macro@0.8.2
