@@ -11,3 +11,4 @@
 - pkg:cargo/pre-commit-models@1.32.0-rc2
 - pkg:cargo/pre-commit-models@1.33.0
 - pkg:cargo/pre-commit-models@1.33.1
+- pkg:cargo/pre-commit-models@1.34.0
