@@ -34,3 +34,5 @@
 - pkg:cargo/hyprKCS@1.25.4
 - pkg:cargo/hyprKCS@1.25.5
 - pkg:cargo/hyprKCS@1.25.6
+- pkg:cargo/hyprKCS@1.26.1
+- pkg:cargo/hyprKCS@1.26.2
