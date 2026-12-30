@@ -92,6 +92,8 @@
 - pkg:cargo/rdfless@0.4.38
 - pkg:cargo/rdfless@0.4.39
 - pkg:cargo/rdfless@0.4.4
+- pkg:cargo/rdfless@0.4.40
+- pkg:cargo/rdfless@0.4.41
 - pkg:cargo/rdfless@0.4.5
 - pkg:cargo/rdfless@0.4.6
 - pkg:cargo/rdfless@0.4.7
