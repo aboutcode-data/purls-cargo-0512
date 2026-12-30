@@ -31,3 +31,4 @@
 - pkg:cargo/varlink_parser@5.0.0
 - pkg:cargo/varlink_parser@5.0.1
 - pkg:cargo/varlink_parser@6.0.0
+- pkg:cargo/varlink_parser@6.0.1

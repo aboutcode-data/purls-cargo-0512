@@ -24,6 +24,7 @@
 - pkg:cargo/varlink@12.0.0
 - pkg:cargo/varlink@12.0.1
 - pkg:cargo/varlink@13.0.0
+- pkg:cargo/varlink@14.0.0
 - pkg:cargo/varlink@2.0.0
 - pkg:cargo/varlink@2.0.1
 - pkg:cargo/varlink@3.0.0
