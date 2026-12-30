@@ -75,3 +75,4 @@
 - pkg:cargo/openlogi-hook@0.8.8
 - pkg:cargo/openlogi-hook@0.8.9
 - pkg:cargo/openlogi-hook@0.9.0
+- pkg:cargo/openlogi-hook@0.9.1
