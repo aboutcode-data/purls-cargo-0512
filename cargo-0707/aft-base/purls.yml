@@ -21,3 +21,6 @@
 - pkg:cargo/aft-base@0.77.6
 - pkg:cargo/aft-base@0.77.7
 - pkg:cargo/aft-base@0.78.0
+- pkg:cargo/aft-base@0.79.0
+- pkg:cargo/aft-base@0.80.0
+- pkg:cargo/aft-base@0.81.0
