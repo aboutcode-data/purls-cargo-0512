@@ -83,6 +83,8 @@
 - pkg:cargo/rdf-reasoning@2.23.33
 - pkg:cargo/rdf-reasoning@2.23.34
 - pkg:cargo/rdf-reasoning@2.23.35
+- pkg:cargo/rdf-reasoning@2.23.36
+- pkg:cargo/rdf-reasoning@2.23.37
 - pkg:cargo/rdf-reasoning@2.23.4
 - pkg:cargo/rdf-reasoning@2.23.5
 - pkg:cargo/rdf-reasoning@2.23.6
