@@ -13,6 +13,10 @@
 - pkg:cargo/mzizi-harness@0.22.0
 - pkg:cargo/mzizi-harness@0.23.0
 - pkg:cargo/mzizi-harness@0.24.0
+- pkg:cargo/mzizi-harness@0.25.0
+- pkg:cargo/mzizi-harness@0.26.0
+- pkg:cargo/mzizi-harness@0.27.0
+- pkg:cargo/mzizi-harness@0.28.0
 - pkg:cargo/mzizi-harness@0.4.0
 - pkg:cargo/mzizi-harness@0.5.0
 - pkg:cargo/mzizi-harness@0.6.0
