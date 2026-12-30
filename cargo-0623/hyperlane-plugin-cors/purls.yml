@@ -36,6 +36,8 @@
 - pkg:cargo/hyperlane-plugin-cors@24.133.0
 - pkg:cargo/hyperlane-plugin-cors@24.134.0
 - pkg:cargo/hyperlane-plugin-cors@24.135.0
+- pkg:cargo/hyperlane-plugin-cors@24.136.0
+- pkg:cargo/hyperlane-plugin-cors@24.137.0
 - pkg:cargo/hyperlane-plugin-cors@24.14.0
 - pkg:cargo/hyperlane-plugin-cors@24.15.0
 - pkg:cargo/hyperlane-plugin-cors@24.16.0
