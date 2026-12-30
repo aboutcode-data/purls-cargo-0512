@@ -1,1 +1,6 @@
 - pkg:cargo/hyperlane-plugin-jwks-verifier@24.117.0
+- pkg:cargo/hyperlane-plugin-jwks-verifier@24.133.0
+- pkg:cargo/hyperlane-plugin-jwks-verifier@24.134.0
+- pkg:cargo/hyperlane-plugin-jwks-verifier@24.135.0
+- pkg:cargo/hyperlane-plugin-jwks-verifier@24.136.0
+- pkg:cargo/hyperlane-plugin-jwks-verifier@24.137.0
