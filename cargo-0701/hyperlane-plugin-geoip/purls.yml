@@ -1,6 +1,11 @@
 - pkg:cargo/hyperlane-plugin-geoip@24.102.0
 - pkg:cargo/hyperlane-plugin-geoip@24.117.0
 - pkg:cargo/hyperlane-plugin-geoip@24.13.0
+- pkg:cargo/hyperlane-plugin-geoip@24.133.0
+- pkg:cargo/hyperlane-plugin-geoip@24.134.0
+- pkg:cargo/hyperlane-plugin-geoip@24.135.0
+- pkg:cargo/hyperlane-plugin-geoip@24.136.0
+- pkg:cargo/hyperlane-plugin-geoip@24.137.0
 - pkg:cargo/hyperlane-plugin-geoip@24.14.0
 - pkg:cargo/hyperlane-plugin-geoip@24.15.0
 - pkg:cargo/hyperlane-plugin-geoip@24.16.0
