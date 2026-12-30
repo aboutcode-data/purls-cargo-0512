@@ -20,3 +20,4 @@
 - pkg:cargo/openlogi-device-registry@0.8.8
 - pkg:cargo/openlogi-device-registry@0.8.9
 - pkg:cargo/openlogi-device-registry@0.9.0
+- pkg:cargo/openlogi-device-registry@0.9.1
