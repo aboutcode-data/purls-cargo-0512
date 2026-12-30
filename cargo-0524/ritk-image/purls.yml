@@ -1,5 +1,7 @@
 - pkg:cargo/ritk-image@0.10.0
 - pkg:cargo/ritk-image@0.10.1
+- pkg:cargo/ritk-image@0.10.2
+- pkg:cargo/ritk-image@0.11.0
 - pkg:cargo/ritk-image@0.2.0
 - pkg:cargo/ritk-image@0.3.0
 - pkg:cargo/ritk-image@0.4.0
