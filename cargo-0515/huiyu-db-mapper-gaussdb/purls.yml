@@ -1,1 +1,2 @@
 - pkg:cargo/huiyu-db-mapper-gaussdb@0.1.5
+- pkg:cargo/huiyu-db-mapper-gaussdb@0.1.6
