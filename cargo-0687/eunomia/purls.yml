@@ -15,6 +15,7 @@
 - pkg:cargo/eunomia@0.13.15
 - pkg:cargo/eunomia@0.13.16
 - pkg:cargo/eunomia@0.13.17
+- pkg:cargo/eunomia@0.13.18
 - pkg:cargo/eunomia@0.13.2
 - pkg:cargo/eunomia@0.13.3
 - pkg:cargo/eunomia@0.13.4
@@ -23,6 +24,8 @@
 - pkg:cargo/eunomia@0.13.7
 - pkg:cargo/eunomia@0.13.8
 - pkg:cargo/eunomia@0.13.9
+- pkg:cargo/eunomia@0.14.0
+- pkg:cargo/eunomia@0.14.1
 - pkg:cargo/eunomia@0.7.0
 - pkg:cargo/eunomia@0.8.0
 - pkg:cargo/eunomia@0.9.0
