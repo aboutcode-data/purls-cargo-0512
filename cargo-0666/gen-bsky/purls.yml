@@ -43,6 +43,7 @@
 - pkg:cargo/gen-bsky@0.1.45
 - pkg:cargo/gen-bsky@0.1.46
 - pkg:cargo/gen-bsky@0.1.47
+- pkg:cargo/gen-bsky@0.1.48
 - pkg:cargo/gen-bsky@0.1.5
 - pkg:cargo/gen-bsky@0.1.6
 - pkg:cargo/gen-bsky@0.1.7
