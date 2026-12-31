@@ -1,6 +1,7 @@
 - pkg:cargo/mipple@0.9.102
 - pkg:cargo/mipple@0.9.103
 - pkg:cargo/mipple@0.9.104
+- pkg:cargo/mipple@0.9.105
 - pkg:cargo/mipple@0.9.14
 - pkg:cargo/mipple@0.9.44
 - pkg:cargo/mipple@0.9.56
@@ -8,3 +9,4 @@
 - pkg:cargo/mipple@0.9.78
 - pkg:cargo/mipple@0.9.87
 - pkg:cargo/mipple@0.9.93
+- pkg:cargo/mipple@1.0.0
