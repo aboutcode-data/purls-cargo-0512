@@ -44,3 +44,4 @@
 - pkg:cargo/microsoft-webui-handler@3.6.0
 - pkg:cargo/microsoft-webui-handler@3.6.1
 - pkg:cargo/microsoft-webui-handler@3.6.2
+- pkg:cargo/microsoft-webui-handler@3.7.0
