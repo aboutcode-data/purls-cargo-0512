@@ -1,3 +1,4 @@
+- pkg:cargo/vte-with-sixel@0.15.0-0.0.1
 - pkg:cargo/vte-with-sixel@0.15.0-vte-with-sixel-0.15.1
 - pkg:cargo/vte-with-sixel@0.15.0-vte-with-sixel-0.15.2
 - pkg:cargo/vte-with-sixel@0.15.0-vte-with-sixel-0.15.3
