@@ -506,6 +506,7 @@
 - pkg:cargo/mise@2026.12.2
 - pkg:cargo/mise@2026.12.20
 - pkg:cargo/mise@2026.12.21
+- pkg:cargo/mise@2026.12.22
 - pkg:cargo/mise@2026.12.3
 - pkg:cargo/mise@2026.12.4
 - pkg:cargo/mise@2026.12.5
