@@ -4,3 +4,4 @@
 - pkg:cargo/gemmstone-tensor@0.5.2
 - pkg:cargo/gemmstone-tensor@0.5.3
 - pkg:cargo/gemmstone-tensor@0.5.5
+- pkg:cargo/gemmstone-tensor@0.5.6
