@@ -17,6 +17,7 @@
 - pkg:cargo/rizzma@1.13.7
 - pkg:cargo/rizzma@1.14.0
 - pkg:cargo/rizzma@1.14.1
+- pkg:cargo/rizzma@1.15.0
 - pkg:cargo/rizzma@1.2.0
 - pkg:cargo/rizzma@1.2.1
 - pkg:cargo/rizzma@1.3.0
