@@ -19,6 +19,8 @@
 - pkg:cargo/glyphux-cli@0.24.2
 - pkg:cargo/glyphux-cli@0.24.3
 - pkg:cargo/glyphux-cli@0.25.0
+- pkg:cargo/glyphux-cli@0.26.0
+- pkg:cargo/glyphux-cli@0.26.1
 - pkg:cargo/glyphux-cli@0.3.0
 - pkg:cargo/glyphux-cli@0.4.1
 - pkg:cargo/glyphux-cli@0.5.0
