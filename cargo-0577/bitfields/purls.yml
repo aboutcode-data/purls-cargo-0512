@@ -43,3 +43,4 @@
 - pkg:cargo/bitfields@3.2.3
 - pkg:cargo/bitfields@3.2.4
 - pkg:cargo/bitfields@3.2.5
+- pkg:cargo/bitfields@3.3.0
