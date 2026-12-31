@@ -5,3 +5,4 @@
 - pkg:cargo/riffdb-errors@0.2.3
 - pkg:cargo/riffdb-errors@0.2.4
 - pkg:cargo/riffdb-errors@0.2.5
+- pkg:cargo/riffdb-errors@0.3.0
