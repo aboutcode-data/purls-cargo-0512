@@ -11,3 +11,4 @@
 - pkg:cargo/rightkit-disk-cleanup@0.2.9
 - pkg:cargo/rightkit-disk-cleanup@0.3.0
 - pkg:cargo/rightkit-disk-cleanup@0.3.1
+- pkg:cargo/rightkit-disk-cleanup@0.3.2
