@@ -8,3 +8,4 @@
 - pkg:cargo/ritk-transform@0.7.1
 - pkg:cargo/ritk-transform@0.8.0
 - pkg:cargo/ritk-transform@0.9.0
+- pkg:cargo/ritk-transform@0.9.1
