@@ -2,6 +2,7 @@
 - pkg:cargo/cpclib-cprcli@0.12.1
 - pkg:cargo/cpclib-cprcli@0.12.2
 - pkg:cargo/cpclib-cprcli@0.13.1
+- pkg:cargo/cpclib-cprcli@0.13.2
 - pkg:cargo/cpclib-cprcli@0.3.0
 - pkg:cargo/cpclib-cprcli@0.3.1
 - pkg:cargo/cpclib-cprcli@0.7.0
