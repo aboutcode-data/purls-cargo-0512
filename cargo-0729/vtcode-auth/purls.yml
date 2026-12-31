@@ -325,6 +325,7 @@
 - pkg:cargo/vtcode-auth@0.195.0
 - pkg:cargo/vtcode-auth@0.195.1
 - pkg:cargo/vtcode-auth@0.195.2
+- pkg:cargo/vtcode-auth@0.195.3
 - pkg:cargo/vtcode-auth@0.89.0
 - pkg:cargo/vtcode-auth@0.89.1
 - pkg:cargo/vtcode-auth@0.89.2
