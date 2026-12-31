@@ -7,3 +7,5 @@
 - pkg:cargo/buttplug_server_device_config@11.0.0
 - pkg:cargo/buttplug_server_device_config@12.0.0
 - pkg:cargo/buttplug_server_device_config@12.0.1
+- pkg:cargo/buttplug_server_device_config@13.0.0
+- pkg:cargo/buttplug_server_device_config@13.0.1
