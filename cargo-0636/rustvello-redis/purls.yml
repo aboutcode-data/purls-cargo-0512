@@ -17,6 +17,8 @@
 - pkg:cargo/rustvello-redis@0.17.0
 - pkg:cargo/rustvello-redis@0.18.0
 - pkg:cargo/rustvello-redis@0.19.0
+- pkg:cargo/rustvello-redis@0.20.0
+- pkg:cargo/rustvello-redis@0.21.0
 - pkg:cargo/rustvello-redis@0.3.1
 - pkg:cargo/rustvello-redis@0.4.0
 - pkg:cargo/rustvello-redis@0.5.1
