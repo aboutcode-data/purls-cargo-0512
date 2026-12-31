@@ -30,6 +30,7 @@
 - pkg:cargo/minip2p-relay-server@0.17.1
 - pkg:cargo/minip2p-relay-server@0.18.0
 - pkg:cargo/minip2p-relay-server@0.18.1
+- pkg:cargo/minip2p-relay-server@0.18.2
 - pkg:cargo/minip2p-relay-server@0.4.10
 - pkg:cargo/minip2p-relay-server@0.4.11
 - pkg:cargo/minip2p-relay-server@0.4.2
