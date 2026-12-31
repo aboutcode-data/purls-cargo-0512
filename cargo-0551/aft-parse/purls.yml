@@ -24,3 +24,5 @@
 - pkg:cargo/aft-parse@0.79.0
 - pkg:cargo/aft-parse@0.80.0
 - pkg:cargo/aft-parse@0.81.0
+- pkg:cargo/aft-parse@0.82.0
+- pkg:cargo/aft-parse@0.83.0
