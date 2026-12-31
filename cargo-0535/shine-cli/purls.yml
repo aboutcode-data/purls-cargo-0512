@@ -34,3 +34,4 @@
 - pkg:cargo/shine-cli@2.7.2
 - pkg:cargo/shine-cli@2.8.0
 - pkg:cargo/shine-cli@2.9.0
+- pkg:cargo/shine-cli@3.0.0-rc.1
