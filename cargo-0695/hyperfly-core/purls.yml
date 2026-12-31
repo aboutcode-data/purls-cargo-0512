@@ -1,2 +1,5 @@
 - pkg:cargo/hyperfly-core@0.1.1-alpha.0
 - pkg:cargo/hyperfly-core@1.0.0
+- pkg:cargo/hyperfly-core@1.1.0-alpha.0
+- pkg:cargo/hyperfly-core@1.1.0-alpha.1
+- pkg:cargo/hyperfly-core@1.1.0-alpha.2
