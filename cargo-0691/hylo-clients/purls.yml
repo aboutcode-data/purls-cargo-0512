@@ -56,3 +56,4 @@
 - pkg:cargo/hylo-clients@2.8.0
 - pkg:cargo/hylo-clients@2.8.1
 - pkg:cargo/hylo-clients@2.8.2
+- pkg:cargo/hylo-clients@2.9.0
