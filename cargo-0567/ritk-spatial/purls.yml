@@ -3,6 +3,7 @@
 - pkg:cargo/ritk-spatial@0.10.1
 - pkg:cargo/ritk-spatial@0.11.0
 - pkg:cargo/ritk-spatial@0.11.1
+- pkg:cargo/ritk-spatial@0.12.0
 - pkg:cargo/ritk-spatial@0.2.0
 - pkg:cargo/ritk-spatial@0.3.0
 - pkg:cargo/ritk-spatial@0.4.0

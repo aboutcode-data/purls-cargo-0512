@@ -1,5 +1,6 @@
 - pkg:cargo/ritk-vtk@0.10.0
 - pkg:cargo/ritk-vtk@0.11.0
+- pkg:cargo/ritk-vtk@0.12.0
 - pkg:cargo/ritk-vtk@0.2.0
 - pkg:cargo/ritk-vtk@0.4.0
 - pkg:cargo/ritk-vtk@0.5.0
