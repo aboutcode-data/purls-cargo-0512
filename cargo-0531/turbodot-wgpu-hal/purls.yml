@@ -2,3 +2,4 @@
 - pkg:cargo/turbodot-wgpu-hal@31.0.1
 - pkg:cargo/turbodot-wgpu-hal@31.0.2
 - pkg:cargo/turbodot-wgpu-hal@31.0.3
+- pkg:cargo/turbodot-wgpu-hal@31.0.4
