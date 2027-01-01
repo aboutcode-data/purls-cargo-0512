@@ -646,3 +646,12 @@
 - pkg:cargo/windmill-api@1.919.1
 - pkg:cargo/windmill-api@1.920.0
 - pkg:cargo/windmill-api@1.921.0
+- pkg:cargo/windmill-api@1.921.1
+- pkg:cargo/windmill-api@1.921.2
+- pkg:cargo/windmill-api@1.922.0
+- pkg:cargo/windmill-api@1.922.1
+- pkg:cargo/windmill-api@1.922.2
+- pkg:cargo/windmill-api@1.923.0
+- pkg:cargo/windmill-api@1.924.0
+- pkg:cargo/windmill-api@1.924.1
+- pkg:cargo/windmill-api@1.924.2
