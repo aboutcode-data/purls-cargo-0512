@@ -7,3 +7,4 @@
 - pkg:cargo/xapi-derive@0.4.1
 - pkg:cargo/xapi-derive@0.4.2
 - pkg:cargo/xapi-derive@0.4.3
+- pkg:cargo/xapi-derive@0.4.4
