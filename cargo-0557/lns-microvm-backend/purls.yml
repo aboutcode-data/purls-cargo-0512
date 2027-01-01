@@ -29,6 +29,8 @@
 - pkg:cargo/lns-microvm-backend@0.147.0
 - pkg:cargo/lns-microvm-backend@0.148.0
 - pkg:cargo/lns-microvm-backend@0.149.0
+- pkg:cargo/lns-microvm-backend@0.150.0
+- pkg:cargo/lns-microvm-backend@0.151.0
 - pkg:cargo/lns-microvm-backend@0.2.0
 - pkg:cargo/lns-microvm-backend@0.3.0
 - pkg:cargo/lns-microvm-backend@0.4.0
