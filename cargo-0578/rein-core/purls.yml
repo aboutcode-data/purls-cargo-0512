@@ -30,6 +30,9 @@
 - pkg:cargo/rein-core@0.1.39
 - pkg:cargo/rein-core@0.1.4
 - pkg:cargo/rein-core@0.1.40
+- pkg:cargo/rein-core@0.1.41
+- pkg:cargo/rein-core@0.1.42
+- pkg:cargo/rein-core@0.1.43
 - pkg:cargo/rein-core@0.1.5
 - pkg:cargo/rein-core@0.1.6
 - pkg:cargo/rein-core@0.1.7
