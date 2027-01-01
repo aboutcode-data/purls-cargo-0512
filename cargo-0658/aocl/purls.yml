@@ -1,4 +1,5 @@
 - pkg:cargo/aocl@0.1.0
+- pkg:cargo/aocl@0.10.3
 - pkg:cargo/aocl@0.2.40
 - pkg:cargo/aocl@0.2.44
 - pkg:cargo/aocl@0.2.46
