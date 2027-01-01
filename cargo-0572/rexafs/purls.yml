@@ -13,6 +13,7 @@
 - pkg:cargo/rexafs@0.2.15
 - pkg:cargo/rexafs@0.2.16
 - pkg:cargo/rexafs@0.2.17
+- pkg:cargo/rexafs@0.2.18
 - pkg:cargo/rexafs@0.2.3
 - pkg:cargo/rexafs@0.2.4
 - pkg:cargo/rexafs@0.2.5
@@ -20,3 +21,4 @@
 - pkg:cargo/rexafs@0.2.7
 - pkg:cargo/rexafs@0.2.8
 - pkg:cargo/rexafs@0.2.9
+- pkg:cargo/rexafs@0.3.0
