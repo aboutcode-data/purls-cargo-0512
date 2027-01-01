@@ -3,3 +3,4 @@
 - pkg:cargo/wisp-cli-core@1.4.0
 - pkg:cargo/wisp-cli-core@2.0.0
 - pkg:cargo/wisp-cli-core@2.0.1
+- pkg:cargo/wisp-cli-core@2.0.2
