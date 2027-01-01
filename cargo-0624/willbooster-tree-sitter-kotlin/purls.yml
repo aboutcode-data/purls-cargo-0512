@@ -68,7 +68,17 @@
 - pkg:cargo/willbooster-tree-sitter-kotlin@28.3.0
 - pkg:cargo/willbooster-tree-sitter-kotlin@28.4.0
 - pkg:cargo/willbooster-tree-sitter-kotlin@28.4.1
+- pkg:cargo/willbooster-tree-sitter-kotlin@29.0.0
 - pkg:cargo/willbooster-tree-sitter-kotlin@3.0.0
+- pkg:cargo/willbooster-tree-sitter-kotlin@30.0.0
+- pkg:cargo/willbooster-tree-sitter-kotlin@31.0.0
+- pkg:cargo/willbooster-tree-sitter-kotlin@32.0.0
+- pkg:cargo/willbooster-tree-sitter-kotlin@33.0.0
+- pkg:cargo/willbooster-tree-sitter-kotlin@34.0.0
+- pkg:cargo/willbooster-tree-sitter-kotlin@35.0.0
+- pkg:cargo/willbooster-tree-sitter-kotlin@36.0.0
+- pkg:cargo/willbooster-tree-sitter-kotlin@37.0.0
+- pkg:cargo/willbooster-tree-sitter-kotlin@38.0.0
 - pkg:cargo/willbooster-tree-sitter-kotlin@4.0.0
 - pkg:cargo/willbooster-tree-sitter-kotlin@4.0.1
 - pkg:cargo/willbooster-tree-sitter-kotlin@4.0.2
