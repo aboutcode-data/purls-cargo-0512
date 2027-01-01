@@ -9,6 +9,7 @@
 - pkg:cargo/ringo-phone@0.16.0
 - pkg:cargo/ringo-phone@0.16.1
 - pkg:cargo/ringo-phone@0.17.0
+- pkg:cargo/ringo-phone@0.18.0
 - pkg:cargo/ringo-phone@0.5.0
 - pkg:cargo/ringo-phone@0.6.0
 - pkg:cargo/ringo-phone@0.7.0
