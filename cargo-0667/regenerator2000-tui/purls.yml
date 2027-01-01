@@ -22,6 +22,7 @@
 - pkg:cargo/regenerator2000-tui@0.9.7
 - pkg:cargo/regenerator2000-tui@0.9.8
 - pkg:cargo/regenerator2000-tui@0.9.9
+- pkg:cargo/regenerator2000-tui@1.0.0
 - pkg:cargo/regenerator2000-tui@1.0.0-beta0
 - pkg:cargo/regenerator2000-tui@1.0.0-beta1
 - pkg:cargo/regenerator2000-tui@1.0.0-beta2
