@@ -23,6 +23,10 @@
 - pkg:cargo/wist-control@0.26.0
 - pkg:cargo/wist-control@0.27.0
 - pkg:cargo/wist-control@0.28.0
+- pkg:cargo/wist-control@0.28.1
+- pkg:cargo/wist-control@0.28.2
+- pkg:cargo/wist-control@0.29.0
+- pkg:cargo/wist-control@0.29.1
 - pkg:cargo/wist-control@0.3.0
 - pkg:cargo/wist-control@0.4.0
 - pkg:cargo/wist-control@0.5.0
