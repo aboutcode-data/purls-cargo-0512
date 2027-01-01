@@ -43,3 +43,4 @@
 - pkg:cargo/vtcode-threads@0.195.1
 - pkg:cargo/vtcode-threads@0.195.2
 - pkg:cargo/vtcode-threads@0.195.3
+- pkg:cargo/vtcode-threads@0.196.0
