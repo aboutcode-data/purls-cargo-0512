@@ -3,6 +3,7 @@
 - pkg:cargo/fluxencrypt@0.10.0
 - pkg:cargo/fluxencrypt@0.10.1
 - pkg:cargo/fluxencrypt@0.10.2
+- pkg:cargo/fluxencrypt@0.10.3
 - pkg:cargo/fluxencrypt@0.3.5
 - pkg:cargo/fluxencrypt@0.3.6
 - pkg:cargo/fluxencrypt@0.3.7
