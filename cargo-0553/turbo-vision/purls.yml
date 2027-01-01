@@ -42,3 +42,5 @@
 - pkg:cargo/turbo-vision@4.1.0
 - pkg:cargo/turbo-vision@4.2.0
 - pkg:cargo/turbo-vision@4.3.0
+- pkg:cargo/turbo-vision@4.4.0
+- pkg:cargo/turbo-vision@4.4.1
