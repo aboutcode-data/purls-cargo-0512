@@ -10,6 +10,7 @@
 - pkg:cargo/celox-backend-common@0.16.1
 - pkg:cargo/celox-backend-common@0.17.0
 - pkg:cargo/celox-backend-common@0.18.0
+- pkg:cargo/celox-backend-common@0.19.0
 - pkg:cargo/celox-backend-common@0.3.1
 - pkg:cargo/celox-backend-common@0.4.0
 - pkg:cargo/celox-backend-common@0.4.1

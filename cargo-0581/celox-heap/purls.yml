@@ -7,3 +7,4 @@
 - pkg:cargo/celox-heap@0.16.1
 - pkg:cargo/celox-heap@0.17.0
 - pkg:cargo/celox-heap@0.18.0
+- pkg:cargo/celox-heap@0.19.0
