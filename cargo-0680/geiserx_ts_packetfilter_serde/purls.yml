@@ -153,6 +153,7 @@
 - pkg:cargo/geiserx_ts_packetfilter_serde@0.72.1
 - pkg:cargo/geiserx_ts_packetfilter_serde@0.73.0
 - pkg:cargo/geiserx_ts_packetfilter_serde@0.74.0
+- pkg:cargo/geiserx_ts_packetfilter_serde@0.75.0
 - pkg:cargo/geiserx_ts_packetfilter_serde@0.8.0
 - pkg:cargo/geiserx_ts_packetfilter_serde@0.8.1
 - pkg:cargo/geiserx_ts_packetfilter_serde@0.9.0
