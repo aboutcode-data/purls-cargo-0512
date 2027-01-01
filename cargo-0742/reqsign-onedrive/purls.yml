@@ -1,2 +1,3 @@
 - pkg:cargo/reqsign-onedrive@0.0.0
 - pkg:cargo/reqsign-onedrive@1.0.0
+- pkg:cargo/reqsign-onedrive@1.0.1

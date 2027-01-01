@@ -13,3 +13,4 @@
 - pkg:cargo/reqsign-aliyun-oss@3.2.1
 - pkg:cargo/reqsign-aliyun-oss@3.2.2
 - pkg:cargo/reqsign-aliyun-oss@4.0.0
+- pkg:cargo/reqsign-aliyun-oss@4.0.1
