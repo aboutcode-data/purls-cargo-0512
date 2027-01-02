@@ -22,7 +22,9 @@
 - pkg:cargo/pintaildb-fts@0.3.4
 - pkg:cargo/pintaildb-fts@0.3.5
 - pkg:cargo/pintaildb-fts@0.3.6
+- pkg:cargo/pintaildb-fts@0.3.7
 - pkg:cargo/pintaildb-fts@0.4.0
 - pkg:cargo/pintaildb-fts@0.4.1
 - pkg:cargo/pintaildb-fts@0.4.2
 - pkg:cargo/pintaildb-fts@0.4.3
+- pkg:cargo/pintaildb-fts@0.4.4
