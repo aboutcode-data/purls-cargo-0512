@@ -29,3 +29,5 @@
 - pkg:cargo/aft-index@0.87.0
 - pkg:cargo/aft-index@0.88.0
 - pkg:cargo/aft-index@0.89.0
+- pkg:cargo/aft-index@0.90.0
+- pkg:cargo/aft-index@0.91.0
