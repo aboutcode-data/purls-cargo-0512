@@ -156,6 +156,10 @@
 - pkg:cargo/geiserx_ts_nodecapability@0.75.0
 - pkg:cargo/geiserx_ts_nodecapability@0.75.1
 - pkg:cargo/geiserx_ts_nodecapability@0.76.0
+- pkg:cargo/geiserx_ts_nodecapability@0.76.1
+- pkg:cargo/geiserx_ts_nodecapability@0.76.2
+- pkg:cargo/geiserx_ts_nodecapability@0.77.0
+- pkg:cargo/geiserx_ts_nodecapability@0.77.1
 - pkg:cargo/geiserx_ts_nodecapability@0.8.0
 - pkg:cargo/geiserx_ts_nodecapability@0.8.1
 - pkg:cargo/geiserx_ts_nodecapability@0.9.0
