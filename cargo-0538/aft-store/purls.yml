@@ -34,3 +34,4 @@
 - pkg:cargo/aft-store@0.86.0
 - pkg:cargo/aft-store@0.87.0
 - pkg:cargo/aft-store@0.88.0
+- pkg:cargo/aft-store@0.89.0
