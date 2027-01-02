@@ -31,3 +31,4 @@
 - pkg:cargo/ironclad-ai-agent@0.6.7
 - pkg:cargo/ironclad-ai-agent@0.6.8
 - pkg:cargo/ironclad-ai-agent@0.6.9
+- pkg:cargo/ironclad-ai-agent@0.7.0
