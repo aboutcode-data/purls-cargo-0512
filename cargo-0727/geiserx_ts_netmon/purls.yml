@@ -92,3 +92,4 @@
 - pkg:cargo/geiserx_ts_netmon@0.74.0
 - pkg:cargo/geiserx_ts_netmon@0.75.0
 - pkg:cargo/geiserx_ts_netmon@0.75.1
+- pkg:cargo/geiserx_ts_netmon@0.76.0
