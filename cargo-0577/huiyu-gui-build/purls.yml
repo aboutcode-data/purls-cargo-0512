@@ -4,3 +4,6 @@
 - pkg:cargo/huiyu-gui-build@0.1.14
 - pkg:cargo/huiyu-gui-build@0.1.15
 - pkg:cargo/huiyu-gui-build@0.1.16
+- pkg:cargo/huiyu-gui-build@0.1.17
+- pkg:cargo/huiyu-gui-build@0.1.18
+- pkg:cargo/huiyu-gui-build@0.2.0
