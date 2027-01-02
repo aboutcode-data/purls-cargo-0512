@@ -105,3 +105,4 @@
 - pkg:cargo/rivet-error@3.1.6
 - pkg:cargo/rivet-error@3.1.7
 - pkg:cargo/rivet-error@3.1.8-rc.1
+- pkg:cargo/rivet-error@3.1.8-rc.2
